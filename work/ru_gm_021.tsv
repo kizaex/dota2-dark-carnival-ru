@@ -1,0 +1,85 @@
+2661	({d:unlock_cost})
+2662	Достижения
+2663	Выполнено!
+2664	Открыть {s:hero_name} за <img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" />x{d:unlock_cost}?
+2665	Открывайте героев за <img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" /><b>x{d:unlock_cost}</b>
+2666	Потратить <img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" />x{d:unlock_cost} шестерёнок, чтобы открыть {s:hero_name}?
+2667	Прогресс {d:achievement_progress} / {d:achievement_target}
+2668	Забрать
+2669	Скрыть выполненные
+2670	Откроется через {s:time_remaining}
+2671	Трофей «Полное прохождение Балагана Безумия»
+2672	Тратьте шестерёнки, чтобы повышать максимум очков улучшений.
+2673	Тратьте шестерёнки, чтобы открывать новых героев.
+2674	Тратьте очки на улучшения.
+2675	Сбрасывайте очки в любой момент, чтобы выбрать другие узлы улучшений.
+2676	Сыграйте в «Балаган Безумия»
+2677	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='1'><b><font color='#FFFFFF'>Клоун</font></b>
+2678	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='2'><b><font color='#FFFFFF'>Джокер</font></b>
+2679	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='3'><b><font color='#FFFFFF'>Шут</font></b>
+2680	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='4'><b><font color='#FFFFFF'>Арлекин</font></b>
+2681	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='5'><b><font color='#FFFFFF'>Король марионеток</font></b>
+2682	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='6'><b><font color='#FFFFFF'>Безумие</font></b>
+2683	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='4'><b><font color='#FFFFFF'>Арлекин</font></b> или выше каждым героем
+2684	Откройте героя
+2685	Откройте всех героев
+2686	Заработайте очко улучшения
+2687	Заработайте 40 очков улучшений
+2688	Заработайте 80 очков улучшений
+2689	Соберите антиквариат
+2690	Соберите весь антиквариат
+2691	Соберите все сувениры
+2692	Победите Кольяччи на сложности <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='3'><b><font color='#FFFFFF'>Шут</font></b> или выше, не покупая дополнительные жизни
+2693	Нанесите 1 000 000 урона за забег и победите Кольяччи
+2694	Получите 3 звезды в каждой комнате забега и победите Кольяччи
+2695	Убейте 10 000 врагов
+2696	Прокачайте базовую способность или ульту до 8 уровня
+2697	Восстановите 1 000 000 здоровья
+2698	Заработайте 1 000 000 золота
+2699	Победите в «Двойное или ничего» за Эггмунда
+2700	Останьтесь последним выжившим в «Драке под куполом»
+2701	Выполните все достижения
+2702	Забегов сыграно
+2703	Кольяччи побеждён
+2704	Вторая форма Кольяччи побеждена
+2705	Всего убийств
+2706	Больше всего убийств за забег
+2707	Всего нанесено урона
+2708	Больше всего урона за забег
+2709	Больше всего урона в победном забеге
+2710	Наивысший уровень способности
+2711	Всего лечения
+2712	Всего заработано золота
+2713	Не удалось повысить уровень входного пропуска (ошибка {d:error_code})
+2714	У вас недостаточно шестерёнок
+2715	Вы уже на максимальном уровне входного пропуска
+2716	Уровень входного пропуска изменился. Попробуйте ещё раз.
+2717	Не удалось сохранить улучшения (ошибка {d:error_code})
+2718	Эти улучшения не связаны или стоят больше очков пропуска, чем у вас есть
+2719	Сейчас улучшения изменить нельзя
+2720	Не удалось открыть героя (ошибка {d:error_code})
+2721	Вы уже открыли этого героя
+2722	Этого героя не нужно открывать
+2723	Сейчас героев открыть нельзя
+2724	Странный обмен
+2725	Стоимость в очках
+2726	Стартовое золото
+2727	Начинайте каждый забег с {s:instance_amount} дополнительного золота.
+2728	Дешёвые перебросы
+2729	Перебросы в магазине стоят на {s:instance_amount}% меньше.
+2730	Бесплатный переброс
+2731	Получите {s:instance_amount} бесплатных {instance_amount_count, plural, one{переброс} other{перебросов}} в магазине за забег.
+2732	Большие скидки
+2733	Товары со скидкой в магазине дешевле ещё на {s:instance_amount}%.
+2734	Больше скидок
+2735	{s:instance_amount}% шанс, что при каждом обновлении магазина появится ещё один товар со скидкой.
+2736	Дешёвые жизни
+2737	Жизни стоят на {s:instance_amount}% меньше.
+2738	Дешёвые усиления
+2739	Усиления в магазине стоят на {s:instance_amount}% меньше золота.
+2740	Лишние усиления
+2741	Магазин при каждом обновлении предлагает {s:instance_amount} дополнительных {instance_amount_count, plural, one{компонент предмета} other{компонентов предметов}} с усилением.
+2742	Легендарные усиления
+2743	Удваивает шанс, что усиление будет легендарным.
+2744	Талисман удачи
+2745	{instance_cost, plural, =1{Больше удачи.} other{Ещё больше удачи.}}

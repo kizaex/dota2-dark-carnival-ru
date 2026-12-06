@@ -1,0 +1,180 @@
+401	Голем
+402	Раптор
+403	Скелет-воин
+404	Скелет-лучник
+405	Призовая курица
+406	Ящик
+407	Шут
+408	Получите на {d:TeamRewardGold}% больше золота и опыта на следующем этапе.<br>На следующем этапе на {d:EnemyCount}% больше врагов.
+409	Маг
+410	Получите {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% к усилению заклинаний.<br>Потеряйте {d:MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS} брони.
+411	Верховная жрица
+412	~EMPTY~
+413	Императрица
+414	Получите {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% к усилению заклинаний и снижению перезарядки на следующем этапе.<br>Потеряйте {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% скорости передвижения на следующем этапе.
+415	Император
+416	Получите {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% к базовому урону от атак и скорости атаки на следующем этапе.<br>Потеряйте {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% скорости передвижения на следующем этапе.
+417	Иерофант
+418	Влюблённые
+419	Потеряйте {d:gold} золота.<br>Все остальные игроки получают 1 жизнь.
+420	Колесница
+421	Получите {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% скорости передвижения.<br>Потеряйте {d:MODIFIER_PROPERTY_HEALTH_BONUS} здоровья.
+422	Сила
+423	Получите {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% к базовому урону от атак.<br>Потеряйте {d:MODIFIER_PROPERTY_MAGICAL_RESISTANCE_DIRECT_MODIFICATION} сопротивления магии.
+424	Отшельник
+425	Получайте на {d:MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE}% меньше урона на следующем этапе.<br>Получайте на {d:RewardGold}% меньше золота и опыта на следующем этапе.
+426	Колесо Фортуны
+427	Справедливость
+428	Повешенный
+429	Получите 1 жизнь.<br>Потеряйте {d:MODIFIER_PROPERTY_HEALTH_BONUS} здоровья.
+430	Смерть
+431	Умрите.<br>Получите {d:gold} золота.
+432	Умеренность
+433	В вашем следующем магазине будет на {d:ShopItemSlot} предметов больше.<br>Цены в следующем магазине будут выше на {d:ShopDiscount}%.
+434	Дьявол
+435	Получите {d:MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT} скорости атаки.<br>Потеряйте {d:MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS} брони.
+436	Башня
+437	Получите {d:MODIFIER_PROPERTY_HEALTH_BONUS} здоровья и {d:MODIFIER_PROPERTY_MANA_BONUS} маны.<br>Потеряйте {d:MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE} урона от атак.
+438	Звезда
+439	Получите {d:MODIFIER_PROPERTY_COOLDOWN_PERCENTAGE}% снижения перезарядки.<br>Потеряйте {d:MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE}% скорости атаки.
+440	Луна
+441	Солнце
+442	Суд
+443	Если вы не умрёте на следующем этапе, то в конце этапа получите дополнительно {d:EndRoundKillsRewardGold}% золота и опыта за убитых врагов.
+444	Мир
+445	Потеряйте {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% скорости передвижения.
+446	Потеряйте {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% базового урона от атак.
+447	Потеряйте {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% усиления заклинаний.
+448	Потеряйте {d:MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE}% скорости атаки.
+449	Потеряйте {d:MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE}% максимального здоровья.
+450	Потеряйте {d:MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE}% максимальной маны.
+451	Товары в магазине стоят на {s:ItemCostIncrease}% больше золота.
+452	Потеряйте {d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS} силы.
+453	Потеряйте {d:MODIFIER_PROPERTY_STATS_AGILITY_BONUS} ловкости.
+454	Потеряйте {d:MODIFIER_PROPERTY_STATS_INTELLECT_BONUS} интеллекта.
+455	Потеряйте {d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS} ко всем характеристикам.
+456	СКОРОСТЬ ПЕРЕДВИЖЕНИЯ: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT}</span>
+457	УРОН: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE}</span>
+458	УСИЛЕНИЕ ЗАКЛИНАНИЙ: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}%</span>
+459	СКОРОСТЬ АТАКИ: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT}</span>
+460	ЗДОРОВЬЕ: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_HEALTH_BONUS}</span>
+461	МАНА: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_MANA_BONUS}</span>
+462	ЦЕНА ТОВАРОВ: <span class='GameplayValues GameplayVariable'>+{s:ItemCostIncrease}%</span>
+463	СИЛА: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS}</span>
+464	ЛОВКОСТЬ: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_AGILITY_BONUS}</span>
+465	ИНТЕЛЛЕКТ: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_INTELLECT_BONUS}</span>
+466	ВСЕ ХАРАКТЕРИСТИКИ: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS}</span>
+467	Крампи
+468	Выберите бесплатный сувенир!
+469	Выберите награду!
+470	Получите случайный сувенир
+471	Легендарное сувенирное усиление
+472	Случайное легендарное усиление для одного из ваших сувениров
+473	Редкое сувенирное усиление
+474	Случайное редкое усиление для одного из ваших сувениров
+475	Обменяйте {s:ability_1_name} на {s:ability_2_name}
+476	Уйти
+477	Спасибо, что спас меня!<br>Что-то из этого тебе подойдёт:
+478	Случайное усиление
+479	Получите случайное усиление случайной редкости.
+480	Улучшатель усилений
+481	Получите инструмент, который повышает редкость усиления на 1.
+482	Толстик
+483	Спасибо, что спас меня!<br>Вот ГИГАНТСКАЯ награда:
+484	Усиление «Рост»
+485	+25% к максимальному здоровью, но −25 к скорости передвижения
+486	Усиление «Уменьшение»
+487	+65 к скорости передвижения, но −15% к максимальному здоровью
+488	Забрать золото
+489	Получите {d:gold_reward} золота.
+490	Вырос
+491	Максимальное здоровье увеличено на %dMODIFIER_PROPERTY_TOOLTIP%%, но скорость передвижения снижена на %dMODIFIER_PROPERTY_TOOLTIP2%.
+492	Уменьшился
+493	Скорость передвижения увеличена на %dMODIFIER_PROPERTY_TOOLTIP2%, но максимальное здоровье снижено на %dMODIFIER_PROPERTY_TOOLTIP%%.
+494	Рост
+495	<b>+{s:bonus_health_pct}%</b> к максимальному здоровью{s:boost_icon}<br><b>-{s:movement_speed_penalty}</b> к скорости передвижения{s:boost_icon}
+496	Уменьшение
+497	<b>+{s:bonus_movement_speed}</b> к скорости передвижения{s:boost_icon}<br><b>-{s:health_pct_penalty}%</b> к максимальному здоровью{s:boost_icon}
+498	Фортуна
+499	Спасибо, что спас меня!<br>Попытаешь удачу?
+500	Запустить руку в сундук
+501	Получите случайное количество золота от 100 до 1000.
+502	Надёжный вариант
+503	Получите 300 золота.
+504	Дьюзи
+505	Получи то, что лизнёшь!
+506	Усиление «+1 заряд предмета»
+507	Усилитель усилений
+508	Эггмунд
+509	У меня для тебя задание
+510	Забрать яйцо
+511	Яйцо уменьшает получаемое лечение и разбивается, если вы умрёте. Верните его мне после следующего босса — и каждый в вашей группе получит {d:gold_reward} золота.
+512	Мне неинтересны ни ты, ни твоё яйцо
+513	СДАТЬ ЯЙЦО
+514	Ты справился! Каждый в вашей группе получает {d:gold_reward} золота.
+515	Всё или ничего
+516	Оставьте яйцо до следующего босса. Верните его мне после него — и каждый в вашей группе получит {d:gold_reward} золота вместо этого. Если яйцо разобьётся, вы ничего не получите.
+517	У вас нет яйца. Уходите.
+518	Хрупкое яйцо
+519	<h1>Пассивное: хрупкость</h1>Снижает всё получаемое вами лечение на %heal_suppression_pct%%%. Разбивается, если вы умрёте.<br><br>Сохраните его до следующего босса и верните Эггмунду за награду.
+520	СНИЖЕНИЕ ЛЕЧЕНИЯ:
+521	Киино
+522	Спасибо, что спас меня!<br>Хочешь награду?
+523	Усиление «Снижение перезарядки»
+524	+9% к снижению перезарядки, но −45 к площади действия
+525	Усиление «Площадь действия»
+526	+60 к площади действия, но −11% к снижению перезарядки
+527	Снижение перезарядки Киино
+528	Перезарядка снижена на %dMODIFIER_PROPERTY_TOOLTIP%%, но площадь действия уменьшена на %dMODIFIER_PROPERTY_TOOLTIP2%.
+529	Площадь действия Киино
+530	Площадь действия увеличена на %dMODIFIER_PROPERTY_TOOLTIP%, но перезарядка увеличена на %dMODIFIER_PROPERTY_TOOLTIP2%%.
+531	<b>+{s:cooldown_reduction_pct}%</b> к снижению перезарядки{s:boost_icon}<br><b>-{s:aoe_penalty}</b> к площади действия{s:boost_icon}
+532	<b>+{s:aoe_bonus}</b> к площади действия{s:boost_icon}<br><b>-{s:cooldown_penalty_pct}%</b> к снижению перезарядки{s:boost_icon}
+533	Спасибо, что спас меня!<br>Вот сокрушительная награда:
+534	Усиление «Стеклянная пушка»
+535	+10% к наносимому урону, но +10% к получаемому урону
+536	Стеклянная пушка
+537	Наносимый урон увеличен на %dMODIFIER_PROPERTY_TOOLTIP%%, но получаемый урон увеличен на %dMODIFIER_PROPERTY_TOOLTIP2%%.
+538	<b>+{s:outgoing_damage_pct}%</b> к наносимому урону{s:boost_icon}<br><b>+{s:incoming_damage_pct}%</b> к получаемому урону.{s:boost_icon}
+539	Сплэши
+540	Спасибо, что спас меня!<br>Вот всплесковая награда:
+541	Усиление «Погружение»
+542	+30 к случайной характеристике и −30 к другой случайной характеристике
+543	Усиление «Всплеск»
+544	+10 к случайной характеристике и −10 к другой случайной характеристике
+545	+30 к силе и −30 к ловкости
+546	+30 к силе и −30 к интеллекту
+547	+30 к ловкости и −30 к силе
+548	+30 к ловкости и −30 к интеллекту
+549	+30 к интеллекту и −30 к силе
+550	+30 к интеллекту и −30 к ловкости
+551	+10 к силе и −10 к ловкости
+552	+10 к силе и −10 к интеллекту
+553	+10 к ловкости и −10 к силе
+554	+10 к ловкости и −10 к интеллекту
+555	+10 к интеллекту и −10 к силе
+556	+10 к интеллекту и −10 к ловкости
+557	Погружение
+558	<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />силы{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />ловкости{s:boost_icon}
+559	<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />силы{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />интеллекта{s:boost_icon}
+560	<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />ловкости{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />силы{s:boost_icon}
+561	<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />ловкости{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />интеллекта{s:boost_icon}
+562	<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />интеллекта{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />силы{s:boost_icon}
+563	<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />интеллекта{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />ловкости{s:boost_icon}
+564	Всплеск
+565	Зэппи
+566	Спасибо, что спас меня!<br>Вот электрическая награда:
+567	Усиление «Усиление заклинаний»
+568	+8% к усилению заклинаний
+569	Усиление «Сопротивление магии»
+570	+15% к сопротивлению магии
+571	Усиление заклинаний Зэппи
+572	Усиление заклинаний увеличено на %dMODIFIER_PROPERTY_TOOLTIP%%.
+573	Сопротивление магии Зэппи
+574	Сопротивление магии увеличено на %dMODIFIER_PROPERTY_TOOLTIP%%.
+575	<b>+{s:spell_amp_pct}%</b> к усилению заклинаний{s:boost_icon}
+576	<b>+{s:magic_resistance_pct}%</b> к сопротивлению магии{s:boost_icon}
+577	Асмодил
+578	Фаустовский блошиный рынок
+579	Обменяйте 1 слот жизни на {d:gold_reward} золота.
+580	Усиление «Проклятая сделка»

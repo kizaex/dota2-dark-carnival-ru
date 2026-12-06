@@ -1,0 +1,3075 @@
+### General (2 unique)
+English
+Midway of Madness
+
+### HUD (183 unique)
+{s:player_name} was killed by {s:locstring_value}!
+{s:player_name} was killed by {s:locstring_value} {s:locstring_value2}!
+{s:player_name} landed the final blow on {s:locstring_value} {s:locstring_value2}!
+{s:player_name} landed the final blow on {s:locstring_value}!
+falling off a rope
+rolling off the edge
+a falling bomb
+a landmine
+{s:player_name} received a <font color='#FF8040'>{s:locstring_value}</font> souvenir!
+{s:player_name} chose {s:locstring_value}
+{s:player_name} received a random augment!
+{s:player_name} caught an Attribute Tome and gained +{d:int_value} {s:locstring_value}!
+{s:player_name} caught an Attribute Tome and gained +{d:int_value} to all attributes!
+{s:player_name} gained a life!
+{s:player_name} got {d:int_value} gold for the team!
+{s:player_name} got a life for the team!
+{s:player_name} got an Attribute Tome! The team gained +{d:int_value} to all attributes!
+Cogliacci boxed up {s:player_name}! Break the box to revive them!
+{s:player_name} took the safe option and received {d:int_value} <panel class='CombatEventGoldIcon'/>.
+{s:player_name} rolled the dice with Fortuna and won {d:int_value} <panel class='CombatEventGoldIcon'/>!
+{s:player_name} rolled the dice with Fortuna and won the jackpot of {d:int_value} <panel class='CombatEventGoldIcon'/>!
+{s:player_name} chose to grow with Tubby, gaining max health but losing movement speed!
+{s:player_name} chose to shrink with Tubby, gaining movement speed but losing max health!
+{s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Tubby.
+{s:player_name} traded area of effect for cooldown reduction with Keeno!
+{s:player_name} traded cooldown reduction for area of effect with Keeno!
+{s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Keeno.
+{s:player_name} became a Glass Cannon!
+{s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Bashy.
+{s:player_name} took the Plunge with Splashy!
+{s:player_name} made a Splash with Splashy!
+{s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Splashy.
+{s:player_name} was struck with Spell Amplification by Zappy!
+{s:player_name} was grounded with Magic Resistance by Zappy!
+{s:player_name} took {d:int_value} <panel class='CombatEventGoldIcon'/> from Zappy.
+{s:player_name} traded a life to Asmodeal for {d:int_value} <panel class='CombatEventGoldIcon'/>.
+{s:player_name} traded a life to Asmodeal for a shop discount.
+{s:player_name} traded a life to Asmodeal for Unwavering Condition.
+{s:player_name} took an egg from Eggmund.
+{s:player_name} returned the egg to Eggmund! Everyone received {d:int_value} <panel class='CombatEventGoldIcon'/>.
+{s:player_name} went Double or Nothing with Eggmund!
+{s:player_name} won Double or Nothing! Everyone received {d:int_value} <panel class='CombatEventGoldIcon'/>.
+{s:player_name} left their {s:ability_name} with Shifty.
+{s:player_name} collected an item from Shifty.
+Smitty turned {s:player_name}'s augments into Ability augments!
+Smitty turned {s:player_name}'s augments into Souvenir augments!
+Smitty turned {s:player_name}'s augments into Item augments!
+Smitty tuned {s:player_name}'s augments to {s:ability_name}!
+Scrappy scrapped {s:player_name}'s {s:ability_name}!
+Ditto duplicated {s:player_name}'s {s:ability_name} augment!
+Escape!
+Shop
+Cogs
+Get Backstage!
+Objectives
+Talk to {s:objective_target}
+Go shopping
+Open the treasure chest
+Claim your door prize
+Stand on a button
+{s:player_name} has outstanding objectives.
+{s:player_name} has an outstanding objective {s:chat_wheel_icon}{s:objective}
+Survive
+Defeat Boss
+Get Backstage
+Click to dismiss
+All rooms have a set of required and optional objectives.
+Some Items have an Augment attached, altering the power of your abilities but also increasing the item's cost.
+Choose a location to respawn using this ability.
+ to change revive location
+Some stages have special abilities for you to use.
+Spend gold for lives to allow revival during combat stages.
+Deaths in Sideshow stages do not count towards your lives.
+You can re-roll shop items. The cost escalates every re-roll.
+Most items can be crafted as long as its components are owned.
+You can pin an item so it is not rolled away in your next shop.
+Click an Augment to socket it into one of your items.
+Click an empty socket to place the Augment.
+Click here to see all of your items and their Augments.
+How to Play
+Fight
+Earn Gold and XP by fighting enemies in each stage until the timer runs out.
+Escape
+Get backstage through the exit before Roshan forces you out.
+Spend your hard earned gold on new and powerful items!
+Let's go!
+All Augments
+Replace Augment?
+Choose a socket to apply this augment to
+Choose an augment to upgrade
+Choose an augment to duplicate
+Choose an augment to extract
+Click to socket
+The augment already in this socket will be destroyed.
+{d:time_remaining} seconds remaining
+{s:round_number}
+Eldritch Encounter
+{s:elite_name} {s:elite_surname}
+Brawl Begin!
+Ready, aim, FIRE!
+BEGIN
+Remember...
+On your marks...
+Get Set...
+GO!
+RIDE BACKSTAGE!
+Ready?
+Roll!
+Get to the other side!
+{d:count}
+TIME'S UP!
+LAST LIFE!
+TEAM WIPE!
+Respawning backstage...
+COMPLETE!
+FAILURE
+Defend
+Escort
+Rescue
+Retrieval
+Channel
+Press
+Eldritch
+Optional Objectives
+Defeat {s:elite_name} {s:elite_surname}
+Defeat {s:elite_name}
+Defeat the Eldritch Enemy
+Defend {s:name}
+Escort {s:name} to the crystals
+Rescue {s:name}
+Bring the crystals to {s:name}
+Channel both outposts to free {s:name}
+Press all the buttons with {s:name}
+Backstage
+Intro
+Stage 1-1
+Stage 1-2
+Stage 1-3
+Stage 1: Finale
+Sideshow 1
+Stage 2-1
+Stage 2-2
+Stage 2-3
+Stage 2: Finale
+Sideshow 2
+Stage 3-1
+Stage 3-2
+Stage 3-3
+Grand Finale
+Encore
+Gold Collected
+Bonus Rewards
+Stars Earned
+No Deaths Bonus
+Completion Bonus
+Boss Defeated
+Total Bonus
+Stage Total
+Collect Cogs to unlock upgrades for future runs
+{s:stage_name} Complete
+Up Next: {s:up_next_stage_name}
+{s:time_left} left in {s:stage_name}
+{s:time_left} left backstage
+We are backstage. Coming up is {s:stage_name}
+We are in {s:stage_name}
+I have {s:lives_count} lives.
+{s:hero_name} has {s:lives_count} lives.
+I am respawning in {s:respawn_time}
+{s:hero_name} is respawning in {s:respawn_time}
+I am dead
+{s:hero_name} is dead
+We are playing on {s:ascension_name}
+{s:boss_name} has {d:health_percentage_left}% health left!
+{s:event_npc_name} is here.
+Someone stand on this button!
+We have {s:star_count} stars.
+Stand near <b>{s:name}</b> to defend them.
+Escort <b>{s:name}</b> to each crystal.
+Rescue <b>{s:name}</b> from being encased in the crystal.
+Bring both crystals to <b>{s:name}</b>.
+Right-click both outposts to channel them and free <b>{s:name}</b>.
+Stand on every button at the same time to free <b>{s:name}</b>.
+Automaton Bristleback
+
+### Elite enemies (49 unique)
+Gregori
+Maudin
+Alfonze
+Bartholomew
+Enzo
+Madeline
+Calvin
+Johann
+Aurelia
+Henrietta
+Lysander
+Alaric
+Thornwood
+Blackvale
+Grimaldi
+Vossberg
+Crowmantle
+Pallisander
+Ashgrove
+Duskwither
+Marrowgast
+Fenwick
+Halloway
+Ironbray
+{noun, gender, other{the Despicable}}
+{noun, gender, other{the Haunted}}
+{noun, gender, other{the Sinister}}
+{noun, gender, other{the Vengeful}}
+{noun, gender, other{the Hateful}}
+{noun, gender, other{the Conniving}}
+{noun, gender, other{the Adamant}}
+{noun, gender, other{the Passionate}}
+{noun, gender, other{the Curious}}
+{noun, gender, other{the Doomed}}
+{noun, gender, other{the Foul}}
+{noun, gender, other{the Evil}}
+{noun, gender, other{the Lost}}
+{noun, gender, other{the Bold}}
+{noun, gender, other{the Cruel}}
+Deadly
+Quick
+Shock
+Burning
+Freezing
+Meteoric
+Flickering
+Bulwark
+Shell
+Swarm
+
+### Shop (15 unique)
+Common
+Uncommon
+Rare
+Legendary
+Ancient
+Divine
+Immortal
+Eldritch
+Builds Into:
+Built From:
+Antique
+An undiscovered antique item
+<span class='EldritchRarityPrefix'>Eldritch </span>
+Pogo
+Cage
+
+### Round Names (86 unique)
+How to Score
+Scoreboard
+Gold
+Team Total
+Gathered gold is given to all players
+Hero
+Lives
+Abilities
+Souvenirs
+Items
+Combat Stage
+Boss Stage
+Side Event
+Final Boss
+Coin
+First Place (split if tied)
+First Place Bonus
+Gold Coins Collected
+Laps Completed
+Ride as many laps as you can, grabbing coins along the way. Avoid bananas.
+One Lap
+Gold Claimed
+Fight until time runs out.
+100 Damage Dealt
+Lives Left
+Gold Coins Caught
+Cross the tight rope without falling off.
+Remaining Tries (3 total)
+Catch coins, dodge bombs, and beware of wind
+Targets Hit
+Golden Targets Hit
+Red Targets Hit
+Launch yourself out of a cannon to smash the targets, but avoid the red ones.
+Target
+Golden Target
+Red Target
+Gold Coins Found
+Big Coin
+Small Coin
+Track the shuffling boxes, open three of them to get the contents.
+That box can't be opened right now.
+You have no tries left.
+Starting Room
+Comedy Clubbers
+There's Bubble Brewing
+From Beyond the Big Top
+Comedy Roast
+Ribbited in Place
+Lost Souls
+Mass Hysteria
+Hocus Croakus
+Painstaking Performance
+Garden of the Cosmos
+Anchor Management
+Save Your Soul
+Devils Inside
+Monkey See, Monkey Deux
+Jump Scares
+Multiplying Madness
+Die à la Mode
+Silk And Destroy
+The Flop House
+Roll the Bones
+Bow-zos
+Dark Ribbituals
+Rimes with Death
+Clockwork Cleaver
+Liquid Metal
+Grave Mistake
+Shell Shock
+Mass Clownfusion
+Pondemonium
+Killing Time
+Smashy and Bashy
+Pride and Predators
+Midway Massacre
+The Puppet King
+The Encore
+The Apex Mage
+Cluckles
+Unicycle Derby
+Big Top Brawl
+Balance Act
+Globetrotting
+Hero Cannonball
+Mystery Shuffle
+
+### Enemies (73 unique)
+Punchliners
+Sideshow Clown
+Crowdworker
+Wisecracker
+Jerk-in-the-box
+Casket
+Buffoon
+Construct of Ethreain
+Maelrawn's Fabrication
+Rogue Replica
+Shields of Svengeance
+Mogul Mechanism
+Toothy Toothums Mk2
+Teethy Teethums Mk1
+Mechanical Messiah
+Elemental Mimictron
+Tartillery
+Flingsnot
+Bow-zo
+Jack in the Box
+Exploding Jackass
+Big Exploding Jackass
+Huge Exploding Jackass
+Roastmaster
+Gasbag
+Shrine
+Crystal
+The Puppet King
+Weak Man Tonic
+Aghanim
+Gutbuster
+Bullfrog
+R'shan the Eternal
+Gaoler
+Gaoler's Lantern
+Festering Jester
+Groaner
+Groan Room
+Pierrot Primate
+Slime Launcher
+Mane Attraction
+Hoplite
+Croaker
+Carapace Crawler
+Skitterbug
+Amphibimage
+Bullwhip
+Polymorph Polliwog
+Murklurk
+Soultergeist
+Skewer Scarab
+Chitin Crawler
+Pupa Pod
+Cosmic Horror
+Blob Lobber
+Bloated Horror
+Engorged Horror
+Tendril of Beyond
+Putriped
+Rolling Revenant
+The Time Out of Space
+Silk Spinner
+Silk Sac
+Silk Spawn
+Amphibimancer
+Smashy
+Bashy
+Golem
+Raptor
+Skeleton Warrior
+Skeleton Archer
+Prize Hen
+Crate
+
+### Tarot Cards (38 unique)
+The Fool
+Gain {d:TeamRewardGold}% more Gold and XP next Stage.<br>The next stage has {d:EnemyCount}% more enemies.
+The Magician
+Gain {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% Spell Amplification.<br>Lose {d:MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS} Armor.
+The High Priestess
+
+The Empress
+Gain {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% Spell Amplification and Cooldown Reduction in the next Stage.<br>Lose {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Move Speed in the next Stage.
+The Emperor
+Gain {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% Base Attack Damage and Attack Speed in the next Stage.<br>Lose {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Move Speed in the next Stage.
+The Heirophant
+The Lovers
+Lose {d:gold} gold.<br>All other players gain 1 Life.
+The Chariot
+Gain {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Movement Speed.<br>Lose {d:MODIFIER_PROPERTY_HEALTH_BONUS} Health.
+Strength
+Gain {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% Base Attack Damage.<br>Lose {d:MODIFIER_PROPERTY_MAGICAL_RESISTANCE_DIRECT_MODIFICATION} Magic Resistance.
+The Hermit
+Take {d:MODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE}% less damage next Stage.<br>Gain {d:RewardGold}% less Gold and XP next Stage.
+Wheel of Fortune
+Justice
+The Hanged Man
+Gain 1 life.<br>Lose {d:MODIFIER_PROPERTY_HEALTH_BONUS} Health.
+Death
+Die.<br>Gain {d:gold} gold.
+Temperance
+Your next shop has {d:ShopItemSlot} additional items.<br>Your next shop prices are marked up by {d:ShopDiscount}%.
+The Devil
+Gain {d:MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT} Attack Speed.<br>Lose {d:MODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS} Armor.
+The Tower
+Gain {d:MODIFIER_PROPERTY_HEALTH_BONUS} Health and {d:MODIFIER_PROPERTY_MANA_BONUS} Mana.<br>Lose {d:MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE} Attack Damage.
+The Star
+Gain {d:MODIFIER_PROPERTY_COOLDOWN_PERCENTAGE}% Cooldown Reduction.<br>Lose {d:MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE}% Attack Speed.
+The Moon
+The Sun
+Judgement
+If you do not die in the next Stage, receive an additional {d:EndRoundKillsRewardGold}% of the Gold and XP value of enemies you killed at the end of the Stage.
+The World
+
+### Eldritch Modifiers (22 unique)
+Lose {d:MODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE}% Movement Speed.
+Lose {d:MODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE}% Base Attack Damage.
+Lose {d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}% Spell Amplification.
+Lose {d:MODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE}% Attack Speed.
+Lose {d:MODIFIER_PROPERTY_EXTRA_HEALTH_PERCENTAGE}% Max Health.
+Lose {d:MODIFIER_PROPERTY_EXTRA_MANA_PERCENTAGE}% Max Mana.
+Shop items cost {s:ItemCostIncrease}% more Gold.
+Lose {d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS} Strength.
+Lose {d:MODIFIER_PROPERTY_STATS_AGILITY_BONUS} Agility.
+Lose {d:MODIFIER_PROPERTY_STATS_INTELLECT_BONUS} Intelligence.
+Lose {d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS} All Stats.
+MOVEMENT SPEED: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT}</span>
+DAMAGE: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE}</span>
+SPELL AMPLIFICATION: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE}%</span>
+ATTACK SPEED: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT}</span>
+HEALTH: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_HEALTH_BONUS}</span>
+MANA: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_MANA_BONUS}</span>
+SHOP ITEM COST: <span class='GameplayValues GameplayVariable'>+{s:ItemCostIncrease}%</span>
+STRENGTH: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS}</span>
+AGILITY: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_AGILITY_BONUS}</span>
+INTELLIGENCE: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_INTELLECT_BONUS}</span>
+ALL STATS: <span class='GameplayValues GameplayVariable'>-{d:MODIFIER_PROPERTY_STATS_STRENGTH_BONUS}</span>
+
+### Event NPCs (178 unique)
+Crumpy
+Choose your free souvenir!
+Choose your reward!
+Receive a random souvenir
+Legendary Souvenir Augment
+A random Legendary augment for one of your souvenirs
+Rare Souvenir Augment
+A random Rare augment for one of your souvenirs
+Trade your {s:ability_1_name} for {s:ability_2_name}
+Leave
+Pogo
+Thanks for saving me!<br>One of these ought to suit you:
+Random Augment
+Receive a random augment of a random rarity.
+Augment Upgrader
+Receive a tool that lets you upgrade an augment by 1 rarity.
+Tubby
+Thanks for saving me!<br>Here's a GIGANTIC reward:
+Grow Augment
+Gain 25% Max HP but lose 25 Movement Speed
+Shrink Augment
+Gain 65 Movement Speed but lose 15% Max HP
+Take the Gold
+Receive {d:gold_reward} gold.
+Grown
+Max health increased by %dMODIFIER_PROPERTY_TOOLTIP%%%, but movement speed reduced by %dMODIFIER_PROPERTY_TOOLTIP2%.
+Shrunk
+Movement speed increased by %dMODIFIER_PROPERTY_TOOLTIP2%, but max health reduced by %dMODIFIER_PROPERTY_TOOLTIP%%%.
+Grow
+<b>+{s:bonus_health_pct}%</b> Max HP{s:boost_icon}<br><b>-{s:movement_speed_penalty}</b> Movement Speed{s:boost_icon}
+Shrink
+<b>+{s:bonus_movement_speed}</b> Movement Speed{s:boost_icon}<br><b>-{s:health_pct_penalty}%</b> Max HP{s:boost_icon}
+Fortuna
+Thanks for saving me!<br>Try your luck?
+Reach for the Chest
+Receive a random amount of gold between 100 and 1000.
+Safe Option
+Receive 300 gold.
+Doozy
+Take what you lick!
++1 Item Charge augment
+Augment Amplifier
+Eggmund
+I have a quest for you
+Take the Egg
+The egg reduces the healing you receive and breaks if you die. Bring it back to me after the next boss and everyone in your party receives {d:gold_reward} gold.
+I have no interest in you or your egg
+TURN IN THE EGG
+You did it! Everyone in your party receives {d:gold_reward} gold.
+Double or Nothing
+Keep the egg until after the next boss. Bring it back to me then and everyone in your party receives {d:gold_reward} gold instead. If it breaks, you get nothing.
+You have no egg. Leave.
+Fragile Egg
+<h1>Passive: Fragile</h1>Reduces all healing you receive by %heal_suppression_pct%%%. Breaks if you die.<br><br>Keep it safe until after the next boss and bring it back to Eggmund for a reward.
+%HEALING REDUCTION:
+Keeno
+Thanks for saving me!<br>Keen for a reward?
+Cooldown Reduction Augment
+Gain 9% Cooldown Reduction but lose 45 Area of Effect
+Area of Effect Augment
+Gain 60 Area of Effect but lose 11% Cooldown Reduction
+Keeno's Cooldown Reduction
+Cooldowns reduced by %dMODIFIER_PROPERTY_TOOLTIP%%%, but area of effect reduced by %dMODIFIER_PROPERTY_TOOLTIP2%.
+Keeno's Area of Effect
+Area of effect increased by %dMODIFIER_PROPERTY_TOOLTIP%, but cooldowns increased by %dMODIFIER_PROPERTY_TOOLTIP2%%%.
+<b>+{s:cooldown_reduction_pct}%</b> Cooldown Reduction{s:boost_icon}<br><b>-{s:aoe_penalty}</b> Area of Effect{s:boost_icon}
+<b>+{s:aoe_bonus}</b> Area of Effect{s:boost_icon}<br><b>-{s:cooldown_penalty_pct}%</b> Cooldown Reduction{s:boost_icon}
+Bashy
+Thanks for saving me!<br>Here's a smashing reward:
+Glass Cannon Augment
+Deal 10% more damage but take 10% more damage
+Glass Cannon
+Outgoing damage increased by %dMODIFIER_PROPERTY_TOOLTIP%%%, but incoming damage increased by %dMODIFIER_PROPERTY_TOOLTIP2%%%.
+<b>+{s:outgoing_damage_pct}%</b> Outgoing Damage{s:boost_icon}<br><b>+{s:incoming_damage_pct}%</b> Incoming Damage.{s:boost_icon}
+Splashy
+Thanks for saving me!<br>Here's a splashing reward:
+Plunge Augment
+Gain 30 of a random attribute and lose the same amount of another
+Splash Augment
+Gain 10 of a random attribute and lose the same amount of another
+Gain 30 Strength and lose 30 Agility
+Gain 30 Strength and lose 30 Intelligence
+Gain 30 Agility and lose 30 Strength
+Gain 30 Agility and lose 30 Intelligence
+Gain 30 Intelligence and lose 30 Strength
+Gain 30 Intelligence and lose 30 Agility
+Gain 10 Strength and lose 10 Agility
+Gain 10 Strength and lose 10 Intelligence
+Gain 10 Agility and lose 10 Strength
+Gain 10 Agility and lose 10 Intelligence
+Gain 10 Intelligence and lose 10 Strength
+Gain 10 Intelligence and lose 10 Agility
+Plunge
+<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />Strength{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />Agility{s:boost_icon}
+<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />Strength{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />Intelligence{s:boost_icon}
+<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />Agility{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />Strength{s:boost_icon}
+<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />Agility{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />Intelligence{s:boost_icon}
+<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />Intelligence{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_strength.psd\" />Strength{s:boost_icon}
+<b>+{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_intelligence.psd\" />Intelligence{s:boost_icon}<br><b>-{s:attribute_amount}</b> <img class=\"InlineIcon\" src=\"file://{images}/primary_attribute_icons/mini_primary_attribute_icon_agility.psd\" />Agility{s:boost_icon}
+Splash
+Zappy
+Thanks for saving me!<br>Here's an electric reward:
+Spell Amplification Augment
+Gain 8% Spell Amplification
+Magic Resistance Augment
+Gain 15% Magic Resistance
+Zappy's Spell Amplification
+Spell amplification increased by %dMODIFIER_PROPERTY_TOOLTIP%%%.
+Zappy's Magic Resistance
+Magic resistance increased by %dMODIFIER_PROPERTY_TOOLTIP%%%.
+<b>+{s:spell_amp_pct}%</b> Spell Amplification{s:boost_icon}
+<b>+{s:magic_resistance_pct}%</b> Magic Resistance{s:boost_icon}
+Asmodeal
+Faustian Flea Market
+Gold
+Trade 1 max life slot for {d:gold_reward} gold.
+Hexed Bargain Augment
+Trade 1 max life slot for a Hexed Bargain augment: -10% Shop Cost, -15% Max Mana.
+Unwavering Condition
+Lose 1 max life, receive Unwavering Condition.
+Hexed Bargin
+<b>-{s:shop_discount_pct}%</b> Shop Cost{s:boost_icon}<br><b>-{s:max_mana_penalty_pct}%</b> Max Mana{s:boost_icon}
+Asmodeal's Discount
+Shop prices reduced by %dMODIFIER_PROPERTY_TOOLTIP%%%. Max mana reduced by %dMODIFIER_PROPERTY_TOOLTIP2%%%.
+<h1>Passive: Unwavering</h1>Max Health can't exceed %max_health%.
+%+$spell_resist
+%+$status_resist
++$all
+Shifty
+The Contrabandit
+Fill Augment Slots
+Leave your item with me. I'll return in 3 stages with every empty augment slot filled.
+Collect your {s:ability_1_name}
+All empty sockets now have augments
+You left nothing with me. Leave.
+Smitty
+Augment Architect
+Tune Augments
+Transform all augments on an item to affect one random ability or souvenir. Rarities stay the same.
+Recycleseus
+Got something for the scrap heap?
+Scrap Item
+Extract all augments on your item but it is destroyed in the process.
+Ditto
+Augment Duplicator
+Duplicate Augment
+Duplicate a random augment on an item.
+Drag an item here
+Choose an Item
+Can't use while Backstage
+Holdout Not Started
+Fortune Teller
+Test test TEST!!!
+Rubick
+Placeholder
+Buy a Tome of Aghanim
+Buy a Scroll of Aghanim
+Health Potion
+Tome of Aghanim
+<h1>Use: Consume</h1> Grants the Aghanim's Scepter upgrade for %rounds% stages.
+Temporarily granted the Aghanim's Scepter upgrade. Stages remaining are shown on the buff.
+Scroll of Aghanim
+<h1>Use: Consume</h1> Grants the Aghanim's Shard upgrade for %rounds% stages.
+Temporarily granted the Aghanim's Shard upgrade. Stages remaining are shown on the buff.
+Shrine
+Restoring health and mana.
+Automaton Curse
+Losing %dMODIFIER_PROPERTY_TOOLTIP%%% max health until a life is purchased, for dying with no respawns remaining.
+Shock
+Slowed by the discharge of a dying Shock Eldritch enemy.
+Dragging the Anchor
+Movement speed is capped at 280 while dragging the anchor.
+Chilled
+Slowed and suffering reduced health restoration from a Freezing Eldritch enemy's touch.
+Frostbite
+Frozen by a dying Freezing Eldritch enemy. Cannot heal or regenerate health, and taking damage over time.
+Counterspell
+Blocking and reflecting enemy spells.
+
+### Abilities (200 unique)
+Supernatural
+Muerta gains bonus Spell Amplification at the end of every stage in which she did not die.
+%SPELL AMP PER STAGE:
+Spell Damage is amplified.
+Respawn
+Revive at the targeted point, within %max_offset_distance% units of an allied hero or of where you would respawn.
+Shrine
+Walk within %activation_range% units of the shrine to activate it once. For %duration% seconds, every allied unit in the airlock restores %max_health_pct%%% of its max health and %max_mana_pct%%% of its max mana per second, plus %mana_regen_multiplier%x its mana regen.
+Jump
+Leap to the closest point on a neighbouring rope, up to %jump_range% away.
+Shield
+For %duration% seconds, daggers coming at you from any direction are blocked.
+Balance Act
+Walking the tight rope. Items and attacks are unavailable; a single dagger hit knocks you off.
+Ready
+Holding steady until everyone is on a rope.
+Daggers from any direction are blocked.
+Rolling Globe
+Balancing on a ball. Items and attacks are unavailable; the ball keeps rolling after you stop pushing it.
+Mad Dash!
+Push your ball much harder in the direction you are facing for %duration% seconds. Your facing is locked while dashing, and you need %catch_breath_duration% second to catch your breath afterwards.
+Pushing the ball hard in a straight line.
+Catching Breath
+Too winded to give any orders.
+Loaded
+Inside a cannon. You can turn but not move; items and attacks are unavailable.
+Cannonball!
+Flying through the air. You go off when you come down in the arena, hitting every target nearby.
+Fire!
+Launch yourself out of the cannon the way you are facing.
+Open Box
+Open one of the Ringmaster's boxes to see what's inside.
+Watching
+Keep your eye on the boxes while they are shuffled.
+In a Box
+Hidden inside one of the Ringmaster's boxes until a teammate opens it.
+Unicycle
+A racing unicycle. Crashing into walls, trees or other riders bounces you back and slows you down, and riders you hit on foot are stunned. If you are knocked off, walk back to your unicycle to climb on again.
+Speed Boost
+Pedal harder for %duration% seconds, raising your top speed and acceleration. Turning is harder while boosting.
+Slow Down
+Brake hard for %duration% seconds to take tight corners.
+Bananas
+Toss a banana peel onto the track where you are. The first rider to run over it is knocked off their unicycle.
+Golden Goose
+Every %damage_per_drop% damage Cluckles takes shakes loose %bags_per_drop% bags of gold worth %gold_per_bag% gold each, up to %total_gold% gold in total. Cluckles runs faster with every bag dropped and cannot be killed.
+Submerge
+Emerge
+Gladiators, Unite!
+<span class='DarkCarnivalChange'>Legion Commander calls her allied heroes together to fight in an arena. Anytime an allied unit within the arena gets a kill, all allied units in the arena are healed and gain bonus damage. Allies gain %ally_bonus_damage_pct%%% of the bonus damage Legion Commander gains. Each cast, the first %permanent_bonus_damage_max% bonus damage Legion Commander earns is permanent, and the first %ally_bonus_damage_pct%%% of that for each ally. Any bonus damage beyond that is temporary and lasts until the end of the stage.</span>
+%INITIAL MAX HEALTH HEAL:
+BONUS ARMOR PER HERO:
+BONUS DAMAGE PER HERO:
+HEAL PER UNIT KILL:
+HEAL PER CAPTAIN KILL:
+%LIFESTEAL PER HERO:
+DURATION:
+RADIUS:
+BONUS DAMAGE PER UNIT KILL:
+BONUS DAMAGE PER CAPTAIN KILL:
+MAX PERMANENT DAMAGE PER CAST:
+ALLY MAX PERMANENT DAMAGE PER CAST:
+%ALLY BONUS DAMAGE:
++{s:bonus_initial_max_health_heal}% Gladiators, Unite! Inital Max HP Heal
++{s:bonus_bonus_damage_per_unit}/+{s:bonus_bonus_damage_per_captain} Gladiators, Unite! Temporary Bonus Damage on Kill
+Gaining %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% bonus armor, %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE% bonus damage, and %dMODIFIER_PROPERTY_TOOLTIP%%% lifesteal on physical attacks.
+Gladiators, Unite! - Bonus Damage
+Gaining %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE% bonus damage until the end of the stage.
+Gladiators, Unite! - Permanent Bonus Damage
+Gaining %dMODIFIER_PROPERTY_PREATTACK_BONUS_DAMAGE% permanent bonus damage.
+Overwhelming Odds
+Turns the foes' numbers against them, dealing a %movement_slow%%% impact slow for %slow_duration%s and damage to all enemies in the area. Damage increases with each enemy unit or hero in the area, and grants Legion Commander bonus attack speed.
+Overwhelming Odds has larger radius and grants an all damage barrier <span class='DarkCarnivalChange'>for each unit and captain it damages.</span>
+The archers of Stonehall are ready at Tresdin's command.
+BASE DAMAGE:
+DAMAGE PER CREEP:
+DAMAGE PER HERO:
+BONUS ATTACK SPEED:
+<span class='DarkCarnivalChange'>BARRIER PER UNIT:</span>
+<span class='DarkCarnivalChange'>BARRIER PER CAPTAIN:</span>
+BARRIER DURATION:
+Moment of Courage
+When attacked a number of times, Legion Commander will counter-attack her target with bonus lifesteal. <span class='DarkCarnivalChange'>Legion Commander's own attacks also count toward the trigger.</span>
+Tresdin knows that an enemy's most vulnerable moment often follows their fiercest stroke.
+The lifestealing strike is only triggered if being attacked.
+ATTACKS TO TRIGGER:
+%LIFESTEAL:
+%ATTACK DAMAGE:
+%CRITICAL DAMAGE:
+Preparing a counter-attack.
+Catchy Lick
+After generations spent living on the ancient isaloth Velu'Mar, the descendants of the Murkroot exiles have grown resilient, happily sampling toxins that would've struck their ancestors dead.
+Largo licks the targeted unit with his tongue, pulling it back a short distance, applying a basic dispel, and dealing damage if it's an enemy. <span class='DarkCarnivalChange'>Enemies dragged through by the pull take a portion of that damage and also get pulled.</span>\n\nKilling or dispelling an effect from a target grants Largo temporary health regeneration.\n\nDISPEL TYPE: Basic Dispel
+Can lick runes to pull them.
+DAMAGE:
+ENEMY PULL DISTANCE:
+ALLY PULL DISTANCE:
+%COLLATERAL DAMAGE:
+COLLATERAL RADIUS:
+BONUS HEALTH REGEN:
+HEALTH REGEN DURATION:
++{s:bonus_damage_portion_pct}% Croak of Genius Damage Reverb
+Decay
+Gaining %dMODIFIER_PROPERTY_TOOLTIP% max health from stolen strength.
+Losing %dMODIFIER_PROPERTY_TOOLTIP% strength.
+Movement speed is slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Tombstone
+Zombies are rising from the ground to chase you. Destroy the Tombstone or move away from it.
+Zombie Bite
+Attribute Shift
+Adaptive Strike (Agility)
+Waveform
+Morph: Sharpshooter
+Sharpshooter
+Morph: The Calling
+The Calling
+Morph: Blast Off!
+Blast Off!
+Morph: Freezing Field
+Freezing Field
+Morph: Plague Ward
+Plague Ward
+Venomous Gale
+Morph: Dragon Slave
+Dragon Slave
+Morph: Raptor Dance
+Raptor Dance
+Morph: Amphibian Rhapsody
+Bullbelly Blitz
+Morph: Starstorm
+Starstorm
+Morph: Shrapnel
+Shrapnel
+Morph: Chakram
+Chakram
+Morph: Scatterblast
+Scatterblast
+Morph: Press the Attack
+Press the Attack
+Morph: Ion Shell
+Ion Shell
+Morph: Homing Missile
+Homing Missile
+Morph: Fervor
+Fervor
+Berserker's Rage
+Morph: Ghost Ship
+Ghost Ship
+Morph: Culling Blade
+Culling Blade
+Morph: Aether Remnant
+Aether Remnant
+Morph: Chaos Meteor
+Chaos Meteor
+Morph: Dispose
+Dispose
+Morph: Spark Wraith
+Spark Wraith
+Morph: Nether Strike
+Nether Strike
+Morph: Poison Touch
+Poison Touch
+Taking poison damage every second and moving slower. Taking damage from an enemy refreshes the poison and slows further.
+Morph: Earthshock
+Earthshock
+Movement speed slowed.
+Morph: Will-O-Wisp
+Will-O-Wisp
+Eldritch Grasp
+Grasped by a tentacle. Taking damage over time and slowed the farther you stray; you will be dragged back when it ends.
+Belly Flop
+Bone Ball
+Walrus Kick
+BAM!
+Time Walk
+Time Zone
+Time is distorted, altering movement, attack and cast speed.
+Slithereen Crush
+Corrosive Haze
+Brotherly Rage
+Bashy has fallen. Smashy moves %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% faster.
+Bash of the Deep
+Counting attacks toward the next bash.
+Guardian Sprint
+Smashy has fallen. Bashy grows enormous and starts using Slithereen Crush.
+Slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%. Passives are disabled.
+Slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Silenced by a revenant.
+Surrounded by icy explosions.
+Movement slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and attack speed by %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%.
+Poisoned. Taking %dMODIFIER_PROPERTY_TOOLTIP% damage periodically and slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Burning, taking damage every second.
+Invulnerable while riding the wave.
+Slowed
+Taking damage every second and slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Gaining %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% movement speed and %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT% health regeneration.
+Gaining %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT% attack speed.
+Maim
+Being pulled toward a remnant.
+Disposed
+
+### Items (1543 unique)
+Flightless Tachi
+Yasha-based movement speed bonuses from multiple items do not stack.
++$agi
++$attack
+%+$move_speed
++$health
++$mana_regen
++$damage
+<h1>Passive: Thousand Cuts</h1>Attacks apply a stacking damage over time to enemies that deals %katana_bleed_attack_damage_pct%%% of the original attack's damage as additional damage over %katana_bleed_duration%s. 
+Aghanim's Tome
+Increase the current and max level of one basic ability. Increases in price every purchase.
+Augment
+<h1>Use: Socket</h1> Drag this augment to an item which has a free socket to active its effect.
+Item Base Stats
+%STAT AND PASSIVE BONUSES:
+<h1>Use: Socket</h1> Drag this augment to an item which has a free socket to increase that item's stat bonuses and passive ability values by %item_stat_bonus_pct%%%.
+Eldritch
+<h1>Use: Socket</h1> An eldritch augment. Weakens you while the item it is socketed into is equipped.
+Item Active Ability
+<h1>Use: Socket</h1> Drag this augment to an item which has a free socket to increase that item's active values by %item_active_bonus_pct%%%.
+%ACTIVE ABILITY BONUSES:
+Item Extra Charge
+<h1>Use: Socket</h1> Drag this augment to an item which has a free socket to give that item's active ability a second charge.
+Adjacent Amplifier
+<h1>Use: Socket</h1> Drag this augment to an item which has a free socket to increase the power of the augments in the sockets directly above and below it by %affix_bonus_pct%%%.
+%ADJACENT AUGMENT POWER:
+Augment Amplifier
+<h1>Use: Socket</h1> Drag this augment to an item which has a free socket to increase the power of every other augment in that item by %affix_bonus_pct%%%.
+%AUGMENT POWER:
+EXTRA CHARGES:
+Augment Extractor
+<h1>Use: Extract</h1><b>Removes the augment from its socket and returns it to your inventory.</b><br><br>Drag this item onto a socketed augment to use it. (View socketed augments by clicking on lower left of an item)
+Augment Upgrader
+<h1>Use: Upgrade</h1><b>click to select an augment to upgrade.
+Augment Duplicator
+<h1>Use: Duplicate</h1>Click to select an augment to duplicate.
+Nightsilver Glaive
+Your attacks create glaives to bounce %bounces% times between enemies within %range% range, dealing %damage_reduction_percent%%% less damage per bounce.
+BOUNCES:
+%DAMAGE LOSS PER BOUNCE:
+BOUNCE RANGE:
+Aiushtha's Pendant
+On killing a unit, there is a %chance%%% chance they come back as a friendly uncontrollable ally with %bonus_health%%% bonus health and %bonus_move_speed% bonus move speed. The revived unit will live for %duration%s.
+%BONUS HEALTH:
+BONUS MOVEMENT SPEED:
+ALLY DURATION:
+Slyrak's Heart
+Turn into a ranged Dragon after killing %kill_count% enemies for %duration%s.<br><br>While a dragon, you gain %bonus_movement_speed% movement speed, %bonus_attack_range% attack range and %bonus_ability_cast_range% ability cast range. Additionally your attacks deal %ranged_splash_damage_pct%%% splash damage to enemies within %ranged_splash_radius% units.
+BONUS MOVE SPEED:
+BONUS ATTACK RANGE:
+BONUS CAST RANGE:
+SPLASH RADIUS:
+%SPLASH DAMAGE:
+DURATION:
+Slyrak's Heart - Remaining Kill Count
+Kills needed to turn into a Dragon.
+Slyrak's Heart - Cooldown
+On Cooldown.
+Souvenir Bag
+A bag for your souvenirs.
+Strygwyr's Tooth
+Heal %max_health_on_kill%%% max health on killing a unit.<br><br>Casting your first ability paints a Blood Rite with a %blood_rite_radius% radius at its target. After %blood_rite_delay%s, it deals %blood_rite_damage% + %blood_rite_current_health_pct%%% of your current health as pure damage to enemies inside.<br>Cooldown: %AbilityCooldown%s
+%MAX HEALTH HEALED ON KILL:
+BLOOD RITE DAMAGE:
+%CURRENT HEALTH AS DAMAGE:
+BLOOD RITE RADIUS:
+BLOOD RITE DELAY:
+Fundamental Threads
+Automatically tether to the nearest %max_tethers% allied heroes within %auto_tether_radius% units, granting %movespeed%%% bonus movement speed to both. When you restore health or mana, the tethered unit gains a %tether_heal_amp%%% of that amount.<br><br>The tether breaks when the allied unit moves over %radius% distance away.
+%MOVEMENT SPEED:
+%HEALTH AND MANA SHARED:
+MAX TETHERS:
+TETHER RADIUS:
+BREAK DISTANCE:
+Gummy Vitamin
+When attacking an enemy, spawn %zombie_count% zombie(s) that deal %zombie_damage% + %zombie_damage_strength_pct%%% of your Strength as damage and last for %zombie_duration%s.
+ZOMBIES:
+ZOMBIE DAMAGE:
+%ZOMBIE DAMAGE FROM STRENGTH:
+ZOMBIE DURATION:
+Aggron's Lucky Tibia
+After an ability is cast, it has a %refresh_pct%%% chance to be refreshed.
+%REFRESH CHANCE:
+Nivan Dice
+Grants %random_pct% enhanced chance for random effects to occur.
+Oblivion Pendant
+When casting an ability, deal damage equal to the mana spent in a %radius% unit radius.
+Side Gunner
+Gain %num_sidegunners% Side Gunner(s) which attack enemies with your attack every %sidegunner_fire_rate%s.
+SIDE GUNNERS:
+ATTACK INTERVAL:
+Oyo Malt Draught
+Gain %status_resist%%% Status Resistance.<br><br>Alternate between a %max_speed%%% movespeed bonus or %min_speed%%% movespeed slow every %speed_toggle_time%s. When below %health_threshold%%% health gain %max_hp_regen%%% Max HP Regen.
+%STATUS RESISTANCE:
+%HEALTH THRESHOLD:
+%MAX HP REGEN:
+Claszureme Cloak
+Grants a %dodge_chance_pct%%% chance to gain phased movement, invulnerability and %movement_speed% movement speed for %speed_duration%s when taking damage, once every %AbilityCooldown% seconds.
+%CHANCE:
+MOVEMENT SPEED:
+Chance to gain Chrono Speed.
+Gorgon's Gem
+%str_to_int%%% of your base Strength becomes Intelligence. Mana becomes an all-damage barrier. Spells restore mana equal to %mana_leech_from_spells%%% of the damage they deal.
+%MANA LEECH:
+Admiral's Cutlass
+Your next attack deals %damage_bonus% bonus damage and has %cleave_damage%%% cleave damage in a %cleave_distance% long and %cleave_ending_width% wide area.<br>Cooldown: %AbilityCooldown%s
+BONUS DAMAGE:
+%CLEAVE DAMAGE:
+CLEAVE RANGE:
+CLEAVE WIDTH:
+Next attack cleaves and deals bonus damage
+Stormcrafter's Armor
+Receiving more damage than %health_pct_threshold%%% max health knocks back enemies within %effect_radius% units to %bonus_knockback_distance% units past that range and damages them for %damage_pct%%% of that amount plus %int_damage_pct%%% of your Intelligence as magical damage. You become invulnerable for %invulnerability_duration%s.
+KNOCKBACK DISTANCE:
+%DAMAGE:
+%INTELLIGENCE AS DAMAGE:
+INVULNERABILITY DURATION:
+Qaldin's Pincer
+When killing an enemy, deal area damage equal to the excess damage dealt beyond their remaining health.
+Spectral Prowlers
+Become permanently phased and gain %bonus_movement_speed_pct%%% movement speed.<br><br>As you move, you leave a spectral trail that lasts %path_duration%s. Allies on the trail are phased and gain the same movement speed. Enemies on the trail take %damage_per_second% + %damage_agility_pct%%% of your Agility as pure damage per second.
+TRAIL DURATION:
+DAMAGE PER SECOND:
+%DAMAGE FROM AGILITY:
+Phased and gaining %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% movement speed.
+Shopkeeper Voucher
+Be able to reroll the shop twice per stage.
+Octarine Wand
+Every attack decreases the cooldowns of all abilities by %cooldown_reduction%s
+Trample Claws
+Moving %step_distance% units damages nearby enemies for %attack_reduction%%% of your attack damage in a %radius% area of effect.
+%ATTACK DAMAGE:
+RADIUS:
+DISTANCE PER TRAMPLE:
+Gatling Core
+Gain a stack of %attack_speed_per_stack% attack speed every time you attack (Up to a max of %max_stacks%). Moving removes all stacks.
+ATTACK SPEED PER STACK:
+MAX STACKS:
+Gaining %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT% attack speed.
+Paragon's Hammer
+Your attacks on enemies deal %bonus_pure_damage_pct%%% of your attack damage as bonus pure damage and grant a stack of Zeal. While you have Zeal, you can attack allies to consume a stack and heal them for %heal_percent%%% of your attack damage.
+Can have up to %max_stacks% Zeal stacks. Stacks reset upon a stage ending.
+%ATTACK DAMAGE AS HEAL:
+%ATTACK DAMAGE AS PURE DAMAGE:
+Paragon's Hammer - Zeal
+You can attack an ally to heal them.
+Attacks apply a stacking bleed to enemies that deals %katana_bleed_attack_damage_pct%%% of the original attack's damage as physical damage per second for %katana_bleed_duration%s.
+%BLEED DAMAGE PER SECOND:
+Frostburn Skull
+Dealing magical or pure damage to an enemy applies a stack of Frostbite for %duration%s. The debuff deals %base_damage% base damage, and each stack slows by %slow_pct%%% and deals %int_damage_pct%%% of your intelligence as additional magical damage per second.
+%SLOW PER STACK:
+STACK DURATION:
+Frostbite
+Slowed and taking magical damage over time.
+Riftshadow Crystal
+Gain a clone of yourself. The clone carries copies of your items, souvenirs and augments, and has 70%% of your max health. If either of you dies, you both die.
+Zaru'Kina Cape
+Every attack grants a stack which gives %movespeed_bonus%%% movement speed and %evasion_per_stack%%% evasion for %duration%s.
+Can have up to %max_stacks% stacks.
+%MOVEMENT SPEED PER STACK:
+%EVASION PER STACK:
+Gaining %dMODIFIER_PROPERTY_EVASION_CONSTANT%%% evasion and bonus movement speed.
+Block of Cheese
+%health_to_barrier_pct%%% of your max health is converted into an all-damage barrier. After %regen_delay% seconds without taking damage, the barrier regenerates %barrier_regen_pct%%% every second.
+Veil of Avernus
+%health_to_barrier_pct%%% of your max health is converted into an all-damage barrier. Every %AbilityCooldown% seconds receive a strong dispel and a new barrier.<br><br>When a barrier is fully depleted or replaced, it detonates, dealing damage equal to %explosion_damage_pct%%% of the barrier's maximum to enemies within %explosion_radius% range.
+%MAX HEALTH AS BARRIER:
+%BARRIER AS DAMAGE:
+EXPLOSION RADIUS:
+Nishai Totem
+Casting an ability stuns enemies within %aftershock_range% range for %stun_duration% seconds and deals %aftershock_damage% damage. Enemies killed by your abilities are launched away, dealing %body_damage% + %body_str_damage_pct%%% of your Strength as magical damage to enemies they pass through and stunning them for %stun_duration% seconds.
+STUN DURATION:
+STUN DAMAGE:
+LAUNCH DAMAGE:
+%LAUNCH STRENGTH DAMAGE:
+Old Pebble
+When acquired and each time you complete a combat stage, you grow %model_scale_pct%%% larger, permanently gaining %bonus_armor% armor, %bonus_damage% base attack damage and %move_speed% movement speed, but losing %attack_speed_reduction%%% attack speed.
+ARMOR PER GROWTH:
+BASE DAMAGE PER GROWTH:
+MOVEMENT SPEED PER GROWTH:
+Grown larger, gaining %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% armor, %dMODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE% base attack damage and %dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT% movement speed, but losing %dMODIFIER_PROPERTY_ATTACKSPEED_PERCENTAGE%%% attack speed.
+Spellslinger
+%mana_pct%%% of the mana used to cast abilities is recovered over %duration% seconds.
+Recovering mana from a cast spell.
+Phoenix Ash
+Upon dying, turn into a burning sun that burns nearby enemies for %burn_damage_per_second% + %str_damage_pct%%% of your Strength as magical damage per second. After %egg_duration% seconds the sun explodes, stunning nearby enemies for %stun_duration% seconds and reviving you with full health and refreshed abilities. The sun has %egg_attacks% pip health.<br><br>Can only trigger once per stage.
+BURN DAMAGE PER SECOND:
+%STRENGTH AS DAMAGE PER SECOND:
+PIP HEALTH:
+Supernova
+Explodes and revives its owner when this expires.
+Shopkeeper's Favor
+The first %free_rerolls% shop re-roll(s) each stage are free and do not raise the re-roll price.
+FREE REROLLS:
+Aziyog Scythe
+Killing an enemy grants cleave which grows %distance_per_kill% units per kill (%captain_kill_distance_multiplier%x for Captains). Each extension lasts %stack_duration% seconds. Melee attacks cleave for %cleave_damage_pct%%% damage.
+The bonus from kills can reach a maximum of %max_distance% units.
+CLEAVE GROWTH PER KILL:
+CAPTAIN KILL MULTIPLIER:
+Bonus cleave length in units.
+Jaw of the Vile
+Grants %lifesteal_pct%%% lifesteal. Permanently gain %health_per_creep_kills% max health for every %creep_kills_per_health% creeps you kill, and %health_per_captain_kill% max health for every Captain you kill.
+%LIFESTEAL:
+MAX HEALTH PER CAPTAIN:
+CREEP KILLS PER MAX HEALTH:
+MAX HEALTH PER CREEP KILLS:
+Bonus max health gained from kills.
+Snowball from Cobalt
+Enemies within %radius% units are slowed by %movement_slow_pct%%%, lose %attack_speed_slow% attack speed and take %physical_damage_amp_pct%%% more physical damage.
+%SLOW:
+ATTACK SPEED SLOW:
+%PHYSICAL DAMAGE TAKEN:
+Slowed and taking increased physical damage.
+Circlet of the Omniscience
+Healing a unit deals magical damage equal to %heal_to_damage_pct%%% of the healing to enemies within %radius% units. Bonus health regeneration also counts as healing.
+%HEALING AS DAMAGE:
+Staff of the Scion
+Every %AbilityCooldown%s, fires an Arcane Bolt at the closest enemy within %radius% units. The bolt deals %base_damage% + %int_damage_pct%%% of your Intelligence as magical damage.
+DAMAGE:
+Nothl Spear
+You no longer have mana. Your abilities have a health cost of %health_cost_multiplier%x their mana cost. Gain health regeneration equal to %health_regen_per_strength_pct%%% of your Strength. Your attacks burn enemies for %burn_damage_per_stack% magical damage per second for %burn_duration%s. Each attack adds a stack.
+%REGEN FROM STRENGTH:
+BURN DAMAGE PER STACK:
+Burning for %dMODIFIER_PROPERTY_TOOLTIP% magical damage per second.
+Yurnero's Katana
+Your attacks have a %crit_chance%%% chance to critically strike. The critical strike deals 100%% + %agility_crit_multiplier%%% per point of Agility.<br><br>Your next attack triggers a Swiftslash for %swiftslash_duration%s, granting %swiftslash_attack_speed% attack speed. Every Swiftslash attack critically strikes.<br>Cooldown: %AbilityCooldown%s
+%CRITICAL CHANCE:
+%CRITICAL DAMAGE PER AGILITY:
+SWIFTSLASH DURATION:
+SWIFTSLASH ATTACK SPEED:
+Swiftslash
+Slashing through nearby enemies. Every attack critically strikes.
+Swiftslash Cooldown
+Yurnero's Katana is recharging.
+Skeletal Grimoire
+Each kill raises a Skeleton Warrior or Skeleton Archer for %skeleton_duration%s. Skeletons fight on their own and cannot be controlled.<br><br>Skeleton Warriors have %warrior_health% health and deal %warrior_damage% damage. Skeleton Archers have %archer_health% health and deal %archer_damage% damage.<br><br>Max Skeletons: %max_skeletons%
+SKELETON DURATION:
+WARRIOR HEALTH:
+ARCHER HEALTH:
+WARRIOR DAMAGE:
+ARCHER DAMAGE:
+Seed Repeater
+Your attacks have a %acorn_shot_chance_pct%%% chance to fire an Acorn Shot at the target.
+%ACORN SHOT CHANCE:
+Bandit's Net
+Bushwhack's net also grows a tree where it lands, lasting %tree_duration% seconds.  Every tree you plant is a Bushwhack mine that detonates around itself every %pulse_interval% seconds.
+TREE DURATION:
+DETONATION INTERVAL:
+Conifer Caltrops
+While Scurry is active, you instantly plant a tree and once every %tree_distance% distance traveled.  The tree immediately fires an Acorn Shot at an enemy within %acorn_range% units of it that bounces %acorn_bounce_pct%%% as many times as Acorn Shot.
+TREE DISTANCE:
+%ACORN SHOT BOUNCES:
+ACORN RANGE:
+Squirrel Scope
+Sharpshooter can be learned at level 1 and gains +1 max level.<br><br>Killing an enemy Captain with Sharpshooter refreshes its cooldown and permanently grants %spell_amp_per_captain%%% Spell Amplification, up to %max_spell_amp_per_round%%% per stage.
+%SPELL AMP PER CAPTAIN:
+%MAX SPELL AMP PER STAGE:
+Spell Amplification increased by %fMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%% from Captains killed by Sharpshooter.
+Sea Legs
+While affected by X Marks the Spot, every %torrent_distance% distance you move summons a Torrent at your location that deals %torrent_power_pct%%% of its damage.
+%TORRENT DAMAGE:
+Captain's Wheel
+Ghostship can be learned at level 1 and gains +1 max level.<br><br>When Ghostship crashes, Torrents erupt at random points within %torrent_storm_radius% range of the crash site every %torrent_storm_interval% seconds for %torrent_storm_duration% seconds.
+Claddish Cutlass
+Tidebringer gains %tidebringer_charges% charges. Each enemy cleaved by Tidebringer grants %bonus_pct_per_stack%%% bonus movement speed and damage for %buff_duration% seconds, stacking up to %max_stacks% times.
+%SPEED AND DAMAGE PER STACK:
+Movement speed and damage increased by %fMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Tiny Boat
+Ghostship can be learned at level 1.<br><br>Casting Torrent sends a small Ghostship toward the Torrent, crashing as it erupts. The boat is %boat_factor_pct%%% the size of Ghostship, deals %boat_factor_pct%%% of its damage to enemies it passes through, and grants allied heroes %boat_factor_pct%%% of its Rum effect and duration.
+%BOAT FACTOR:
+Pyrebrand
+Press the Attack burns enemies within %burn_radius% range for magical damage per second equal to %burn_regen_pct%%% of the buffed unit's total health regeneration.
+%REGEN AS DAMAGE:
+Burning nearby enemies.
+Bronze Legion Emblem
+While enemies are within Overwhelming Odds' radius, every %AbilityCooldown% seconds a %odds_factor_pct%%% size Overwhelming Odds strikes a random enemy within that radius. It grants %odds_factor_pct%%% of its attack speed and Shard barrier.
+%ODDS BONUSES:
+Attack speed increased by %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT%.
+Bronze Legion Emblem Barrier
+All Damage Barrier from Bronze Legion Emblem.
+Stonehall Gauntlet
+Your attacks have a %courage_chance_pct%%% chance to trigger Moment of Courage without resetting its count. Allied heroes' attacks have half that chance to trigger a Moment of Courage counter-attack of their own.
+Commander's Warhorn
+Gladiators, Unite! can be learned at level 1 and gains +1 max level.<br><br>Gladiators Unite summons %trooper_count% invulnerable Stonehall Troopers that fight enemies inside its arena for its duration. Each Trooper's base attack damage is %trooper_base_damage% plus %trooper_base_damage_multiplier%x Gladiators Unite's max permanent damage per cast for Legion Commander, plus all the permanent bonus damage Legion Commander has earned from Gladiators Unite. Kills by Troopers grant Gladiators Unite's rewards to all allies in the arena.
+TROOPERS:
+Frosty Locket
+Crystal Nova has global cast range. Allies in Crystal Nova's area receive the Glacial Guard barrier from the cast plus %nova_damage_pct%%% of Crystal Nova's damage.
+%DAMAGE TO BARRIER:
+Miniature Igloo
+Frostbite lasts %bonus_duration% seconds longer and can target Crystal Maiden or allies. Friendly Frostbite does not root, heals for %heal_pct%%% of its damage, and enemies that attack the target are Frostbitten for %counter_duration_pct%%% of the duration.
+BONUS DURATION:
+%HEAL:
+%COUNTER FROSTBITE DURATION:
+Healing over time. Enemies that attack this unit are Frostbitten.
+Chilling Cane
+Once Arcane Aura is learned, gain a toggle ability. While toggled on, Crystal Maiden's spells cost %bonus_manacost_pct%%% more mana but deal %bonus_damage_pct%%% more damage.
+%BONUS DAMAGE:
+%BONUS MANA COST:
+Spells cost more mana but deal more damage.
+<h1>Toggle</h1>While active, Crystal Maiden's spells cost more mana but deal more damage. Strength scales with the Chilling Cane souvenir's level.
+Arctic Coat
+Freezing Field can be learned at level 1 and gains +1 max level.<br><br>Freezing Field becomes point targeted with %cast_range% cast range. While it is active, Crystal Maiden stays in place and right-clicking moves the field toward that point at %center_move_speed% speed.
+CAST RANGE:
+FIELD MOVE SPEED:
+Axe
+Every %trigger_attacks% attacks you perform or receive, spin and deal %damage_pct%%% of your attack damage as pure damage to enemies within %radius% units.
+ATTACKS PER HELIX:
+%HELIX DAMAGE:
+HELIX RADIUS:
+Counter Helix
+Attacks remaining until the next Counter Helix.
+Bright Feather
+Casting a unit-targeted ability unleashes a %beam_length% unit beam in the direction you face, dealing %damage_per_second% + %str_damage_pct%%% of your Strength as magical damage per second to enemies and healing allies for %heal_per_second% + %str_heal_pct%%% of your Strength as health per second.<br><br>The beam lasts %beam_duration%s and has a cooldown of %AbilityCooldown%s.
+%STRENGTH AS DAMAGE:
+HEAL PER SECOND:
+%STRENGTH AS HEALING:
+BEAM LENGTH:
+BEAM DURATION:
+Sun Beam
+Firing a beam of sunlight. Turn rate reduced.
+Sun Beam Cooldown
+Bright Feather is recharging.
+King's Pincer
+Applying a debuff to an enemy injects them with venom for %venom_duration%s. Envenomed enemies explode when they die, dealing %explosion_damage% + %explosion_pct%%% of your combined attributes as magical damage to enemies within %radius% units.
+EXPLOSION DAMAGE:
+%ATTRIBUTES AS DAMAGE:
+Caustic Finale
+Will explode on death.
+Rune Cache
+Gain the effect of a random power rune at %rune_effectiveness%%% effectiveness at the start of each stage and every %AbilityCooldown% seconds.
+%RUNE EFFECTIVENESS:
+Next Rune: Double Damage
+Runic Infusion will grant a Double Damage rune next.
+Next Rune: Haste
+Runic Infusion will grant a Haste rune next.
+Next Rune: Illusion
+Runic Infusion will grant an Illusion rune next.
+Next Rune: Regeneration
+Runic Infusion will grant a Regeneration rune next.
+Next Rune: Arcane
+Runic Infusion will grant an Arcane rune next.
+Next Rune: Shield
+Runic Infusion will grant a Shield rune next.
+Grand Magus Staff
+Whenever you or an allied unit within %curiosity_radius% units casts an ability, gain %curiosity_per_cast% Curiosity for %curiosity_duration%s. Killing a captain with an ability grants %curiosity_per_captain_kill% permanent Curiosity.<br><br>Each Curiosity grants %curiosity_attack_damage% base attack damage, %curiosity_modifier_amp%%% buff and debuff duration, and %curiosity_aoe_bonus% AoE bonus.
+%BUFF AND DEBUFF DURATION PER CURIOSITY:
+AOE BONUS PER CURIOSITY:
+CURIOSITY PER CAST:
+PERMANENT CURIOSITY PER CAPTAIN KILL:
+Gaining %dMODIFIER_PROPERTY_BASEATTACK_BONUSDAMAGE% base attack damage, bonus buff and debuff duration, and %dMODIFIER_PROPERTY_AOE_BONUS_CONSTANT_STACKING% AoE bonus.
+Fish
+Fishing Pole
+Blocks %damage_block% physical damage from each attack. Every %damage_cleanse% damage you take applies a strong dispel to you.<br><br>Killing a Captain, or a Captain dying with one of your debuffs on it, drops a fish. Eating a fish permanently grants %fish_attack_range% attack range and %fish_damage_block% damage block.
+ATTACK RANGE GAINED:
+BONUS DAMAGE BLOCK GAINED:
+DAMAGE BLOCK:
+DAMAGE PER DISPEL:
+DAMAGE BLOCK PER FISH:
+ATTACK RANGE PER FISH:
+Kraken Shell
+Fish have granted %dMODIFIER_PROPERTY_TOOLTIP% attack range and %dMODIFIER_PROPERTY_TOOLTIP2% damage block.
+Rigwarl's Backplate
+Take %side_damage_reduction%%% less damage from the sides and %back_damage_reduction%%% less damage from behind.<br><br>Every %AbilityCooldown%s, and every %quill_damage_threshold% damage taken from behind, releases a Quill Spray that deals %quill_base_damage% physical damage to enemies within %quill_radius% units. Each hit adds %quill_stack_damage% damage to later Quill Sprays on that enemy for %quill_stack_duration%s, up to %quill_max_damage%.
+%BACK DAMAGE REDUCTION:
+%SIDE DAMAGE REDUCTION:
+QUILL DAMAGE THRESHOLD:
+QUILL DAMAGE:
+QUILL STACK DAMAGE:
+Quill Spray
+Taking extra damage from Quill Spray.
+Explosive Boots
+Plant a Proximity Mine every %distance_per_mine% units you walk. Mines arm after %activation_delay%s and explode when an enemy comes within %trigger_radius% units, dealing %mine_damage% magical damage to enemies within %explosion_radius% units.<br><br>Enemies hit receive a stacking %magic_resist_reduction%%% magic resistance reduction debuff for %debuff_duration%s.
+DISTANCE PER MINE:
+MINE DAMAGE:
+%MAGIC RESISTANCE REDUCTION:
+Magic resistance reduced by %dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%%.
+Keen Beacon
+Every %casts_per_drop% spells you cast drops %turret_count% turrets around you. The drop deals %drop_damage% magical damage to enemies within %drop_radius% units and knocks them back.<br><br>Each turret fires a missile every %missile_spawn_interval%s for %turret_duration%s. Missiles deal %missile_damage% + %missile_int_damage_pct%%% of your Intelligence as magical damage and %splash_pct%%% of that to enemies within %radius_explosion% units.
+TURRETS:
+MISSILE DAMAGE:
+%MISSILE INTELLIGENCE DAMAGE:
+DROP DAMAGE:
+MISSILE INTERVAL:
+TURRET DURATION:
+Spells left to cast before the next turret drop.
+SUMMONING
+Olympian Gauntlets
+Your attacks have a %proc_chance_pct%%% chance to release an Arc Lightning that deals %int_damage_multiplier%x your intelligence as magical damage and jumps between up to %jump_count% enemies within %radius% units.
+INTELLIGENCE AS DAMAGE:
+%PROC CHANCE:
+BOUNCE RADIUS:
+Monkey's Paw
+Grants the Tree Dance and Primal Spring abilities, letting you leap into the treetops and pounce on enemies below.
+Tree Dance
+Leap onto a target tree, and from tree to tree within %perched_jump_distance% units. While perched you can attack and cast spells. Moving, or targeting something out of range, hops you back down. Springing out with Primal Spring puts Tree Dance on a %spring_cooldown%s cooldown.
+Primal Spring
+Can only be cast while perched in a tree. Channel to launch yourself out of the tree, dealing up to %impact_damage% damage and slowing by %impact_movement_slow%%% in a %impact_radius% radius. Damage and slow scale with how long you channelled.
+Overprotective Wisps
+Taking more than %damage_threshold% damage summons a healing wisp who heals you and nearby allies for %wisp_heal_pct%%% max HP/second. Can have up to %wisp_max_count% wisps.
+Summoned a healing wisp.
+Razzil's Midas Tonic
+Killing a unit drops a gold bag which awards %min_bonus_gold% to %max_bonus_gold% gold.
+MIN GOLD:
+MAX GOLD:
+Chaotic Sacrifice
+When a stage starts or when you die, summon a controllable golem which lasts for %golem_duration%s. The Golem has %golem_hp% max health, %golem_health_regen% health regen, %golem_armor% armor, deals %golem_dmg% attack damage, 
+GOLEM HEALTH:
+GOLEM HEALTH REGEN:
+GOLEM ARMOR:
+GOLEM ATTACK DAMAGE:
+Slom Whistle
+Gain %hawk_count% Raptors that orbit around you and dive bomb nearby enemies for %dive_damage% + %dive_damage_strength_pct%%% of your Strength as damage, rooting them for %dive_root_duration%s.
+RAPTORS:
+DIVE DAMAGE:
+%DIVE DAMAGE FROM STRENGTH:
+Lightning General's Hat
+After casting an ability, your next %charges_per_cast% attacks will deal damage in a %overload_aoe% radius equal to %max_mana_pct_damage%%% your max mana.
+ATTACKS:
+%MAX MANA AS DAMAGE:
+Empowered
+Your next attacks will deal damage in an area based on your max mana.
+Taurhorn Hooves
+Gain a new ability to charge towards a unit at them with %movement_speed% bonus movement speed, stunning enemies you pass through and damaging them with %movement_speed_damage_multiplier%%% your movement speed.
+Charge of Darkness
+Charge at a target enemy with %movement_speed% bonus movement speed, stunning enemies you pass through and damaging them with %movement_speed_damage_multiplier%%% of your movement speed. Stuns the target for %stun_duration%s on arrival.
+Shodo Tanto
+The highest health enemy within %search_radius% units becomes Marked for %vuln_duration%s. Attacking the Marked target deals %base_crit_pct%%% Critical Damage and stuns for %stun_duration%s to them and all enemies within %splash_radius% units.<br><br>The next Mark gets applied after %AbilityCooldown%s.
+%CRITICAL DAMAGE:
+Damathryx' Belt
+Units affected by Surge heal %heal_amount% health for every %heal_distance% units traveled.
+HEAL AMOUNT:
+Quantum Knuckles
+Each enemy pulled by Vacuum grants %int_per_enemy% Intelligence for %buff_duration%s. While active, your attacks cleave for %cleave_pct%%% of their damage in an area %cleave_radius_pct%%% the size of Vacuum's radius.
+INTELLIGENCE PER ENEMY:
+%CLEAVE:
+Gaining %dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS% Intelligence and cleaving attacks.
+Ishkafel's Kaleidoscope
+Ion Shell can target the ground, creating an Ion Shell at that location that lasts %ground_duration_pct%%% as long, but can no longer target enemies. Enemies inside any of your Ion Shells are slowed by %movement_slow_pct%%%.
+%MOVEMENT SLOW:
+Movement speed slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Pocket Mirror
+Wall of Replica can be learned at level 1 and gains +1 max level.<br><br>Whenever you cast a spell, create a Wall of Replica illusion of yourself that lasts %illusion_duration%s.
+ILLUSION DURATION:
+Rocket Rig
+Rocket Barrage lasts %bonus_duration% second(s) longer.<br><br>Rocket Barrage becomes ally or ground targeted with %cast_range% cast range. Targeting an ally makes them fire the barrage. Targeting the ground deploys a turret that fires the barrage and is invulnerable to enemies.
+Gyrocopter gains %num_sidegunners% Side Gunners that attack enemy units in a %attack_radius% unit radius every %sidegunner_fire_rate%s with his attack.
+Side Gunners can attack even while Gyrocopter is disabled.
+%ITEM POTENCY:
+Rocket Barrage
+Launches a salvo of rockets at nearby enemy units in a radius around the Gyrocopter. Lasts %barrage_duration% seconds.
+Aurel's new craft has an increased payload for rockets, enhancing their rapid-fire capabilities.
+Rocket Barrage can't hit units Gyrocopter has no vision over.
+ROCKETS PER SECOND:
+ROCKET DAMAGE:
+Firing salvos of rockets.
+Homing Missile
+Fires a homing missile to seek the targeted enemy unit. The missile gains speed over time, dealing damage and stunning when it impacts the target.<span class='DarkCarnivalChange'> Impacted enemies take increased damage for a limited duration.</span>
+Homing Missiles now constantly fires the current level of Rocket Barrage in a %shard_radius% area of effect after %shard_delay% second of being cast. This Rocket Barrage prioritizes the Homing Missile target.
+The biggest missile Aurel could possibly attach to his craft, The Bomb has carefully calculated aerodynamics and explosives for maximum impact.
+Creeps and illusions deal 25% damage to the missile.
+The crosshair effect is visible to allies only.
+The missile will follow and hit invisible units.
+
+%DAMAGE AMPLIFICATION:
+DAMAGE AMPLIFICATION DURATION:
+Aviator's Radio
+Call Down can be learned at level 1.<br><br>When Homing Missile hits its target, it calls in a single Call Down strike at the target's location with %call_down_power_pct%%% of its damage and slow duration.
+%CALL DOWN POWER:
+Napalm Array
+Every shot from Flak Cannon's first %napalm_volleys% attack(s) leaves a trail of fire along its path for %trail_duration% seconds, dealing %attack_damage_pct%%% of Gyrocopter's attack damage to enemies in it every %burn_interval% seconds.
+%BURN DAMAGE:
+NAPALM ATTACKS:
+Wingman's Badge
+Call Down can be learned at level 1 and gains +1 max level.<br><br>Each Call Down strike summons %wingman_count% wingmen that fly over the battlefield, hitting every enemy in range with Rocket Barrage.
+WINGMEN:
+Dragon Wings
+Dragon Slave gains %bonus_cast_range% cast range.<br><br>While Dragon Slave is on alt-cast, Lina rides it to the target location, invulnerable and out of the world until she arrives.
+Brightest Core
+When Light Strike Array lands, it shoots out %projectile_count% fireballs toward the closest enemies within Lina's attack range. Each fireball flies at her attack projectile speed and attacks every enemy it passes through.
+FIREBALLS:
+Smoldering Soul
+Lina's attacks apply Slow Burn based on their damage, at %burn_power_pct_per_stack%%% power per Fiery Soul stack.
+%BURN POWER PER STACK:
+Splintered Bolt
+Laguna Blade can be learned at level 1 and gains +1 max level.<br><br>Laguna Blade deals %bonus_damage% more damage. Casting it also fires %additional_targets% extra bolts at the highest health enemies in a cone in front of Lina, one every %bolt_interval% seconds. Extra bolts can hit the same target if no other targets are around.
+EXTRA BOLTS:
+Lifeline Chain
+Timber Chain can target allied heroes. Timbersaw chains to the ally and pulls himself to them, damaging enemies along the way, then grants the ally a fully stacked Reactive Armor buff. Timbersaw and the ally both gain a barrier that blocks damage equal to %barrier_pct%%% of Timber Chain's damage for %barrier_duration% seconds.
+%BARRIER STRENGTH:
+BARRIER DURATION:
+Protected by a fully stacked Reactive Armor.
+Lifeline Chain Barrier
+Blocks incoming damage of all types.
+Adept's Talon
+Shodo Sai can parry any type of damage. Attacks that trigger a parry mark have %lifesteal_pct%%% lifesteal.
+%PARRY MARK LIFESTEAL:
+Kraw's Old Faithful
+Raptor Dance can be learned at level 1.<br><br>Grappling Claw's attack has %lifesteal_pct%%% lifesteal.<br><br>Casting Grappling Claw leaves an image behind at your starting position, every %slash_distance% distance you are pulled, and where you land. After %image_slash_delay% second, each image performs a Raptor Dance strike with %image_raptor_factor_pct%%% of its radius and damage.
+%GRAPPLING CLAW LIFESTEAL:
+%RAPTOR DANCE STRENGTH:
+STRIKE DISTANCE:
+Resonant Uchigatana
+Echo Slash width is increased by %katana_radius%. Each Echo Slash strike is followed half a strike interval later by an echo slashing backwards from where Kez started.
+WIDTH BONUS:
+Shadowhawk's Charm
+Raven's Veil can be learned at level 1 and gains +1 max level.<br><br>Raven's Veil also grants its buff to allies as it spreads. Triggering a mark reduces the cooldown of Kez's ability with the longest cooldown and its paired ability by %cooldown_reduction%s, and grants %invis_duration%s of Raven's Veil invisibility.
+COOLDOWN REDUCTION:
+INVISIBILITY DURATION:
+Warped Saw
+Chakram can be learned at level 1 and gains +1 max level.<br><br>Once Chakram is learned, grants Twisted Chakram, which launches a second independent Chakram that follows a curved path and returns to Timbersaw, damaging and slowing enemies it passes through.
+Barbed Plate
+Chakram can be learned at level 1.<br><br>For every %stacks_per_chakram% active Reactive Armor stacks, a miniature chakram orbits Timbersaw, dealing %damage_pct%%% of Chakram's pass damage as pure damage to enemies it passes through. Each chakram can hit the same enemy once every %hit_interval% seconds.
+STACKS PER CHAKRAM:
+%CHAKRAM PASS DAMAGE:
+Whirlwind Rig
+Timber Chain triggers Whirling Death at %whirling_death_pct%%% power when it latches and again when Timbersaw arrives.
+%WHIRLING DEATH POWER:
+Revenant Charm
+The Calling no longer forms a ring. Instead, its revenants rise as invulnerable spirits that hunt nearby enemies, moving at a speed equal to The Calling's radius. Each revenant attack deals The Calling's damage and applies its silence and slow. Revenants last as long as The Calling and attack every %base_attack_time% seconds.
+REVENANT BASE ATTACK TIME:
+Deadeye Flintlocks
+When Gunslinger procs, both the main shot and the offhand shot ricochet onward from their targets like a Dead Shot bounce, dealing %bounce_strength_pct%%% of Dead Shot's damage to enemies in its path. The bounce stops at the first hero or Captain it hits. Puts Gunslinger on cooldown, and cannot trigger while Gunslinger is on cooldown. Requires Dead Shot to be learned.
+%BOUNCE STRENGTH:
+Restless Stage
+When Dead Shot hits an enemy, a revenant rises and circles where it was struck for up to %revenant_duration% seconds. It vanishes after one full circle or after striking %revenant_hits% time(s), dealing The Calling's damage and silence to the enemies it touches. Each enemy can only be struck once per revenant. Hitting a Captain raises %captain_revenant_count% revenants. Requires The Calling to be learned.
+REVENANT DURATION:
+REVENANT HITS:
+Veilwalker's Shroud
+Pierce the Veil can be learned at level 1 and gains +1 max level.<br><br>While Pierce the Veil is active, Muerta gains %bonus_movespeed_pct%%% movement speed and flying movement. Each kill extends Pierce the Veil by %kill_extension%s, or %captain_kill_extension%s for captains and bosses.
+CAPTAIN KILL EXTENSION:
+KILL EXTENSION:
+Medic Spring
+While casting Blast Off!, right-click allied heroes within %passenger_radius% range to load them in, or have allies right-click Techies to climb aboard. Loaded allies are carried along with him. When he lands, Techies, the allies he carried, and allies in the explosion are healed for %heal_pct%%% of Blast Off!'s damage.
+PASSENGER RADIUS:
+Spare Coil
+Reactive Tazer's explosion radius is increased by %bonus_explosion_radius% and causes it to periodically shock nearby enemies within Reactive Tazer's explosion radius every %attack_rate% second(s).<br><br>Reactive Tazer can also target the ground to place a Tesla Coil that shocks enemies and that lasts twice as long as Reactive Tazer's duration, exploding when it expires.
+The coil cannot be attacked or killed, and its damage scales with your Reactive Tazer.
+BONUS TAZER RADIUS:
+ATTACK RATE:
+Cluster Charge
+When a Sticky Bomb explodes, it releases %extra_bombs% more Sticky Bombs, each dealing %damage_falloff_pct%%% less damage.
+A Sticky Bomb only targets a unit that was already bombed in the same chain when no other enemy is in range.
+EXTRA BOMBS:
+%DAMAGE FALLOFF:
+Bombastic Ordnance
+Proximity Mines can be learned at level 1 and gains +1 max level.<br><br>When Techies steps within %trigger_radius% units of one of his Proximity Mines, it detonates instantly, launching him %launch_distance% units forward. The explosion's area is %aoe_pct%%% of normal, and enemies caught in it are knocked %knockback_distance% units away from the mine.
+%EXPLOSION AREA:
+LAUNCH DISTANCE:
+Drum Magazine
+While Take Aim is active, each attack Sniper fires grants a stacking +%attack_speed_per_attack% attack speed for the rest of the duration.
+ATTACK SPEED PER ATTACK:
+Sawed-off Barrel
+Headshot can be cast to fire Sniper's attack at every enemy in a %distance% range cone in front of him. Each enemy hit takes a guaranteed Headshot with %headshot_multiplier%x slow and %knockback_pct%%% of that multiplier as knockback.<br><br>Cooldown: %cooldown%s. Mana cost: %mana_cost%.
+RANGE:
+SLOW MULTIPLIER:
+Training Scope
+Assassinate can be learned at level 1 and gains +1 max level.<br><br>Assassinate punches through into a cone behind the target, dealing %cone_damage_pct%%% of its damage to everything caught in it. Each Captain killed by Assassinate permanently grants Sniper +%captain_agility_gain% agility, +%captain_damage_gain% Assassinate damage, and %cast_point_reduction_pct%%% Assassinate cast time reduction, up to %max_cast_point_reduction_pct%%%.
+%CONE DAMAGE:
+CONE RANGE:
+AGILITY PER CAPTAIN KILL:
+ASSASSINATE DAMAGE PER CAPTAIN KILL:
+%CAST TIME REDUCTION PER CAPTAIN KILL:
+%MAX CAST TIME REDUCTION:
+Agility increased by %dMODIFIER_PROPERTY_STATS_AGILITY_BONUS% and Assassinate damage increased by %dMODIFIER_PROPERTY_TOOLTIP% from Captains killed by Assassinate.
+Flak Bombs
+Enemies that die under Shrapnel explode, stunning enemies within %radius% units for %stun_duration%s and dealing %damage_pct%%% of the Shrapnel damage they took.
+%SHRAPNEL DAMAGE DEALT:
+Spread Shooter
+Lil' Shredder attacks also fire at %extra_targets% additional enemies.
+EXTRA TARGETS:
+Sugarsnaps
+Firesnap Cookie heals its target for the cookie's impact damage. After landing, the target gains %bonus_movement_speed%%% movement speed for %duration%s.
+Moving %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% faster.
+Autocannon
+Mortimer Kisses can be learned at level 1 and gains +1 max level.<br><br>While Mortimer Kisses is active, Snapfire blasts the closest enemy within %radius% range with Scatterblast every %AbilityCooldown%s.
+Dragon Shells
+Mortimer Kisses can be learned at level 1.<br><br>Scatterblast gains %bonus_charges% charges. Enemies hit by Scatterblast are knocked back %knockback_distance% units and burned by Mortimer Kisses' magma for the duration of its pools.
+CHARGES:
+KNOCKBACK DURATION:
+Dimensional Blade
+Astral Step can be learned at level 1 and gains +1 max level.<br><br>After casting Astral Step, Void Spirit's next attack cleaves %cleave_distance% units ahead of him. Every enemy caught in the cleave is struck and marked by Astral Step.
+CLEAVE DISTANCE:
+CLEAVE STARTING WIDTH:
+CLEAVE ENDING WIDTH:
+The next attack cleaves, marking every enemy it hits.
+Rift Aid Kit
+Increases Dissimilate's phase duration to %phase_duration% seconds.<br>Void Spirit can load allied units into Dissimilate who are within %passenger_radius% units. Additionally opens a portal next to every allied hero not nearby. Loaded allies travel with him to the exit portal and upon exiting, all receive a heal for %heal_pct%%% of Dissimilate's damage.
+%HEAL FROM DISSIMILATE DAMAGE:
+Reverberating Gloves
+While Resonant Pulse's barrier is up, Void Spirit gains attack speed equal to %attack_speed_pct%%% of the barrier's full amount, even as the barrier takes damage.
+%BARRIER AS ATTACK SPEED:
+Aether Echoes
+Astral Step can be learned at level 1.<br><br>Whenever Void Spirit teleports, including Astral Step and Dissimilate, he leaves an Aether Remnant at the start and end of the teleport, each one facing the other. These remnants last %remnant_duration% seconds and have %remnant_effectiveness_pct%%% of Aether Remnant's damage and pull duration. Requires Aether Remnant to be learned.
+REMNANT DURATION:
+%REMNANT EFFECTIVENESS:
+Bottomless Gullet
+When Catchy Lick kills its primary target, Largo permanently gains %strength_per_kill% Strength (%captain_strength_multiplier%x from Captains) and gains a barrier that blocks damage of all types equal to %barrier_strength_multiplier%x his Strength for %barrier_duration% seconds.
+STRENGTH PER KILL:
+CAPTAIN STRENGTH MULTIPLIER:
+BARRIER STRENGTH MULTIPLIER:
+Bonus Strength gained from Catchy Lick kills.
+Bottomless Gullet Barrier
+Frogling Flippers
+Frogstomp deals %damage_pct_per_strength_step%%% more damage for every %strength_step% Strength Largo has.
+STRENGTH PER STEP:
+%DAMAGE PER STEP:
+Swan Song Score
+Enemies that die with Croak of Genius damage still remaining explode, dealing %explosion_pct%%% of the remaining damage to enemies within %radius% units.
+%REMAINING DAMAGE DEALT:
+Stomping Metronome
+Amphibian Rhapsody can be learned at level 1 and gains +1 max level.<br><br>Whenever Largo hits a song on the beat during Amphibian Rhapsody, a single-pulse Frogstomp dealing %frogstomp_damage_pct%%% of Frogstomp's damage flies out at a random enemy within %search_radius% units.
+SEARCH RADIUS:
+%FROGSTOMP DAMAGE:
+Starcaller's Sight
+Starstorm becomes a channeled ability cast at a target area up to %cast_range% units away. While Mirana channels, for up to %max_channel_time% seconds, a meteor strikes a random enemy in the area every %starstorm_interval% seconds. Each Starstorm secondary target adds another meteor per strike.
+MAX CHANNEL TIME:
+STARSTORM INTERVAL:
+Moonlit Fletching
+Killing a Captain or Boss with Sacred Arrow permanently increases Sacred Arrow's damage by %damage_per_kill_pct%%%.
+%DAMAGE PER KILL:
+Sacred Arrow damage increased by %dMODIFIER_PROPERTY_TOOLTIP%%% from Captains and Bosses it has killed.
+Moonstrider Saddle
+Mirana is immune to debuffs and damage during Leap. When she lands, allies within %ally_radius% units also gain Leap's bonuses, and Mirana and those allies gain Moonlight Shadow and %magic_resistance%%% magic resistance for the duration of Leap's bonuses. Moonlight Shadow's invisibility has a %fade_delay% second fade delay.
+ALLY RADIUS:
+FADE DELAY:
+%MAGIC RESISTANCE:
+Invisible while not attacking or casting. +%dMODIFIER_PROPERTY_MAGICAL_RESISTANCE_BONUS%%% magic resistance.
+Sunburst Quiver
+Solar Flare can be learned at level 1 and gains +1 max level.<br><br>Casting Solar Flare gives Mirana and her allies' attacks %quiver_bonus_pct%%% of Celestial Quiver's bonus magical damage and item potency for the duration.
+%QUIVER BONUS:
+Attacks deal bonus magical damage and have bonus item potency.
+Miasma Fang
+Once every %AbilityCooldown% seconds, when an enemy affected by Venomous Gale dies, a ring of Poison Nova expands from where it died out to %radius% units. Enemies it touches take magic damage equal to Venomous Gale's damage per tick every second and lose %magic_resist_reduction%%% magic resistance for %duration% seconds.
+Taking magic damage every second and magic resistance reduced by %dMODIFIER_PROPERTY_TOOLTIP%%%.
+Serpent Locket
+Attacks by allies under the effect of Snakekiss instantly deal %burst_damage_pct%%% of the target's remaining Poison Sting damage, consuming it. If the target has no Poison Sting, the attack applies it instead.<br><br>Snakekiss also sacrifices itself to strong dispel the next %dispel_count% debuff(s) enemies apply to its target.
+%BURST DAMAGE:
+DEBUFFS DISPELLED:
+The next debuffs from enemies are strong dispelled. Snakekiss ends after the last one.
+Nesting Urn
+Casting Plague Ward absorbs your other Plague Wards within %absorb_radius% units into a greater Plague Ward with a refreshed duration, %health_pct%%% of their combined max health and %damage_pct%%% of their combined damage.
+ABSORB RADIUS:
+%COMBINED HEALTH:
+%COMBINED DAMAGE:
+Spiteblood Gland
+Noxious Plague can be learned at level 1 and gains +1 max level.<br><br>Once every %AbilityCooldown% seconds, when Venomancer loses more than %health_loss_pct%%% of his max health within %health_loss_window% seconds, he spreads Noxious Plague to the attacker. That plague deals %plague_damage_pct%%% of its impact damage and damage per second.<br><br>Venomancer takes %damage_reduction_pct%%% less damage from enemies affected by his Noxious Plague.
+%HEALTH LOSS THRESHOLD:
+%PLAGUE DAMAGE:
+%DAMAGE REDUCTION:
+Recent damage taken, as a percentage of the amount needed to spread Noxious Plague to the attacker.
+Trick Hatchets
+After switching to Ranged Form, Troll Warlord's first attack also throws a Whirling Axe (Ranged) at each of up to %axe_count% different random enemies within %search_radius% range. After switching to Melee Form, his first attack releases a single Whirling Axe (Melee) that whirls around him.<br>Cooldown: %AbilityCooldown%s
+%+MELEE AXE ORBIT:
+RANGED AXES:
+Berserker's Kit
+Whirling Axes always apply Berserker's Rage effects. Whirling Axes (Ranged) always Maim, and Whirling Axes (Melee) always Ensnare, at %rage_effect_pct%%% of their normal damage and duration.
+%MAIM/ENSNARE EFFECT:
+Rage Band
+Fervor keeps %switch_stacks_kept_pct%%% of its stacks when Troll Warlord switches targets. When his Fervor target dies, he releases a ranged attack for each Fervor stack, each at a different random enemy in attack range, dealing %rage_attack_damage_pct%%% damage.
+%STACKS KEPT:
+%RAGE ATTACK DAMAGE:
+Hypnotic Salts
+Battle Trance can be learned at level 1 and gains +1 max level.<br><br>When Troll Warlord kills an enemy during Battle Trance, its duration is extended by %duration_per_kill% seconds, or %duration_per_captain_kill% seconds for captains and bosses.
+DURATION PER KILL:
+DURATION PER CAPTAIN KILL:
+Raging Rotor
+Counter Helix can be activated for %mana_cost% mana and has no cooldown. Activating it %trigger_casts% times within %trigger_window% seconds sends Axe into a frenzy: he takes flight and automatically Counter Helixes every %frenzy_helix_interval% seconds for %frenzy_duration% seconds.
+FRENZY DURATION:
+Raging Rotor - Spin Count
+Activate Counter Helix again quickly to take flight.
+Flying and automatically Counter Helixing.
+Bloody Banner
+Berserker's Call stays active around Axe for %active_duration% seconds, taunting enemies that come near him. Each new enemy taunted extends the duration by %duration_per_taunt% seconds and grants Axe %armor_per_taunt% bonus armor. Attacks from taunted enemies count as %taunted_attack_counter% attacks towards Counter Helix.
+ACTIVE DURATION:
+DURATION PER TAUNT:
+ARMOR PER TAUNT:
+Taunting nearby enemies. Gaining %fMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS% bonus armor from enemies taunted.
+Executioner's Whetstone
+Each creep Axe kills with Culling Blade adds %damage_per_creep% pure damage to his next Culling Blade that lands near a Captain or Boss. That Culling Blade deals the bonus damage to every enemy it hits.
+DAMAGE PER CREEP:
+Next Culling Blade that lands near a Captain or Boss deals %dMODIFIER_PROPERTY_TOOLTIP% bonus pure damage to every enemy it hits.
+Bloody Stew
+Battle Hunger's healing and lifesteal also restore health to allies within %ally_heal_radius% units of the affected unit at %ally_heal_pct%%% efficiency.
+%ALLY HEAL EFFICIENCY:
+ALLY HEAL RADIUS:
+Ultimyr Hellchains
+Applying a debuff to an enemy fatally bonds it for %bond_duration%s. When you damage a Fatally Bonded enemy, every other enemy you have Fatally Bonded takes %damage_share_pct%%% of that damage.
+BOND DURATION:
+%DAMAGE SHARED:
+Fatally Bonded
+Takes a share of the damage dealt to other Fatally Bonded enemies.
+Ball of Light
+Spawn a spirit every %AbilityCooldown%s, up to %spirit_count%. Spirits explode upon hitting Captains, dealing %explosion_damage% + %explosion_damage_attributes_pct%%% of your combined attributes as damage, and pass through normal units for %pass_damage_pct%%% of their explosion damage.
+MAX SPIRITS:
+%EXPLOSION DAMAGE FROM ATTRIBUTES:
+%PASS-THROUGH DAMAGE:
+Azwraith's Spear
+Your attacks have a %proc_chance_pct%%% chance to create an illusion that attacks your target for %illusion_duration%s. Illusions deal %tooltip_illusion_damage%%% damage and take %tooltip_total_illusion_damage_in_pct%%% damage. Illusions have a %illusion_proc_chance_pct%%% chance to create illusions with half the duration. Up to %max_illusions% illusions can exist at once.
+MAX ILLUSIONS:
+%ILLUSION CHANCE:
+%ILLUSION DAMAGE DEALT:
+%ILLUSION DAMAGE TAKEN:
+Souvenirs
+Activates your souvenirs that can be activated.
+Rizzrak's Saw
+Casting an ability whirls extremely sharp edges around you, dealing %whirling_damage% pure damage to enemies within %whirling_radius% units and cutting down trees, with %tree_damage_scale% bonus damage per tree. You gain %attribute_per_unit% of each attribute per enemy hit for %duration%s.
+BONUS DAMAGE PER TREE:
+ATTRIBUTES PER ENEMY:
+Loomkeeper's Chausses
+Press your neutral item key to gain max movement speed and become invisible for %duration%s. Passing through units deals %damage% magical damage to each enemy you touch. Cooldown: %AbilityCooldown%s
+Loomkeeper's Chausses Cooldown
+Loomkeeper's Chausses is recharging.
+Unicycle
+Press your neutral item key to mount a unicycle. While riding, you turn sharply toward where you click, can still attack and cast spells, and ride through enemies, dealing %damage% magical damage to each enemy you hit. Press your neutral item key, Stop or Hold to dismount.
+MAX SPEED:
+Riding a unicycle. Press Stop or Hold to dismount.
+Calming Mask
+Standing still without attacking or casting for %still_duration%s turns you into a Healing Ward. While you are a ward, you and allies within %aura_radius% units heal %heal_pct%%% of their max health per second.
+STAND STILL TIME:
+%MAX HEALTH HEALED PER SECOND:
+Healing Ward
+You are a Healing Ward. Moving, attacking or casting turns you back.
+Healing %dMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%% of max health per second.
+Shadow Priest's Chasuble
+When you or an ally within %trigger_range% units takes over %trigger_damage% damage at once, release a Shadow Wave toward them that bounces up to %max_targets% times. Allies hit heal %damage% and enemies hit take %damage% physical damage. Allies hit gain %armor_change% armor and enemies hit lose %armor_change% armor for %armor_duration%s.
+DAMAGE TO TRIGGER:
+HEAL/DAMAGE:
+MAX TARGETS:
+ARMOR CHANGE:
+Shadow Wave
+Armor changed by %dMODIFIER_PROPERTY_PHYSICAL_ARMOR_BONUS%.
+Voodoo Staff
+Casting your ultimate summons a Death Ward at your location for %ward_duration%s. The ward attacks nearby enemies for %damage% pure damage, and its attacks bounce up to %max_bounces% times between enemies within %bounce_radius% units.<br><br>Cooldown: %AbilityCooldown%
+WARD DURATION:
+DAMAGE PER ATTACK:
+MAX BOUNCES:
+Frogling Bell
+Casting a spell or applying a buff to an ally summons a Frogling for %frogling_duration%s that plays a song every %song_interval%s. Each new Frogling plays the next song in turn:<br><br>Bullbelly Blitz: deals %burst_damage% magical damage to nearby enemies and gives allied heroes %magic_damage_bonus%%% of attack damage as bonus magical damage and %spell_amp_bonus%%% spell amplification.<br>Hotfeet Hustle: gives allies %movespeed_bonus_burst%%% movement speed and %slow_resistance%%% slow resistance.<br>Island Elixir: heals allied heroes for %heal_burst%.
+FROGLING DURATION:
+SONG INTERVAL:
+ISLAND ELIXIR HEAL:
+BULLBELLY BLITZ DAMAGE:
+Xin's Flame
+When you teleport or are moved by an allied spell or item, leave a Fire Remnant of yourself which lasts for %remnant_duration%s. Right-click a remnant to dash to it, dealing %damage% magical damage to enemies you pass through and to enemies within %burst_radius% units of the remnant when you arrive.
+Up to %max_remnants% remnants can exist at once. You are invulnerable while dashing.
+DASH DAMAGE:
+MAX REMNANTS:
+BURST RADIUS:
+Porter's Gauntlets
+Dispose grabs every unit within %grab_radius% units of the target and holds them overhead for up to %hold_duration% seconds. While holding, Dispose is replaced by Throw, which hurls all held units to a location up to Dispose's throw distance plus %bonus_throw_range% units away, dealing Dispose's damage plus %damage_per_thrown_enemy% for each thrown enemy, and Dispose's slow, to enemies in the landing area.
+Targeting an enemy grabs nearby enemies. Targeting an ally grabs nearby allies.
+GRAB RADIUS:
+BONUS THROW RANGE:
+HOLD DURATION:
+DAMAGE PER THROWN ENEMY:
+Springstep Boots
+Unleash can be learned at level 1.<br><br>If Marci has Unleash leveled, after landing from Rebound she gains a full Fury combo with %fury_effectiveness_pct%%% effectiveness. If Unleash is already active, its duration is instead extended by %unleash_extend_duration% seconds.
+%FURY EFFECTIVENESS:
+UNLEASH EXTENSION:
+Royal Escort Sash
+Bodyguard no longer needs a target to be casted and is instead an aura, applying to all nearby allies within %radius% of Marci. The barrier is fully shared and is %barrier_multiplier%%% of its base value. Allies can replenish the barrier by dealing damage to Captains.
+%BARRIER MULTIPLIER:
+Tempest Wraps
+Unleash can be learned at level 1 and gains +1 max level.<br><br>Whenever Marci finishes a Fury combo, she gains %combo_bonus_movement_speed% movement speed for %combo_speed_duration% seconds. This speed ignores the movement speed limit.<br><br>Each Unleash pulse that hits an enemy reduces the remaining cooldowns of Marci's non-ultimate abilities by %pulse_cooldown_reduction% seconds.
+COMBO MOVE SPEED:
+COMBO SPEED DURATION:
+PULSE COOLDOWN REDUCTION:
+Flux Capacitor
+Flux deals %push_damage_multiplier%x damage to all enemies around the knockback area.
+DAMAGE MULTIPLIER:
+Double Bubble
+Magnetic Field has %bonus_charges% charges. Magnetic Field Attack Speed Bonus stacks with itself and ignores the max attack speed limit.
+Blastfire Wraith
+Spark Wraith becomes a passive ability. Every %num_attacks% attacks launches a Spark Wraith at a different enemy.
+Will hit the same enemy if no other targets are in 500 range of the target.
+The bonus Spark Wraiths from Aghanim's Scepter also applies to Blastfire Wraith and will launch additional Wraiths at separate enemies.
+ATTACKS REQUIRED:
+Attunement Core
+Tempest Double can be learned at level 1 and gains +1 max level.<br><br>Tempest Double no longer has any penalties and lasts %additional_duration%s longer.
+ADDITIONAL DURATION:
+Wheel of Fortune
+Fortune's End has a %crit_chance%%% chance to critically strike for %crit_multiplier%%% damage to all enemies hit.
+Fatespinner's Threads
+Damage reduced by Fate's Edict is also reflected as %reflect_damage_pct%%% of the reduced amount as magic damage to all enemies within %radius% units of the ally. Purifying Flames damage is reflected at the normal damage reduction values instead of the full amount.
+Only reflects instances of damage greater than %min_damage_threshold%.
+%REFLECTED DAMAGE:
+Flameweaver's Spark
+Whenever Oracle casts one of his other abilities, also cast Purifying Flames at %efficacy_pct%%% efficacy.
+Purifying Flames is cast immediately before Fortune's End's damage and dispel.
+Purifying Flames is cast immediately after Fate's Edict and False Promise.
+%PURIFYING FLAMES EFFICACY:
+False Prophet's Manuscripts
+After False Promise ends on a hero or whenever an allied hero dies and is revived, they gain %bonus_movespeed_pct%%% movement speed and %bonus_damage_amp_pct%%% damage amplification for the rest of the stage, stacking. Oracle receives %oracle_bonus_multiplier%x the bonuses.
+Does not trigger from Aegis or other reincarnation effects.
+%DAMAGE AMPLIFICATION PER STACK:
+ORACLE BONUS MULTIPLIER:
++%dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% movement speed and +%dMODIFIER_PROPERTY_TOOLTIP%%% damage amplification until the stage ends.
+Celestial Saddle
+Enemies hit by Illuminate are affected by Solar Bind for %solar_bind_duration%s.
+SOLAR BIND DURATION:
+Sanctified Shroud
+Blinding Light gives allies in its area of effect evasion equal to %evasion_pct%%% of Blinding Light's Miss Chance. The buff lasts %duration_pct%%% of Blinding Light's debuff duration.
+%MISS CHANCE AS EVASION:
+%DEBUFF DURATION AS BUFF DURATION:
+Gaining %dMODIFIER_PROPERTY_EVASION_CONSTANT%%% evasion.
+Prayer Beads
+Chakra Magic affects %additional_heroes% additional heroes.
+ADDITIONAL HEROES:
+Wizard's Staff
+Spirit Form can be learned at level 1 and gains +1 max level.<br><br>While Keeper of the Light is in Spirit Form, allies within %aura_radius% units have %health_restoration_pct%%% increased health restoration.
+Spirit Form increases nearby allies' health restoration.
+%HEALTH RESTORATION:
+Gaining %dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_TARGET%%% health restoration.
+Sunbreeze Twine
+For each target Shackleshot hits (including the primary target), Windranger gains %damage_amp_per_hero%%% damage amplification for %buff_duration%s. Creeps and trees grant %creep_tree_amp_pct%%% of the bonus.
+%DAMAGE AMP PER HERO:
+%CREEP/TREE VALUE:
+BUFF DURATION:
+Behemoth's Sinew
+Every creep killed by Powershot permanently increases Powershot's damage by %one_tooltip%.<br><br>Permanently increase the damage by %damage_per_marked_kill% if an Elite, Captain, or Boss dies within %mark_duration%s of being hit by Powershot.
+CREEP KILLS PER DAMAGE:
+DAMAGE PER NON-CREEP KILL:
+DEBUFF DURATION:
+Powershot damage increased by %dMODIFIER_PROPERTY_TOOLTIP%.
+Windranger's Powershot permanently gains damage if this unit dies.
+Bladed Fletchettes
+Windrun is now an aura that affects all allied heroes in a %ally_radius% radius.<br><br>Whenever Windranger or an ally with Windrun evades an attack, she fires an arrow back at the attacker that deals %attack_damage_pct%%% attack damage and applies attack modifiers.
+Scattering Prism
+Focus Fire can be self-cast to cast Whirlwind, firing at random enemies within her attack range + %bonus_range% instead of a single target. Whirlwind fires a fixed number of attacks per second, can only hit the same enemy every 4 shots, and prioritizes Heroes.<br><br>Whirlwind lasts half as long as Focus Fire.
+ARROWS PER SECOND:
+Dezun Charm
+When Shadow Wave heals an ally, it also gives them a physical barrier equal to %barrier_per_weave_stack% times their Weave stacks for %barrier_duration%s.
+BARRIER PER WEAVE STACK:
+Blocks physical damage.
+Gravedigger's Cloak
+While a unit is under Shallow Grave, it heals for %max_health_heal_pct%%% of its max health whenever it kills an enemy unit.
+%MAX HEALTH HEALED PER KILL:
+Hexbloom Orchid
+Attacks on a unit afflicted by Poison Touch have a %trigger_chance%%% chance to deal an additional %bonus_damage% physical damage, re-apply Poison Touch and Weave to the target, and spread Poison Touch to all enemies within %spread_radius% units.
+%TRIGGER CHANCE:
+SPREAD RADIUS:
+Nothl Sigil
+Nothl Projection can be learned at level 1 and gains +1 max level.<br><br>Dazzle's soul gains +%soul_attack_speed% attack speed and its attacks heal the body for %soul_lifesteal_pct%%% of the damage dealt.
+SOUL ATTACK SPEED:
+%SOUL LIFESTEAL:
+Increased attack speed. Lifesteal heals Dazzle's body.
+Frenzied Whistle
+After reaching its target, Charge of Darkness automatically recasts on the furthest valid enemy as long as Spirit Breaker has enough mana. Each recast costs Charge of Darkness's mana, up to %max_charges% additional charges. Each additional charge increases Spirit Breaker's movement speed by %bonus_speed_per_charge% until the chain ends.
+BONUS SPEED PER CHARGE:
+MAX ADDITIONAL CHARGES:
+This train is off the tracks!
+Imperator's Regalia
+For every %distance_per_clone% units traveled while affected by Bulldoze, Spirit Breaker leaves a Spirit Clone behind. The first time an enemy comes within %trigger_radius% units of a clone, it applies a Greater Bash with %bash_effectiveness_pct%%% effectiveness to all enemies within %bash_radius% units, then dies. Clones last up to %clone_duration%s.
+DISTANCE PER CLONE:
+TRIGGER RADIUS:
+BASH RADIUS:
+%BASH EFFECTIVENESS:
+CLONE DURATION:
+Heavy Dice
+When Greater Bash ends, it has a chance to bash the same unit again equal to %rebash_chance_pct%%% of Greater Bash's chance to bash. This can chain indefinitely.
+%REBASH BASH CHANCE:
+Planeshifting Gauntlets
+Nether Strike can be learned at level 1 and gains +1 max level.<br><br>After casting Nether Strike, Spirit Breaker becomes ethereal for %ethereal_duration%s and gains %bonus_attack_speed% attack speed. He can still attack while ethereal.
+ETHEREAL DURATION:
+ATTACK SPEED:
+Rampage Paws
+Enrage can be learned at level 1 and gains +1 max level.<br><br>While Enrage is active, Ursa releases an Earthshock at his position every %AbilityCooldown%s. It uses Earthshock's current damage, slow and radius, and costs no mana.
+Bear Scout's Sash
+Fury Swipes can be cast for %mana_cost% mana with a %cooldown%s cooldown to summon %cubs% invulnerable bear cubs for %duration%s. Cubs attack nearby enemies and apply Fury Swipes, dealing %cub_swipes_modifier%%% of Ursa's Fury Swipes bonus damage.
+MANA COST:
+COOLDOWN:
+CUBS:
+CUB DURATION:
+%CUB FURY SWIPES DAMAGE:
+Dirty Claws
+Earthshock applies %stacks_applied% Fury Swipes stack(s) to each enemy it damages, then deals bonus magical damage equal to the enemy's Fury Swipes bonus damage. Earthshock has %spell_lifesteal_pct%%% spell lifesteal.
+FURY SWIPES STACKS:
+%EARTHSHOCK SPELL LIFESTEAL:
+Sharp Shredders
+While Overpower is active, killing an enemy refreshes Overpower's duration and grants %base_stacks% extra Overpower attack(s).
+BONUS ATTACKS:
+Sadron's Fourfold Splinter
+When Cold Snap freezes its primary target, 4 icicles fly %icicle_distance% units outward from the target, dealing %icicle_damage_pct%%% of the freeze damage as magical damage to enemies they pass through. If an enemy dies while affected by Cold Snap, it bounces to the nearest enemy within %cold_snap_bounce_radius% units for its remaining duration.
+%FREEZE DAMAGE PER ICICLE:
+ICICLE DISTANCE:
+COLD SNAP BOUNCE RADIUS:
+Buluphont's Aureal Halo
+Deafening Blast fires in all directions.
+Gaster's Focusing Lens
+Alacrity lasts %bonus_alacrity_duration%s longer and additionally empowers an allies attacks to launch fireballs. After a fireball hits their intended target, they continue traveling %fireball_distance% units dealing %attack_damage_pct%%% of the original attack damage on every enemy it passes through and applying Chaos Meteor's burn.
+FIREBALL DISTANCE:
+BONUS BURN DURATION:
+BONUS ALACRITY DURATION:
+Tarak's Triune Orb
+Chaos Meteor calls down %bonus_meteors% additional meteors alongside the first.
+BONUS METEORS:
+Sol Apex Mirror
+Casting Sun Strike also triggers one at Invoker's position. Upon landing, all units inside each one is teleported to the other. Enemies inside either strike are also chilled for %ice_wall_duration% seconds by %ice_wall_slow_pct%%% of Ice Wall's slow and %ice_wall_damage_pct%%% of its damage.
+%ICE WALL SLOW:
+%ICE WALL DAMAGE:
+CHILL DURATION:
+Mistwoods Striders
+<h1>Active: All Scurry</h1> Grants Scurry to every ally and restores %replenish_amount% mana to them, anywhere on the map.\n\n<h1>Passive: Endless Scurry</h1> Scurry effect becomes passive for the wearer.\n\n<h1>Passive: Trailblazer</h1> Grows a tree behind you every %tree_distance% units. Trees last %tree_duration% seconds.
+%+Mistwoods Wayfarer Redirect Chance
++$move_speed
++$mana
++$str
+Divine Regalia
+<h1>Passive: Exalted</h1> Increases outgoing damage by %outgoing_damage%%%. Dying destroys the item and renders the item slot inert.
++$all
+Disgraced Regalia
+<h1>Passive: Fallen</h1> You have died and thus get nothing.
+Stygian Desolator
+<h1>Greater Corruption</h1> Your attacks reduce the target's armor by %corruption% for %duration% seconds.
+Havoc Hammer Recipe
+Havoc Hammer
+<h1>Active: Havoc</h1> Pulls enemies in a %range% range around you, slowing them by %slow%%% for %slow_duration% seconds and dealing %nuke_base_dmg% + %nuke_str_dmg%x your str as magical damage.
++$aoe_bonus
+Keen Optic Recipe
+Keen Optic
+Increases the cast range of your targeted abilities.
++$int
++$cast_range
+Telescope Recipe
+Telescope
+<h1>Passive: Prescient Aura</h1> Increases attack range (Ranged only) and cast range of allies in a %aura_range% unit radius.
+AURA BONUS ATTACK RANGE (RANGED ONLY):
+AURA BONUS CAST RANGE:
+Prescient Aura
+Increased attack range (Ranged only) and cast range
+Grove Bow Recipe
+Grove Bow
+<h1>Passive: Magic Bow</h1> Attacks reduce the target's magic resistance by %magic_resistance_reduction%%% for %debuff_duration% seconds.
++$attack_range
+Magic resistance reduced.
+Enchanted Quiver Recipe
+Enchanted Quiver
+<h1>Passive: Certain Strike</h1> Empowers your next attack with %bonus_damage% bonus magical damage and True Strike. <font color='#7d7d7d'>Ranged Attackers</font> have +%active_bonus_attack_range% bonus range for the attack.
+Ballista Recipe
+Ballista
+<h1>Passive: Certain Strike</h1> Empowers your next attack with %certain_strike_damage% bonus magical damage and True Strike. <font color='#7d7d7d'>Ranged Attackers</font> have +%active_bonus_attack_range% bonus range for the attack.\n\n<h1>Passive: Siege Shot</h1> Attacks knock the target back %knockback_distance% units and deal %bonus_damage% magical damage.
+Giant's Ring Recipe
+Giant's Ring
+<h1>Passive: Giant's Foot</h1> Grow larger and walk over units. %pct_str_damage_per_second%%% of your strength is dealt as magical damage per second to enemies you are standing on top of.
++$hp_regen
+Minotaur Horn Recipe
+Minotaur Horn
+<h1>Active: Stampede</h1> Charges toward an enemy unit at %movement_speed% bonus movement speed, stunning it for %stun_duration% seconds on arrival. Enemies you charge through are bashed aside and take %movement_speed_damage_multiplier%%% of your movement speed as magical damage. You are debuff immune during the charge and for %debuff_immune_duration% seconds after it ends.
+%+Slow Resistance
+Force Boots Recipe
+Force Boots
+<h1>Active: Force</h1> Pushes the target %push_length% units in the direction they are facing. Dispels if cast on an ally.\n\n<h1>Passive: Aether</h1> Increases the cast range of your abilities and items by %cast_range_bonus%.
+Tranquil Boots Recipe
+Tranquil Boots
+<h1>Active: Rejuvenate</h1> <span class='DarkCarnivalChange'>Heals the target for %heal_amount% health over %heal_duration% seconds.</span>\n\n<h1>Passive: Tranquility</h1> Grants %bonus_health_regen% health regeneration and %bonus_movement_speed% movement speed.
+<span class='DarkCarnivalChange'>Hold Control to use on an allied hero.</span>
+Boots of Bearing Recipe
+Boots of Bearing
+<h1>Active: Endurance</h1> Gives +%bonus_attack_speed_pct% attack speed and +%bonus_movement_speed_pct%%% movement speed to nearby allies for %duration% seconds. For the first %bonus_ms_duration% seconds allies are immune to slows. <span class='DarkCarnivalChange'>Also heals you for %heal_amount% health over %heal_duration% seconds.</span><br><br> Radius: %radius%  \n\n<h1>Passive: Swiftness Aura</h1>Grants %aura_movement_speed% movement speed and %aura_health_regen% health regeneration to allies.  <br><br>Radius: %radius%\nMovement speed bonuses from multiple pairs of boots do not stack.\n\n<span class='DarkCarnivalChange'>Multiple instances of Endurance can stack between Boots of Bearing owned by different heroes.</span>
+Rejuvenate
+Regenerating %fMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT% HP per second.
+Khanda Recipe
+Khanda
+<h1>Passive: Empower Spell</h1> Damaging single target spells deal an additional %bonus_spell_damage% + %attack_damage_pct%%% of your attack damage as magical damage. The attack damage portion has a %crit_chance%%% chance to critically strike for %crit_multiplier%%%.
+Prince's Knife Recipe
+Prince's Knife
+<h1>Passive: Hex</h1> Your next attack hexes its target for %hex_duration% seconds. If that attack strikes multiple enemies at once, from a spell or from multiple attacks, every enemy struck is hexed. Enemies that cannot be crowd controlled take %cc_immune_damage% magical damage instead.\n\n<h1>Passive: Mage Slayer</h1> Attacks burn enemies for %burn_dps% magical damage per second for %burn_duration% seconds.
+%+$spell_resist
+Devil's Will Recipe
+Devil's Will
+<h1>Active: Energy Burst</h1> Emits a powerful burst of magical damage upon a targeted enemy unit.<br><br>Damage: %damage%\n\n<h1>Passive: Profane Power</h1>Killing a Captain with Energy Burst permanently increases the power of Devil's Will. Each level increases damage by %damage_per_level% and cast range bonus by %cast_range_bonus_per_level%, but takes %captain_kills_increase% more Captain kill than the last to improve.<br><br>Level: %current_level%<br> Captain Kills to Next Level: %captain_kills_to_level%
+A lesser wand that grows in power the longer it is used, it brings magic to the fingertips of the user.
+Cast Range bonuses from Aether Lens, Dagon, or Devil's Will do not stack.
+Imp Claw Recipe
+Imp Claw
+<h1>Passive: Critical Strike</h1> Empowers your next attack, causing it to be a critical strike dealing %crit_multiplier%%% damage.
+Penta-Edged Sword Recipe
+Penta-Edged Sword
+<h1>Passive: Maiming Strike</h1>Empowers your next attack, causing it to be a critical strike dealing %crit_multiplier%%% damage, and slowing the target by %maim_slow_movement%%% movement speed and %maim_slow_attack% attack speed for %maim_duration% seconds.
++$armor
++$attack_range_melee
+Vampire Fangs Recipe
+Broom Handle Recipe
+Wraith Pact Recipe
+<h1>Active: Wraith's Reprisal</h1>Summons a movable totem at the target location for %abilityduration% seconds that reduces the physical damage of enemies within %pact_aura_radius% radius by %damage_penalty_aura%%% and deals %aura_dps% damage per second to them.<br><br>The totem emanates Vladmir's Aura around it. The totem can be destroyed in 4 hero attacks or 8 creep attacks.\n\n<h1>Passive: Vladmir's Aura</h1>Grants %lifesteal_aura%%% lifesteal, %damage_aura%%% bonus base damage, and %mana_regen_aura% mana regeneration to nearby allies.<br><br>Radius: %aura_radius%
+A sentient amulet whose animus shakes the courage of even the strongest foes.
+Wraith's Reprisal
+Outgoing physical damage: %dMODIFIER_PROPERTY_PHYSICALDAMAGEOUTGOING_PERCENTAGE%%%. Taking %dMODIFIER_PROPERTY_TOOLTIP% damage per second.
+Paladin Sword Recipe
+Paladin Sword
+%+$restoration_amp
+%+$lifesteal
+%+$spell_lifesteal
+Fairy's Trinket Recipe
+Fairy's Trinket
+A small token imbued with the fortune of the fae in recognition of an intriguing display of mortal kindness.
+%+Spell Amplification
+%+$manacost_reduction
+Quickening Charm Recipe
+Quickening Charm
+<h1>Passive: Cooldown Reduction</h1>Reduces the cooldown time of all spells and items.
+An evergreen amulet of druidic origins, its sap renewed by the patient vigil of its bearer.
+%+$cooldown_reduction
+Spell Prism Recipe
+Spell Prism
+<h1>Passive: Cooldown Reduction</h1>Reduces the cooldown time of all spells and items. Stacks with Octarine Core.
+The evergreen charm's druidic sap, crystallized around an orb of pure potential.
+Timeless Relic Recipe
+Timeless Relic
+An unmarred discovery from the excavated ruins of an ancient wizard's academy.
+%+$debuff_amp
+Pelt of the Old Wolf Recipe
+Elven Tunic Recipe
+Elven Tunic
+Even simple items of elven make seem imbued with inexplicable efficacy.
+%+$evasion
+Trickster Cloak Recipe
+Trickster Cloak
+<h1>Active: Glimmering Crest</h1> Grants a target allied unit and yourself %target_armor% armor, %target_attack_speed% attack speed, %target_movement_speed%%% movement speed and a barrier that absorbs up to %barrier_block% damage of any type for %duration% seconds.<br><br>After a %initial_fade_delay% second delay the affected units also turn invisible and gain %active_movement_speed% movement speed while unseen.<br><br>Can be cast while channeling.
+Absorbing damage, with bonus armor, attack speed and movement speed.
+Trident
+%+Status Resistance
+%+Mana Regen Amplification
+%+Mana Cost/Mana Loss Reduction
+%+Cast Speed Bonus
+Conjurer's Catalyst
+<h1>Passive: Spellover</h1> Dealing %damage_threshold% spell damage to an enemy causes them to overheat and deal damage to their allies in a %damage_aoe% unit radius for %damage% damage
+Bandit's Arbalest
+<h1>Passive: Acorn Barrage</h1> Your attacks have a %acorn_shot_chance_pct%%% chance to fire an Acorn Shot at the target.\n\n<h1>Passive: Chain Lightning</h1> %chain_chance%%% chance on attack to release a bolt of electricity that leaps between %chain_strikes% targets within %chain_radius% range, dealing %chain_damage% magical damage to each.
+Tomo'kan Ballista
+<h1>Passive: Repeating Volley</h1> Sharpshooter fires %extra_projectiles% additional bolts at the same charge, %extra_projectile_delay% seconds apart, and every bolt deals an extra %max_health_damage_pct%%% of the target's maximum health as damage.\n\n<h1>Passive: Split Shot</h1> %proc_chance%%% chance on attack to fire at up to %count% additional enemies within %secondary_target_angle% degrees of the target, each dealing %proc_dmg_pct%%% damage.
+Ironwood Tree
+<h1>Active: Plant Tree</h1> Grows a tree at the target point that lasts %tree_duration% seconds.\n\n<h1>Passive: Thicket</h1> Every tree you plant is a Bushwhack mine that detonates around itself every %pulse_interval% seconds.
+Acorn Shot Tome
+<h1>Passive: Acorn Barrage</h1> Your attacks have a %acorn_shot_chance_pct%%% chance to fire an Acorn Shot at the target.
+Sharpshooter Tome
+<h1>Passive: Repeating Volley</h1> Sharpshooter fires %extra_projectiles% additional bolts at the same charge, %extra_projectile_delay% seconds apart, and every bolt deals an extra %max_health_damage_pct%%% of the target's maximum health as damage.
+Bushwhack Tome
+Scurry Tome
+<h1>Passive: Endless Scurry</h1> Scurry effect becomes passive. Increases Mistwoods Wayfarer's redirect chance by %redirect_chance_bonus%%%.
+Sticky Bomb Tome
+<h1>Passive: Cluster Charge</h1> When a Sticky Bomb explodes while attached to a target, it releases %extra_bombs% more Sticky Bombs that seek new victims within %search_radius% units.
+A Sticky Bomb cannot attach to a unit that has already been bombed in the same chain.
+Cluster Bomb
+Reactive Tazer Tome
+<h1>Active: Tesla Coil</h1> Places a Tesla Coil that shocks the closest enemy within %zap_radius% units every %attack_rate% seconds, dealing Reactive Tazer's damage, disarming it, and applying a Basic Dispel. Lasts twice as long as Reactive Tazer's duration.
+Tesla Coil Recipe
+Stasis Trap
+<h1>Active: Stasis Trap</h1> Places a Stasis Trap that shocks the closest enemy within %zap_radius% units every %attack_rate% seconds, dealing Reactive Tazer's damage, disarming it, applying a Basic Dispel, and rooting it for %root_duration%s. Lasts twice as long as Reactive Tazer's duration.
+%+Max Mana
+Must be perched in a tree
+Requires Reactive Tazer
+No room in inventory
+No max lives to trade
+Choose an item first
+Not enough components to craft
+Already in a frenzy
+Talk to Crumpy before spending ability points
+Explosive Spring Recipe
+Explosive Spring
+<h1>Passive: Secondary Launch</h1> Blast Off! winds up %cast_speed_bonus%%% faster, and finishes with %extra_hops% smaller hops that each travel %hop_distance% units and explode for %hop_damage_pct%%% of Blast Off!'s damage.
+Allies within %passenger_radius% units when Techies takes off are carried along for the launch and every hop after it.
++Passenger Radius
+Proximity Mine Tome
+<h1>Passive: Lay Mine</h1> Lays a Proximity Mine every %distance_per_mine% units moved.
+Up to %max_live_mines% mines can be alive at one time.
+Demolitionist's Boots Recipe
+Demolitionist's Boots
+<h1>Active: Replenish</h1> Restores %replenish_amount% mana to all allies within %replenish_radius% units.\n\n<h1>Passive: Lay Mine</h1> Lays a Proximity Mine every %distance_per_mine% units moved.\n\n<h1>Passive: Basilius Aura</h1> Grants %aura_mana_regen% mana regeneration to allies within %aura_radius% units.
+Press the Attack Tome
+<h1>Passive: Commander's Aura</h1> Every second, burns enemies within %burn_radius% units for magical damage equal to your health regeneration.
+Revenant's Tome
+Ofrenda
+<h1>Active: Bloodpact</h1> Increases Ofrenda's Spell Lifesteal to %spell_lifesteal_while_active%%%. Lasts %buff_duration% seconds.\n\n<h1>Passive: Spell Weakness Aura</h1> Enemy units take %aura_spell_vulnerability%%% increased damage from spells. <br><br>Radius: %aura_radius%
+Spell Weakness Aura does not stack with Bloodstone's or Veil of Discord's Spell Weakness.
+AoE bonuses from multiple Chasm Stones or its upgrades do not stack.
+<h1>Passive: Commander's Aura</h1> Every second, burns enemies within %burn_radius% units for magical damage equal to your health regeneration.\n\n<h1>Passive: Scorch</h1> Burns nearby enemies within %aura_radius% units for %aura_damage% damage per second.\n\n<h1>Passive: Commander's Fervor</h1> Press the Attack also grants its target Commander's Aura for its duration.
+Moment of Courage Tome
+<h1>Passive: Standing Guard</h1> While phased, enemies attacking you count double towards a Moment of Courage attack.
+Crusader's Sabatons
+<h1>Passive: Counterattack</h1> While phased, enemies attacking you trigger a Moment of Courage attack.\n\n<h1>Active: Phase</h1> Gives %phase_movement_speed%%% increased movement speed, and lets you move through units and turn more quickly for %phase_duration% seconds. Movement speed bonuses from multiple pairs of boots do not stack.\n\n<h1>Passive: Bulwark</h1> %block_chance%%% chance to block %block_damage_melee% damage from melee attacks and %block_damage_ranged% from ranged attacks.
++Damage (MELEE)
++Damage (RANGED)
+Overwhelming Odds Tome
+<h1>Passive: Against All Odds</h1> %health_portion_as_damage_pct%%% of the health you lose is accumulated to the damage of your next Overwhelming Odds.
+Against All Odds
+Damage accumulating to next Overwhelming Odds.
+Bronze Legion Gauntlets
+<h1>Passive: Against All Odds</h1> %health_portion_as_damage_pct%%% of the health you lose is accumulated to the damage of your next Overwhelming Odds.\n\n<h1>Toggle: Unholy Strength</h1> Grants %unholy_bonus_strength% Strength, %unholy_bonus_damage% damage and %unholy_bonus_armor% armor while active, draining %unholy_health_drain_per_second% health per second.
+Dark Pact
+After a short delay, Slark purges most negative debuffs and deals damage to enemy units around him, healing Slark for a percentage of the damage dealt to each enemy. \n\nDISPEL TYPE: Strong Dispel
+Slithereen are capable of quickly regrowing appendages, in case of critical injury, to save their own lives.
+%delay% seconds after cast, a series of %total_pulses% pulses separated by %pulse_interval% seconds deal the damage.
+Each pulse also removes debuffs from Slark.
+DELAY:
+%HEAL PERCENT:
+Pounce
+Slark leaps forward, attacking every enemy he comes in contact with and grabbing the first Captain he connects with. That unit is leashed, and can only move a limited distance away from Slark's landing position.
+Time in the Dark Reef made Slark a dangerous assassin; aggressive and fearless.
+On cast, Slark leaps forward at a speed of %pounce_speed%, stopping when he latches onto an enemy Captain or has traveled %pounce_distance% distance, damaging all enemies he pounces over and dealing %pounce_damage_multiplier%x damage to the enemy he leashes.
+Spell Immune units cannot be leashed.
+Trees will be destroyed around Slark's landing location.
+DISTANCE:
+LEASH DURATION:
+LEASH RADIUS:
+Essence Shift
+Slark gains 1 temporary agility every time he hits an enemy.
+With each strike at his adversaries, Slark's knowledge of their weaknesses improves.
+AGILITY PER STACK:
+Shadow Dance
+When activated, Slark hides himself in a cloud of shadows, becoming immune to detection. Attacking, casting spells, and using items will not reveal Slark.  Additionally, Slark gains bonus movement speed and health regeneration.
+The hidden Thirteenth is a slippery foe.
+%BONUS MOVEMENT SPEED:
+%HEALTH GAINED PER SECOND:
+Leashed
+Leashed to Slark, can only move a limited distance away.
+Gaining %dMODIFIER_PROPERTY_STATS_AGILITY_BONUS% agility.
+Essence Shift Active
+Losing %dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%% outgoing damage.
+Shadow Dance Regen
+Gaining %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% bonus movement speed and regenerating %dMODIFIER_PROPERTY_HEALTH_REGEN_PERCENTAGE%%% of max HP per second.
+Invisible within your cloud of smoke.
+Saltwater Shiv
+Slark slices the target with his salty shiv, stealing a portion of the target's movement speed, Health Regen and Health Restoration. Creeps provide %creep_penalty%%% of the stolen attributes. <br><br>These effects stack independently.
+%BASE RESTORATION STEAL:
+%RESTORATION STEAL:
+REGEN STEAL:
+SPEED STEAL:
+Health Restoration changed by %dMODIFIER_PROPERTY_RESTORATION_AMPLIFICATION%%%, Health Regen changed by %dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT%, movement speed changed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_CONSTANT%.
+Talon Toss
+Kez throws a Sai at the target unit.<span class='DarkCarnivalChange'>The Sai bounces to nearby targets, applying a fixed damage attack and silence to each.</span>
+BOUNCE COUNT:
+GRAPPLE SPEED:
+Kez has a chance to critically strike the target when attacking with Sais.<br><br>Kez may activate the ability to disarm himself, lock his facing, and parry attacks and attack effects from the targeted direction for %parry_duration% seconds. If an attack is parried from an enemy <span class='DarkCarnivalChange'>Unit</span> in this way, that <span class='DarkCarnivalChange'>Unit</span> is stunned for %parry_stun_duration%s and gains a Mark.  When a Marked target is attacked by Kez, it will guarantee a critical strike and stun the target.<br><br>The sub-ability may be used to cancel the blocking early.
+REVENANTS COUNT:
+Snapfire feeds a potent cookie to Mortimer or an ally, causing them to hop a short distance. The hopping unit stuns and damages enemies in the landing zone.
+Snapfire's friend launches a barrage of firespit globs over %duration_tooltip% seconds. Globs cause impact damage and create pools of firespit, which slow and apply damage over time. Snapfire has a reduced turn rate for the duration. Each glob can be targeted with a right click.
+Fires a long-range arrow with deadly precision, which stuns and damages <span class='DarkCarnivalChange'>all units it passes through, stopping at the first Captain it hits.</span>. The stun duration ranges from %arrow_min_stun% to %arrow_max_stun% seconds, with bonus damage up to %arrow_bonus_damage% added, based on the distance the arrow travels to its target. Instantly kills the first non-ancient creep it hits. <span class='DarkCarnivalChange'>Deals %captain_boss_bonus_damage_pct%%% bonus damage to Captains and Bosses.</span>
+%CAPTAIN/BOSS BONUS DAMAGE:
+SECONDARY TARGETS:
+<span class='DarkCarnivalChange'>Gradually increases attack speed and damage of Mirana and all allied heroes, reaching maximum power after %max_damage_time%s.</span>
+-{s:bonus_AbilityCooldown}s Solar Flare Cooldown
++{s:bonus_max_damage_increase} Solar Flare Damage
+WIDTH:
+CHANNELED - Surrounds Crystal Maiden with random icy explosions that slow enemies and deal massive damage. Lasts %abilitychanneltime% seconds.
+CHANNEL TIME:
+EXPLOSIONS:
+<span class='DarkCarnivalChange'>Hurls a shard of ice at an enemy unit, encasing it in ice, prohibiting movement and attack, while dealing damage over time. Enemies the shard passes through on its way are frozen as well.</span> Deals %creep_multiplier%x damage to non-ancient creeps.
+Rylai channels winds from the Blueheart Glacier, imprisoning attackers in thick blocks of ice.
+Frostbite is considered a root.
+PATH RADIUS:
+Arcane Aura
+Gives mana regeneration to all friendly units on the map.<br><br>Crystal Maiden passively gains mana regen amplification. <span class='DarkCarnivalChange'>Can be casted on yourself or allies to restore mana.</span>
+Cold temperatures promote the essence of magic, causing Rylai's presence to allow spell usage in abundance.
+MANA REGEN:
+%MANA REGEN AMPLIFICATION:
+MANA RESTORE:
+Freezing Field
+CHANNELED - Surrounds Crystal Maiden with %num_explosions% random icy explosions that slow enemies and deal massive damage. Lasts %abilitychanneltime% seconds.
+Once the place of her exile, Icewrack has become an anchor for Rylai's frigid onslaught.
+The slow is applied on all enemies in the radius, even if they aren't hit by an explosion (lasts %slow_duration% second).
+Explosions occur every %explosion_interval_tooltip% seconds.
+ATTACK SLOW:
+Allows you to move, cast and attack during Freezing Field. Can still be interrupted by enemies. You move %shard_self_movement_speed_slow_pct%%% slower during this. Increases total number of explosions by %shard_bonus_explosion%%%. Applies Frostbite to any unit that has been standing in the Freezing Field for over %frostbite_delay%s.
+Stop Freezing Field
+Immediately stops the Freezing Field
+Headshot
+Sniper increases his accuracy, giving him a chance to deal %damage% extra damage and knock back his enemies. Knockback distance increases based on how close the enemy is to Sniper. Headshots briefly slow enemy movement and attack speed by %slow%%%.
+Taking potshots at steepstalkers in his childhood has been thoroughly refined into perfect leads on enemy combatants.
+MAX KNOCKBACK DISTANCE:
+SLOW DURATION:
+%BONUS ITEM POTENCY:
+Take Aim
+Passively increases Sniper's attack range by %passive_attack_range_bonus%.<br><br>On cast, Sniper gains increased vision, Headshot chance, and attack range. Slows you by %slow%%% for the duration and restricts your vision to a frontal cone.
+Kardel always takes it upon himself to stay as far from harm as he can while still performing his role - taking perfect aim.
+ACTIVE BONUS ATTACK RANGE:
+PASSIVE BONUS ATTACK RANGE:
+%HEADSHOT CHANCE:
+BONUS VISION:
+Assassinate
+Sniper locks onto a target enemy unit and, after a short aiming duration, fires a devastating shot that deals Sniper's attack damage plus bonus damage at long range and mini-stuns the target.
+In order to fulfill the prophecy and return to his home town, Kardel must make another shot as perfect as the one on the day of his ancient test.
+Crosshair effect is only visible to allies.
+Causes Assassinate to fire quicker and stun the enemy target.
+AIM DURATION:
+Whirling Death
+Timbersaw whirls extremely sharp edges, damaging enemies and destroying trees around him in an area. Whirling Death will deal bonus damage per tree destroyed.<span class='DarkCarnivalChange'>Timbersaw gains bonus attributes for each unit hit.</span>
+In the case that Rizzrack gets surrounded by the vines and plants of his nightmares, he has an immediate chainsaw defense.
+TREE BONUS DAMAGE:
+%STAT LOSS:
+%STAT LOSS (UNIVERSAL):
+ATTRIBUTES PER UNIT HIT:
+Whirling Death Attribute Bonus
+Gaining attributes from the units hit by Whirling Death.
+Timber Chain
+Timbersaw fires a chain that embeds itself in the first tree it hits, pulling him towards it.  Any enemy in the path takes damage.
+You never know when you might need to escape from malevolent saplings.
+SPEED:
+Reactive Armor
+Each time Timbersaw is attacked or <span class='DarkCarnivalChange'>takes spell damage</span>, he gains increased health regen and armor. Attacks and spell damage from <span class='DarkCarnivalChange'>Captains and Bosses</span> grant %stacks_per_captain_hit% stacks.
+Reactive Armor can now be activated to get max stacks and %initial_shield% damage barrier. Grants Timbersaw %shield_per_sec% + %shield_per_sec_per_enemy% barrier amount per second for each enemy hero within %radius% radius of Timbersaw up to a maximum of %max_shield%. After %duration% seconds, Timbersaw deals damage to every hero within %explosion_radius% radius equal to %base_explosion% + his remaining barrier amount and loses all of his barrier.
+The saw-suit is equipped to react to the slightest touch with fortified defenses.
+Break disables the gaining of new stacks.
+Break does not disable the bonuses from existing stacks.
+BONUS ARMOR:
+BONUS HP REGEN:
+Gaining bonus armor and HP regen per stack.
+Twisted Chakram
+Launches a second independent Chakram that follows a curved path and returns to Timbersaw, damaging and slowing enemies it passes through. Enemies caught in the saw blade will move more slowly for every %slow_health_percentage%%% of health missing.
+A happy little accident in the lab turned wild new weapon in the forest.
+TRAVEL TIME:
+Gyrocopter's attacks hit <span class='DarkCarnivalChange'>a number of additional enemy units</span> in an area around him for a limited number of attacks. Lasts %abilityduration% seconds or until the attacks are used.
+ADDITIONAL TARGETS:
+STRIKES:
+-{s:bonus_AbilityChargeRestoreTime}s Homing Missile Cooldown
+Taking increased damage from all sources.
+Snakekiss
+<span class='DarkCarnivalChange'>Venomancer attaches a friendly Spawn of Aktok onto one of his allies, applying an instant heal, healing them every second and granting bonus movespeed and attack speed.<br><br>While attached, every time the target or any unit controlled by the target attacks the initial heal will be applied again.</span>
+INITIAL HEAL:
+%BONUS MOVE SPEED:
+BONUS ATTACK SPEED:
+Gaining healing on attack, %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% bonus movespeed and %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT% bonus attack speed.
+Infects an enemy with a plague that does damage on application then slows the target and deals damage over time. When the debuff ends for any reason, all debuffs from Venomancer on the initial target and the plague are spread to nearby targets. Additional spreads beyond the first do not deal impact damage.
++{s:bonus_base_heal} Snakekiss Initial Heal
+Snakekiss Applies Strong Dispel
++{s:bonus_duration}s Snakekiss Duration
++{s:bonus_spread_count} Noxious Plague Spread Count
+Dragon Slave
+Lina channels the breath of a dragon, sending out a wave of fire that scorches every enemy in its path.
+In the scorched barren of Misrule, Lina learned to manipulate the fiery breath of the Desert Wyrm as a form of entertainment.
+Does not trigger spell block or spell reflect.
+Starstorm
+Calls down a wave of meteors to damage nearby enemy units. The closest enemy unit to Mirana in a %starfall_secondary_radius% radius will be struck a second time.
+Starstorm's second meteor deals more damage and blinds the target.
+The Goddess breaks the strata to empower her Princess in the time of need.
+Starstorm is not blocked by Linken's Sphere.
+Starstorm cannot hit invisible units.
+Starstorm will choose a new target for the second meteor if the first died before impact.
+%SECOND METEOR DAMAGE:
+%BLIND MISS RATE:
+BLIND DURATION:
+Celestial Quiver
+Mirana's next attack will have bonus magic damage and item potency.
+<h1>Passive: Hallowed</h1> Gain a charge every %AbilityChargeRestoreTime%s, up to a maximum of %AbilityCharges% charges. Upon gaining a charge, your movement speed is increased by %movement_speed_pct_on_stack_gain%%% for %duration%s.<br><br>Whenever you take damage, consume all charges to gain an all damage barrier for %duration%s that absorbs %barrier_per_stack% damage per charge (%max_barrier_tooltip% max).
+Recipe: Book of the Dead
+Book of the Dead
+<h1>Active: Greater Demonic Summoning</h1>Summon %summon_count% demonic warriors and %summon_count% demonic archers that last %summon_duration% seconds. The <font color='#c04048'>Warrior</font> burns mana every hit and deals magical damage to whoever kills it. The <font color='#0078d7'>Archer</font> has a basic dispel ability with a slow and a passive movement speed aura.
+The final reckoning, transcribed in full. The torn page has been found.
+The Demonic Warrior has 1600 Health, 4 Armor, 40% Magic Resistance, 380 Movement Speed, 134 Attack Damage, 50 Mana Burn on Hit, and deals 800 Damage on Death.
+The Demonic Archer has 1300 Health, 4 Armor, 40% Magic Resistance, 425 Movement Speed, 131 Attack Damage, a basic dispel ability with a slow on a 15s Cooldown, and a 9% Bonus Movement Speed Aura.
+Recipe: Treads of Ermacor
+Treads of Ermacor
+<h1>Active: Switch Attribute</h1>Switches between +%bonus_selected_stat% Strength, +%bonus_selected_stat% Agility, or +%bonus_selected_stat% Intelligence.  The other attributes receive +%bonus_all_stats%.\nMovement speed bonuses from multiple pairs of boots do not stack.\n\n<font color='#ec3d06'>Strength</font>: +%bonus_selected_health% Health and +%bonus_selected_health_regen% Health Regeneration.\n<font color='#3ed038'>Agility</font>: +%bonus_selected_armor% Armor and +%bonus_selected_attack_speed% Attack Speed.\n<font color='#00d9ec'>Intelligence</font>: +%bonus_selected_max_mana_percentage%%% Max Mana and +%bonus_selected_mana_regen% Mana Regeneration.
+With the Pathfinder's blessing, we shall find a way.
++$selected_attrib
+Strength
+Agility
+Intelligence
+Recipe: Vambrace
+Vambrace
+<h1>Active: Switch Attributes</h1>Activate to switch the active attribute between <font color='#ec3d06'>Strength</font>, <font color='#3ed038'>Agility</font>, and <font color='#00d9ec'>Intelligence</font>. Vambrace provides +%bonus_primary_stat% of the selected attribute and +%bonus_secondary_stat% of the other two attributes.\n\n<font color='#ec3d06'>Strength</font>: +%bonus_health% Health and +%bonus_health_regen% Health Regeneration.\n<font color='#3ed038'>Agility</font>: +%bonus_armor% Armor and +%bonus_attack_speed% Attack Speed.\n<font color='#00d9ec'>Intelligence</font>: +%bonus_max_mana_percentage%%% Max Mana and +%bonus_mana_regen% Mana Regeneration.
+The coveted treasure that divided the heirs of Queen Raiya upon her death, resulting in the eventual downfall of her kingdom.
+Recipe: Slippers of the Abyss
+Slippers of the Abyss
+<h1>Active: Aqueous Rush</h1>Phase through units and gain %phase_movement_speed%%% bonus movement speed, %berserk_bonus_attack_speed% attack speed and %berserk_slow_resist_melee%%% slow resistance for %sprint_duration% seconds. Ranged heroes gain %phase_movement_speed_range%%% bonus movement speed and %berserk_slow_resist%%% slow resistance instead.
+In the voluminous depths, those who cannot move swiftly will be the first to die.
++Damage (Melee)
++Damage (Ranged)
+Aqueous Rush
+This unit is moving and attacking faster, resists slows, and can pass through other units.
+Recipe: Wand of the Brine
+Wand of the Brine
+<h1>Active: Brinefoam</h1> Puts a friendly unit in a protective healing bubble for %bubble_duration% seconds, making them invulnerable and healing for %bubble_heal_per_tick% every %heal_tick_interval% second(s).
+Were it not for this revered wand, there would have been no Conclave survivors at the Battle of Stonefish Gate.
+Brinefoam
+This unit is protected by Brinefoam, invulnerable and healing %bubble_heal_per_tick% health every %heal_tick_interval% seconds.
+Ogre Seal Totem
+<h1>Active: Flop</h1>Hop toward the target point, then hop twice more. Each landing after the first deals %damage% physical damage and stuns for %stun_duration% second in a %radius% radius, and destroys trees.
+Bogdugg's seal never learned to walk, and never needed to.
+Recipe: Watcher's Gaze
+Watcher's Gaze
+<h1>Active: Stone Gaze</h1>Enemies within your frontal cone are turned to stone and take additional %bonus_physical_damage%%% physical damage for %stone_duration% seconds.\n\n<h1>Passive: Corruption</h1>Your attacks reduce the target's armor by %corruption_armor% for %corruption_duration% seconds.\n\n<h1>Passive: Soul Stealer</h1>Watcher's Gaze gains +%bonus_damage_per_kill% damage every time an enemy hero dies while affected by Corruption, to a maximum of %max_damage%.
+Armor reduction works on buildings.
+Corruption does not stack with other armor corruption effects.
+Look upon thine enemies and see them petrify before you.
+Spectral Blast
+<span class='DarkCarnivalChange'>Muerta blasts spectral bullet in a cone in front of her. Impacted enemies are damaged, knocked back and become ethereal for %duration%s, rendering them immune to physical damage and unable to attack. The target is slowed and %bonus_spell_damage_pct%%% more vulnerable to magic damage.</span>
+%INCREASED MAGIC DAMAGE:
+Spectral Slug
+Ethereal. Immune to physical damage. Slowed and taking increased magic damage.
+RICOCHET EXPANSION PER SECOND:
+ARMOR PER 30 ATTACK SPEED:
+Hoodwink charges up and fires a deadly bolt from her crossbow, dealing heavy damage through all units it passes through. The damage and debuff duration scale up to max after %max_charge_time% seconds, and the bolt is fired automatically after %misfire_time% seconds.\nHoodwink is knocked backwards for a distance of %recoil_distance% from the force of the shot. Creeps hit by the bolt are damaged for half the values. <span class='DarkCarnivalChange'>Every time the bolt passes through a Captain its damage is reduced by %pierce_hero_damage_reduction_pct%%%.</span>
+ARROW WIDTH:
+Sharpshooter Has No Passthrough Damage Reduction
+%DAMAGE DELAYED:
+ADDITIONAL SHIPS:
+%CANNONBALL DAMAGE:
+ATTACK SPEED PER INTELLIGENCE:
+Normal Punch
+Passive ability. Causes Dark Seer's next attack on <span class='DarkCarnivalChange'>any enemy unit</span> to have True Strike, knock a replica out of the victim, damaging and stunning them based on how far Dark Seer has moved in the past %recent_duration% seconds. <span class='DarkCarnivalChange'>The victim damages and knocks back every enemy it is knocked into.</span>
+As a young soldier, long before he became a leader of his people, Ish'Kafel was known amongst his fellow recruits as quite the pugilist.
+Replicas are not created from bosses.
+MAX STUN DURATION:
+MAX DAMAGE:
+%<span class='DarkCarnivalChange'>COLLISION DAMAGE:</span>
+<span class='DarkCarnivalChange'>COLLISION RADIUS:</span>
+Vacuum
+Dark Seer creates a vacuum over the target area that sucks in enemy units, disrupting them and dealing damage.
+Ish'Kafel modifies the center of gravity to a place of his choosing.
+This ability interrupts channeling.
+Pulls units over %duration% seconds before dealing damage.
+Trees near the center of the vacuum will be destroyed.
+Being pulled
+Quick Wit
+Dark Seer gains %int_to_atkspd% Attack Speed from each point of Intelligence.\n\n<span class='DarkCarnivalChange'>Dark Seer restores health and mana whenever he gains experience gained.</span>
+HEALTH PER XP:
+MANA PER XP:
+Surge
+Charges a target friendly unit with power, giving it a brief burst of phased movement speed, giving it max speed and unslowable status.
+Surged units leave behind a %trail_radius% radius trail that lasts %trail_duration%s, slows enemies around it by %trail_move_slow%%% and deals %trail_damage% damage per second in %trail_damage_interval%s intervals. Can be put on alt-cast to disable the trail.
+Ish'Kafel once used his speed of mind to navigate the maze between the walls.
+Units with Surge cannot be slowed unless the Surge effect is removed.
+TRAIL RADIUS:
+%TRAIL MOVEMENT SLOW:
+TRAIL DAMAGE PER SECOND:
+Wall of Replica
+Raises a wall of warping light that slows, damages, and creates replicas of any <span class='DarkCarnivalChange'>enemy unit</span> that crosses it. Enemy replicas serve at the Dark Seer's will. <span class='DarkCarnivalChange'>Each enemy unit is replicated only once per wall. Replicas of Captains have %captain_replica_health_pct%%% of the Captain's maximum health.</span>
+The Dark Seer, while unable to return to his natural realm, can channel part of the prismatic wall with powerful strength of mind, sowing confusion amongst enemy ranks.
+Doesn't create replicas from illusions or bosses. Spell immune enemies are replicated but not damaged or slowed.
+WALL DURATION:
+%REPLICA DAMAGE:
+%REPLICA DAMAGE TAKEN:
+REPLICA DURATION:
+%ARMOR AS STRENGTH:
+One Man Army
+Axe gains Strength based on %armor_pct_as_strength%%% of his Armor.
+BONUS STRENGTH:
+Berserker's Call
+Axe taunts nearby enemy units, forcing them to attack him while he gains bonus armor <span class='DarkCarnivalChange'>and attack speed</span> during the duration.
+Mogul Khan's warcry taunts opponents into engaging in an unconquerable battle with the Axe.
+<span class='DarkCarnivalChange'>BONUS ATTACK SPEED:</span>
+Battle Hunger
+<span class='DarkCarnivalChange'>Enrages an allied unit, healing them over time and granting them lifesteal on all damage for the duration.</span>
+Ordinary heroes cannot withstand Mogul Khan's rage for battle, such that it injures them until it is satisfied.
+<span class='DarkCarnivalChange'>HEAL PER SECOND:</span>
+%<span class='DarkCarnivalChange'>LIFESTEAL:</span>
+Healing %dMODIFIER_PROPERTY_TOOLTIP% health per second and gaining lifesteal on all damage.
+After a receiving a set number of attacks or <span class='DarkCarnivalChange'>attacking enemy units</span>, Axe will perform a helix counter attack, dealing pure damage to all nearby enemies.
+Counter Helix now applies a stacking debuff to enemies hit by it that causes them to deal less total attack damage to Axe. Counter Helix no longer has a cooldown.
+Axe is the only reinforcement this army needs.
+Counter Helix triggers when the attack hits.
+Illusions' counters don't increase when they attack.
+ATTACKS TO HELIX:
+ATTACK DAMAGE REDUCTION:
+Attacks remaining to perform a counter attack.
+Culling Blade gains 2 charges.
++{s:bonus_heal_per_second} Battle Hunger Heal Per Second
+Culling Blade
+<span class='DarkCarnivalChange'>Axe leaps forward into combat. Upon landing, Axe delivers a strike to all enemies in a small area around his position. Captains and bosses take pure damage; other enemies are killed instantly. Captains left below the execute threshold are killed.</span>  Killing an enemy grants Axe and nearby allies a temporary speed bonus.
+Mogul Khan is the embodiment of battle and fury, launching into a gruesome fatality against those who dare engage the Axe in combat.
+The killing blow goes through magic immunity.
+<span class='DarkCarnivalChange'>LEAP DISTANCE:</span>
+<span class='DarkCarnivalChange'>RADIUS:</span>
+KILL THRESHOLD:
+%<span class='DarkCarnivalChange'>CAPTAIN EXECUTE THRESHOLD:</span>
+%SPEED BONUS:
+SPEED RADIUS:
+SPEED DURATION:
+Increases kill threshold and speed duration.
+Aether Remnant
+Void Spirit dispatches a remnant to the target location. The remnant stands watch over the region, facing the direction of his vector. When a unit crosses its gaze, the remnant <span class='DarkCarnivalChange'>pulls in and damages all enemies around that unit. The remnant keeps pulling for the full pull duration.</span>
+<span class='DarkCarnivalChange'>Creates an additional watcher path that rotates around the remnant. Each path triggers independently.</span>
+Inai exists far beyond the scope of a single point in space and time.
+PULL DURATION:
+REMNANT LIFETIME:
+ACTIVATION TIME:
+WATCH RANGE:
+WATCH RADIUS:
+This unit is being pulled towards an Aether Remnant.
+Intrinsic Edge
+Void Spirit gains %damage_stat_bonus_pct%%% more attack damage per point of each attribute, and %secondary_stat_bonus_pct%%% more HP regen from Strength, attack speed from Agility, and mana regen from Intelligence.
+ATTACK DAMAGE:
+HEALTH REGENERATION:
+MANA REGENERATION:
+Resonant Pulse
+Void Spirit wraps himself in a protective shield that absorbs physical damage and emits a single damaging pulse around him. The shield gains increased damage absorption for each enemy hero <span class='DarkCarnivalChange'>or captain the pulse hits, and a smaller amount for each other unit.</span>
+Resonant Pulse creates a larger all damage barrier instead of a physical barrier.
+Resonant Pulse gains %max_charges% charges <span class='DarkCarnivalChange'>and leaves an Astral Step mark with %scepter_mark_pct%%% strength on every unit it hits.</span>
+Inai never hesitates to shroud himself in the essence of his true self when forced to interact with the mortal plane.
+PULSE RADIUS:
+BASE DAMAGE BARRIER:
+<span class='DarkCarnivalChange'>BARRIER PER UNIT HIT:</span>
+<span class='DarkCarnivalChange'>BARRIER PER CAPTAIN HIT:</span>
+BASE CHARGE RESTORE TIME:
+<span class='DarkCarnivalChange'>MAX CHARGES:</span>
+%<span class='DarkCarnivalChange'>MARK STRENGTH:</span>
+Astral Step
+Slowed by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and will take damage on expiration.
+%SECONDARY STAT BONUS:
+%ATTRIBUTE DAMAGE BONUS:
+<span class='DarkCarnivalChange'>PULL RADIUS:</span>
+Cold Snap
+Invoker draws the heat from an enemy, chilling them to their very core for a duration based on the level of <font color='#7998b5'>Quas</font>. The enemy will take damage and be briefly frozen. Further damage taken in this state will freeze the enemy again, dealing bonus damage. The enemy can only be frozen so often, but the freeze cooldown decreases based on the level of <font color='#7998b5'>Quas</font>. <span class='DarkCarnivalChange'>Each freeze also freezes and damages enemies within %freeze_radius% radius of the target.</span>
+Sadron's Protracted Frisson.
+The freeze stun only triggers on damage greater than %damage_trigger% after reductions.
+COLD SNAP DURATION (<font color='#7998b5'>QUAS</font>):\n
+FREEZE DURATION:
+FREEZE DAMAGE (<font color='#7998b5'>QUAS</font>):
+FREEZE COOLDOWN (<font color='#7998b5'>QUAS</font>):
+<span class='DarkCarnivalChange'>FREEZE RADIUS:</span>
+Tornado
+Unleashes a fast moving tornado that picks up enemy units in its path, suspending them helplessly in the air shortly before allowing them to plummet to their doom. Travels further based on the level of <font color='#d671a9'>Wex</font>. Holds enemies in the air for a duration based on the level of <font color='#7998b5'>Quas</font>. Deals base damage plus added damage based on levels in <font color='#d671a9'>Wex</font>.\n\nDISPEL TYPE: Basic Dispel
+Claws of Tornarus.
+Units are invulnerable while affected by Tornado, and the damage is dealt when landing.
+Tornado spawns twisters along its path. They persist for Tornado's duration plus additional time based on <font color='#7998b5'>Quas</font>, dealing damage based on <font color='#d671a9'>Wex</font> in a %twister_radius% radius every %twister_tick_rate% seconds.
+TRAVEL DISTANCE (<font color='#d671a9'>WEX</font>):\n
+LIFT TIME (<font color='#7998b5'>QUAS</font>):\n
+BASE DAMAGE:
+ADDED DAMAGE (<font color='#d671a9'>WEX</font>):
+TWISTER DURATION (<font color='#7998b5'>QUAS</font>):
+TWISTER DAMAGE PER SECOND (<font color='#d671a9'>WEX</font>):
+E.M.P.
+Invoker builds up a charge of electromagnetic energy at a targeted location which automatically detonates after %delay% seconds. <span class='DarkCarnivalChange'>The detonation damages all enemies in an area based on the level of </span><font color='#d671a9'>Wex</font><span class='DarkCarnivalChange'>, and Invoker restores %mana_restore_per_unit% mana for each unit hit, or %mana_restore_per_captain% for each Captain.</span>
+Pulls enemy units into the EMP's center at %drag_speed% units per second.
+Endoleon's Malevolent Perturbation.
+Will not affect cycloned units (Tornado or Eul's Scepter of Divinity).
+CHARGE TIME:
+DRAG SPEED:
+<span class='DarkCarnivalChange'>DAMAGE (</span><font color='#d671a9'>WEX</font><span class='DarkCarnivalChange'>):</span>\n
+<span class='DarkCarnivalChange'>MANA PER UNIT HIT:</span>
+<span class='DarkCarnivalChange'>MANA PER CAPTAIN HIT:</span>
+Chaos Meteor
+Invoker pulls a flaming meteor from space onto the targeted location. Upon landing, the meteor rolls forward, constantly dealing damage based on the level of <font color='#cabe68'>Exort</font>, and rolling further based on the level of <font color='#d671a9'>Wex</font>. Units hit by the meteor will also be set on fire for a short time, receiving additional damage based on the level of <font color='#cabe68'>Exort</font>.
+Tarak's Descent of Fire.
+Deals main damage to enemy units under meteor every %damage_interval% seconds and burns enemies for smaller damage over %burn_duration% seconds.
+The meteor moves at a speed of %travel_speed%.
+IMPACT DELAY:
+CONTACT DAMAGE (<font color='#cabe68'>EXORT</font>):\n
+CONTACT DAMAGE TICK:
+BURN DURATION:
+BURN DAMAGE PER SECOND (<font color='#cabe68'>EXORT</font>):\n
+Sun Strike
+Sends a catastrophic ray of fierce energy from the sun at any targeted location, incinerating all enemies standing beneath it once it reaches the earth. Deals damage based on the level of <font color='#cabe68'>Exort</font>. <span class='DarkCarnivalChange'>Every enemy hit takes the full damage.</span>
+Harlek's Incantation of Incineration.
+Creates a Cataclysm when Sun Strike is double tapped. Puts it on a %cataclysm_cooldown% second cooldown. Creates %cataclysm_count% visible %cataclysm_damage_pct%%% damage Sun Strikes within %cataclysm_min_range%-%cataclysm_max_range% range of each <span class='DarkCarnivalChange'>Captain</span>.
+If Sun Strike damages a <span class='DarkCarnivalChange'>Captain</span>, a Forge Spirit of current level is created at the location.
+Gives vision of the target area before the strike.
+Invoker gains experience with kills made from Sun Strike, even if made from outside of experience range.
+DAMAGE (<font color='#cabe68'>EXORT</font>):\n
+Reactive Tazer
+Techies trigger an electric charge on the target ally, giving them bonus movement speed for a short period of time. Enemies attacking the target take damage and are temporarily disarmed and get a Basic Dispel.<br><br>At the end of the effect or if detonated early with the sub-ability, the charge explodes, disarming all enemies within the radius and dealing damage.
+A steady bomb hand prefers an abundance of personal space.
+DISARM DURATION:
+%MOVEMENT BONUS:
+Detonate Tazer
+Detonate Reactive Tazer immediately.
+Movement speed increased by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and zapping attackers.
+Minefield Sign
+Plants a warning sign at the target location. <span class='DarkCarnivalChange'>After %activation_delay% second, the area within %aura_radius% units becomes a minefield for %minefield_duration% seconds, dealing damage to enemy units every %move_distance% units they move within it.</span>
+Watch your step!
+ACTIVATION DELAY:
+MINEFIELD DURATION:
+MOVEMENT TRIGGER AMOUNT:
+Minefield
+Taking damage when moving within the minefield.
+<span class='DarkCarnivalChange'>SHARD DAMAGE PER SECOND:</span>
+X Marks the Spot
+Kunkka marks his position with an X and returns to it after several seconds. Kunkka can trigger the return at any time during the duration. <span class='DarkCarnivalChange'>While marked, Kunkka gains bonus movement speed and armor. When he returns, enemies along the line to the X take damage.</span>
+The Admiral's set of arcane abilities includes some that can be used for battle as well as entertainment.
+Interrupts channeling spells.
+%<span class='DarkCarnivalChange'>BONUS MOVEMENT SPEED:</span>
+<span class='DarkCarnivalChange'>BONUS ARMOR:</span>
+<span class='DarkCarnivalChange'>RETURN DAMAGE:</span>
+Return
+Returns Kunkka to the X, damaging enemies along the way.
+You will be returned to the location of the X.
+Dispose
+Marci grabs an allied or enemy target and throws it effortlessly behind her, damaging and slowing the unit if it's an enemy. Any enemy units in the landing area will also be damaged and slowed.
+Marci excels at removing obstacles from Princess Mirana's path.
+THROW DISTANCE:
+IMPACT DAMAGE:
+Throw
+Marci throws every unit she is holding to the target location, dealing Dispose's impact damage and slow to enemies in the landing area.
+Holding units overhead. Cast Throw to toss them, or they'll be thrown behind Marci when this expires.
+Bodyguard
+Passively grants Marci lifesteal and bonus attack damage.\n\nWhen cast on an ally, she provides them with %max_partner_penalty%%% of her passive lifesteal and attack damage bonus. Additionally Marci creates a shared all damage barrier for herself and her partner. As Marci attacks heroes, %shared_barrier_replenish_amount%%% of the damage dealt restores the barrier.
+Marci learned at a young age that the best asset in a scrap is a steady companion.
+Marci cannot cast Bodyguard on herself.
+Lifesteal effectiveness gets a %creep_lifesteal_reduction_pct%%% penalty against creeps.
+The shared barrier is reduced by damage on either Marci or her partner.
+%BONUS BASE ATTACK DAMAGE:
+SHARED BARRIER AMOUNT:
+Royal Escort
+Protected by Marci while near her. This unit shares a barrier with Marci's escort and has bonus lifesteal and bonus damage.
+Special Delivery
+<span class='DarkCarnivalChange'>Marci summons her courier, which flies to the target location and back to her. Along the way, it deals %damage% damage to enemies within %radius% radius, breaks crates, and collects pickups, delivering them to Marci when it returns.</span>
+Nothl Projection
+Dazzle departs his body, traveling through the Nothl Realm as an invulnerable spirit that can cast spells, attack, and use items, leaving his body behind in the world with a visible tether. While active, Dazzle's basic abilities are empowered: Poison Touch hexes enemies, Shallow Grave heals upon expiration, and Shadow Wave has reduced cooldown.<br><br>The effect can be ended early, and Dazzle returns to the body at the end. <span class='DarkCarnivalChange'>Souvenirs and Augments are duplicated on Dazzle's Spirit, and his body is invisible and takes %body_damage_reduction%%% less damage while his spirit is away.</span>
+The allure of the Nothl Realm is intoxicating, but Dazzle never forgets his purpose for being there.
+<span class='DarkCarnivalChange'>Dazzle's spirit has no leash and can travel any distance from the body.</span>
+Increases Nothl Projection's cast range by %shard_cast_range_bonus%.
+MIN DURATION:
+MAX DURATION:
+HEX DURATION:
+SHALLOW GRAVE HEAL:
+%SHADOW WAVE COOLDOWN REDUCTION:
+%BODY DAMAGE REDUCTION:
+Invisible and taking reduced damage.
+Invulnerable.
+Sends out a bolt of power that arcs between allies, healing them while damaging any enemy units standing nearby. Dazzle is always healed by Shadow Wave. <span class='DarkCarnivalChange'>Shadow Wave can bounce to a unit multiple times in a single cast.</span>
+While it is a simplistic and routine rite among Shadow Priests, the Shadow Wave is also the most critical for success.
+Prioritizes allied heroes over creeps.
+If enemies are near multiple allied units affected by Shadow Wave, they will take multiple instances of damage.
+HEAL ARC RADIUS:
+MAX HEAL TARGETS:
+DAMAGE RADIUS:
+Shadow Wave can now target and bounce between enemies in addition to allies. When bouncing to an enemy, they will take damage and heal nearby allies equal to %scepter_heal_pct%%% of the normal healing and damage values. Dazzle will also perform an attack against any enemy that Shadow Wave bounces to.
+Barathrum erupts from the darkness with unwieldy force.
+Spirit Breaker fixes his sight on an enemy unit and starts charging through all objects, starting at %min_movespeed_bonus_pct%%% of the bonus speed and reaching his max speed <span class='DarkCarnivalChange'>and gaining Debuff Immunity</span> after %windup_time%s.<br><br>All enemy units passed through and the targeted unit will be hit by a Greater Bash.  If the targeted unit dies, Spirit Breaker will change his target to the nearest enemy unit to that location. <span class='DarkCarnivalChange'>Does not pierce debuff immunity.</span>
+Spirit Breaker passes through trees, cliffs, and units.
+CHARGE BONUS SPEED:
+MIN LINGER TIME:
+MAX LINGER TIME:
+CHARGE FOR MAX LINGER:
+Greater Bash
+The signature strike of Barathrum's ghostly ball and chain.
+Gives a chance to stun and knockback an enemy unit on an attack. Deals a percentage of movement speed as damage. <span class='DarkCarnivalChange'>Does not pierce debuff immunity.</span>
+%CHANCE TO BASH:
+%MOVEMENT SPEED AS DAMAGE:
+Increases knockback. If a knocked-back enemy collides with another enemy, the second enemy is bashed (creeps only receive %cascading_bashes_creep_penalty%%% damage), and the original target takes %cascading_bashes_damage_multiplier%%% of Greater Bash's damage again.
+Bull's Hit
+Greater Bash chance at %dMODIFIER_PROPERTY_TOOLTIP%%%.
+Nether Strike
+<span class='DarkCarnivalChange'>Spirit Breaker slips into the nether realm and reappears at the target location, striking all enemies within %radius% units.</span> Each enemy struck is hit by a Greater Bash of the current level and takes bonus damage. Knocks back for double the normal distance. <span class='DarkCarnivalChange'>Does not pierce debuff immunity.</span>
+Barathrum temporarily returns to the realm from where he came, bringing with him the retribution of both worlds.
+Enemy targets hit by Nether Strike will be moved further by allied knockback effects.
+Spirit Breaker attacks the closest hero struck afterwards.
+%KNOCKBACK AMPLIFICATION:
+KNOCKBACK AMPLIFICATION DURATION:
+Greatly increases knockback.
+<span class='DarkCarnivalChange'>Bulldoze provides a %damage_barrier% all damage barrier.</span>
+DAMAGE BARRIER:
+
+### Ursa (10 unique)
+Fury Swipes
+In nature, the wounded rarely survive the attacks of hungry predators.
+Ursa's claws dig deeper wounds in the enemy, causing consecutive attacks to the same enemy to deal more damage. <span class='DarkCarnivalChange'>Stacks up to %max_swipe_stack% times.</span> If the same target is not attacked after %bonus_reset_time% seconds, the bonus damage is lost. <span class='DarkCarnivalChange'>Stacks on bosses last %bonus_reset_time_roshan% seconds.</span>
+Break disables the application of new stacks.
+Break does not disable the effects of existing stacks.
+DAMAGE PER ATTACK:
+<span class='DarkCarnivalChange'>RESET TIME:</span>
+<span class='DarkCarnivalChange'>RESET TIME (BOSSES):</span>
+<span class='DarkCarnivalChange'>MAX STACKS:</span>
+LEAP DISTANCE:
+
+### Arc Warden (41 unique)
+Flux
+Infuses a lone enemy unit with swirling, volatile energy, dealing damage over time and slowing the target. <span class='DarkCarnivalChange'>Nearby creeps around the target are constantly knocked back. Can target allies to heal them and increase their movement speed instead of damaging them and slowing them down. Movement speed bonus on allies is halved.</span>
+An infinitesimal fraction of the power which imprisoned the Ancients.
+DURATION:
+DAMAGE/HEAL PER SECOND:
+%MOVEMENT SPEED SLOW:
+<span class='DarkCarnivalChange'>KNOCKBACK DISTANCE MAX:</span>
+Magnetic Field
+Arc Warden generates a circular distortion field of magnetic energy. The Magnetic Field grants bonus attack speed and protects allied units within it by evading attacks coming from outside the field.
+Time and space are of little consequence to one as old as Zet.
+RADIUS:
+%MOVEMENT SLOW:
+ATTACK SPEED BONUS:
+%EVASION BONUS:
+Spark Wraith
+Summons a Spark Wraith that slowly materializes and patrols a targeted area until an enemy comes within its range. Once a target has been found the wraith fuses with them, dealing magical damage and slowing the unit <span class='DarkCarnivalChange'>and enemies around it</span>.
+<span class='DarkCarnivalChange'>When Spark Wraith activates, %bonus_maximum_targets% more Spark Wraiths will fuse to the next closest targets.</span>
+Lesser fragments of Zet's original self.
+Spark Wraiths can not be disjointed.
+SEARCH RADIUS:
+ACTIVATION DELAY:
+DAMAGE:
+WRAITH SPEED:
+SLOW DURATION:
+<span class='DarkCarnivalChange'>WRAITH IMPACT RADIUS:</span>
+TOTAL WRAITHS:
+Tempest Double
+Briefly refocusing its fractured elements into a single form, the Arc Warden is able to create a perfect electrical duplication of itself. The duplicate can use all of Arc Warden's current items and spells, except most consumables and items that drop on death. The duplicate has separate item and ability cooldowns.<br><br>The Tempest Double loses its sense of self and fractures over time, becoming slower and less accurate.
+<span class='DarkCarnivalChange'>The Tempest Double spawns with full health and mana</span>, and is infused with the bonuses of Arcane, Invisibility, and Haste Runes for %rune_duration%s when created.
+Warped by the power of its peers, Arc Warden becomes what it despises most: disharmony.
+%MAX MISS CHANCE:
+%MAX SELF SLOW:
+Tempest Double and Refresher Orb cannot be used by the duplicate.
+Runic Infusion
+<span class='DarkCarnivalChange'>Summon %num_runes% random Runes from Regeneration, Double Damage, Arcane, Haste, and Shield. The duration of these Rune buffs are decreased.</span>
+RUNE COUNT:
+RUNE BUFF DURATION:
+Healing/taking damage and movement speed altered by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Movement speed reduced by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+Gaining bonus %dMODIFIER_PROPERTY_ATTACKSPEED_BONUS_CONSTANT% attack speed and granting 100%% evasion from attacks outside the field.
+A complete clone of Arc Warden that can use spells and items with the exception of Gem of True Sight and Divine Rapier.
+
+### Oracle (252 unique)
+Fortune's End
+CHANNELED - Gathers Oracle's power into a bolt of scouring energy that, when released, damages, roots, and dispels enemies of buffs in an area around the target. If target is an ally it will only dispel debuffs. The root duration increases with channeling time.\n\nDISPEL TYPE: Basic Dispel
+The astral orb crackles with power while raw energy lances out, temporarily disrupting an enemy's connection to their own body.
+MAX CHANNEL TIME:
+DAMAGE:
+RADIUS:
+MIN ROOT DURATION:
+MAX ROOT DURATION:
+Affects invulnerable units.
+Fate's Edict
+<span class='DarkCarnivalChange'>Oracle enraptures an ally and grants them %damage_reduction_pct%%% incoming damage reduction. Has %AbilityCharges% charges.</span> Grants %purifying_flames_damage_reduction_pct%%% incoming damage reduction against Purifying Flames.
+An unbreakable prophecy resounds: a chosen ally shall briefly suffer no magics.  Other kinds of suffering however...
+DURATION:
+%DAMAGE REDUCTION:
+Purifying Flames
+Burns away impurities, dealing heavy magic damage to the target before causing them to regenerate health over time. The amount of health regenerated over its duration exceeds the amount of initial damage. Can be cast on enemies and allies.
+Like a hall of mirrors might amplify the light of a single candle, the shattered walls of the universe can transform the light of prophecy into a burning torch.
+HEAL PER SECOND:
+TOTAL HEAL:
+The healing from Purifying Flames can be stacked with itself.
+The damage from Purifying Flames cannot be lethal to allies.
+False Promise
+Temporarily alters an ally's destiny, delaying any healing or damage taken until False Promise ends. Any healing that is delayed by False Promise is amplified. Removes most negative status effects and disables on initial cast.\n\nDISPEL TYPE: Strong Dispel
+Foes and false prophets oft make lies of men's fates.
+Delayed damage and healing will take armor and magic resistance reductions into account when received.
+The delayed damage and healing takes effect as soon as the target becomes vulnerable.
+%DELAYED HEAL AMPLIFICATION:
+Fortune's End Root
+Dispelled of buffs, and rooted.
+Incoming damage reduced by %dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%%.
+Purifying Flames Heal
+Being healed by Purifying Flames.
+Any healing or damage taken is delayed until False Promise ends. Delayed healing will be doubled.
+Rain of Destiny
+Brings forth rain to the target area. Enemies standing in the area receive damage and have reduced Heal Amplification. Allies in the area heal and have increased incoming Heal Amplification.
+Through mixture of the astral and the atmospheric, Nerif bends a single reality into paradoxical alignment.
+DAMAGE/HEAL PER SECOND:
+%HEAL AMPLIFICATION:
+Increases allies' heal amplification and reduces enemies' by %dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_TARGET%%%.
+Diviner's Deck
+Oracle pulls a random Tarot Card <span class='DarkCarnivalChange'>every stage</span> to receive its buff. Oracle always knows the next Tarot Card.<br><br><b>Death</b>: %spell_amplification%%% Spell Amplification<br><b>The Fool</b>: %gold_bonus_pct%%% Increased Gold Gain<br><b>The World</b>: %int_bonus_pct%%% Increased Intelligence<br><b>The Lovers</b>: %heal_amplification%%% Heal Amplification<br><b>The Tower</b>: %barrier_amount% All Damage Barrier (regenerates after not taking damage for %barrier_restore_time%s)
+CARDS PULLED:
+<span class='DarkCarnivalChange'>Tarot Card bonuses are increased to %bonus_spell_amplification%x their normal bonuses</span>
+Death - Next Tarot Card
+Oracle shall pull Death next.
+Death
+Spell Amplification increased by %dMODIFIER_PROPERTY_SPELL_AMPLIFY_PERCENTAGE%%%.
+The Fool - Next Tarot Card
+Oracle shall pull The Fool next.
+The Fool
+Gold gain increased by %dMODIFIER_PROPERTY_GOLD_RATE_BOOST%%%.
+The World - Next Tarot Card
+Oracle shall pull The World next.
+The World
+Intelligence increased by %dMODIFIER_PROPERTY_STATS_INTELLECT_BONUS_PERCENTAGE%%%.
+The Lovers - Next Tarot Card
+Oracle shall pull The Lovers next.
+The Lovers
+Heal Amplification increased by %dMODIFIER_PROPERTY_HEAL_AMPLIFY_PERCENTAGE_SOURCE%%%.
+The Tower - Next Tarot Card
+Oracle shall pull The Tower next.
+The Tower
+Absorbing %dMODIFIER_PROPERTY_INCOMING_DAMAGE_CONSTANT% incoming damage.
+Solar Bind
+<span class='DarkCarnivalChange'>Weakens the magical resistance of all enemies in an area</span>, and applies a slow that increases in strength the more each target moves.
+Even a glimpse of the First Light is enough to rob enemies of their senses.
+Grants %AbilityCharges% charges.
+%SLOW PER 100 UNITS:
+%MAGIC RESISTANCE REDUCTION:
+<span class='DarkCarnivalChange'>RADIUS:</span>
+Bright Speed
+Keeper of the Light gains %movement_speed_bonus% movement speed for every %intelligence_per_speed% Intelligence.<br><br>Whenever Keeper of the Light moves %movement_per_vision% distance, he leaves behind light that allows him to see %vision_radius% range for %vision_duration% seconds.
+MOVEMENT SPEED:
+MOVEMENT SPEED BONUS:
+Focus Fire
+Windranger channels the wind to gain %bonus_attack_speed% additional attack speed against a single enemy unit or structure, though with a reduction to her attack damage and her Item Potency.
+Lyralei's ability to bombard opponents with a flurry of arrows is unparalleled - even at the expense of accuracy.
+Issuing a Hold Position command will pause Windranger's attacks.
+Windranger can move while attacking.
+BONUS ATTACK SPEED:
+WHIRLWIND ARROWS PER SECOND:
+%ITEM POTENCY:
+Focus Fire Cancel
+End Whirlwind early.
+Powershot
+CHANNELED - Windranger charges her bow for up to %abilitychanneltime% second for a single powerful shot, which deals more damage the longer it is charged. The arrow damages and slows enemies' movement speed along its path. <span class='DarkCarnivalChange'>Powershot damage is not reduced after hitting enemies.</span>
+During her early years of training, Lyralei learned to fire powerful arrows that cleaved even trees to reach their targets.
+Powershot will destroy trees in its area of effect.
+RANGE:
+ARROW WIDTH:
+%SLOW:
+SLOW DURATION:
+%REDUCTION PER UNIT:
+Shackleshot
+Shackles the target to <span class='DarkCarnivalChange'>all enemy units and trees</span> in a line directly behind it.  If no unit or tree is present, the stun duration is reduced to %fail_stun_duration%.<br><br><span class='DarkCarnivalChange'>All units stunned by Shackleshot take %stun_damage_amp_pct%%% increased damage from all sources for %stun_damage_amp_duration% seconds.</span>
+Windranger's variety of bow skills includes an arrow with thick ropes attached to encumber any escaping target.
+This spell can shackle multiple enemies together, stunning them all.
+Can shackle the target to an enemy unit or tree at most %shackle_distance% behind the target.
+Shackleshot can be disjointed.
+SHACKLE DURATION:
+%DAMAGE AMP PER HERO:
+%CREEP/TREE VALUE:
+DAMAGE AMP DURATION:
+%STUNNED DAMAGE AMP:
+STUNNED DAMAGE AMP DURATION:
+Windrun
+Increases movement speed and adds evasion from all physical attacks.
+Lyralei enchants gusts of winds to fight incoming attacks.
+%EVASION:
+%RETURN ARROW DAMAGE:
+ALLY RADIUS:
+%MOVE SPEED BONUS:
+Bound by thick ropes from Windranger's ensnaring arrow.
+Taking %dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%% increased damage.
+Movement speed increased by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and evading all physical attacks
+Windrun Invisibility
+Unseen but for the hindering gust in your wake.
+Constantly attacking with greatly increased attack speed and %dMODIFIER_PROPERTY_DAMAGEOUTGOING_PERCENTAGE%%% reduced damage
+Whirlwind
+Randomly attacking enemies within range.
+Gale Force
+Buffeted by gale force winds.
+Movement speed reduced by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%
+Sunbreeze Twine
+%dMODIFIER_PROPERTY_TOTALDAMAGEOUTGOING_PERCENTAGE%%% increased damage from units bound by Shackleshot.
+At last Lyralei has learned to call upon the might of her true birthright.
+Vector Targeted. Summons a strong wind that pushes all enemies in the target area towards the target direction.
+WIND SPEED:
+Tailwind
+Using an ability conjures a stacking Tailwind that gives Windranger a brief burst of movement speed. Movement speed bonus gradually starts fading halfway through the Tailwind duration.\n\nPassively increases Windranger's max movement speed.
+Break disables the gaining of new stacks.
+Break does not disable the bonuses from existing stacks.
+Attacks grant Tailwind. Tailwind lasts longer and is undispellable.
+%MOVE SPEED BONUS PER STACK:
+MAX MOVESPEED:
+Riding the wind...
+Dauntless
+<span class='DarkCarnivalChange'>Mars gains %regen_pct_per_unit%%% HP Regen amplification for each enemy unit within %radius% radius, %regen_pct_per_captain%%% for each enemy Captain, and %regen_pct_per_boss%%% for each boss.</span>
+<span class='DarkCarnivalChange'>%HP REGEN PER UNIT:</span>
+<span class='DarkCarnivalChange'>%HP REGEN PER CAPTAIN:</span>
+<span class='DarkCarnivalChange'>%HP REGEN PER BOSS:</span>
+Spear of Mars
+Mars throws his legendary Spear with deadly precision, damaging each enemy unit it strikes. <span class='DarkCarnivalChange'>Every enemy it hits is skewered on the spear, up to %max_impale_captains% Captains</span>, pushing them back. If a skewered enemy hits a tree, building, or cliff, they will be impaled to it and stunned.
+Spear of Mars impales up to <span class='DarkCarnivalChange'>%max_impale_captains% Captains</span> and leaves a fire trail behind that deals damage over time and slows movement speed.
+The legendary Spear of Mars still glows with the heat of the forge god's fires.
+Spear of Mars can hit invisible units and reveals them if they are stunned.
+Spear of Mars will only pin a unit to cliffs onto elevated areas, otherwise it will push them off onto lower ground.
+<span class='DarkCarnivalChange'>Targets that are debuff immune or cannot be moved are not skewered or knocked back, but still take damage.</span>
+CAST RANGE:
+STUN DURATION:
+<span class='DarkCarnivalChange'>MAX CAPTAINS SKEWERED:</span>
+TRAIL DURATION:
+TRAIL RADIUS:
+DAMAGE PER SECOND:
+%MOVEMENT SLOW:
+DEBUFF LINGER DURATION:
+Stunned for %fMODIFIER_PROPERTY_TOOLTIP% seconds.
+Movement speed reduced by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%% and taking damage every second.
+God's Rebuke
+Mars smashes enemies in front of him with his shield, knocking them back and damaging them with a critical hit based on his attack. Bonus damage is added when hitting heroes. Has True Strike.
+There isn't a warrior alive who can stand unmoved by the sting of Mars' rebuke.
+Attack modifiers have a chance to proc on God's Rebuke attacks.
+<span class='DarkCarnivalChange'>Targets that are debuff immune or cannot be moved are not knocked back or slowed, but still take damage.</span>
+DISTANCE:
+%KNOCKBACK SLOW:
+KNOCKBACK SLOW DURATION:
+%CRITICAL DAMAGE:
+BONUS DAMAGE VS HEROES:
+Movement speed decreased by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%
+Bulwark
+Mars wields his massive shield to block a portion of each physical attack when hit from the front or sides.<br><br> Can be toggled, granting phased movement, removing Mars's ability to attack, and locking the direction he is facing. When active, reduces movement speed and re-directs %redirect_chance%%% of the attack projectiles aimed at allies towards himself.
+Creates %soldier_count% invulnerable soldiers on both sides of Mars front while Bulwark is toggled on. Soldiers move alongside Mars, dealing his attacks that have bonus damage, knock back and slow approaching enemies. An enemy can only be attacked by one soldier at a time.
+Only the very foolish dare to fight fair with the god of war.
+Redirect only works if the projectile targets are in a cone behind Mars or within 100 range of him.
+Break disables the front and side damage reduction.
+%FRONT REDUCTION:
+%SIDE REDUCTION:
+%SPEED PENALTY WHEN ACTIVE:
+ACTIVE REDIRECT RANGE:
+%HIT MOVEMENT SLOW:
+BONUS DAMAGE:
+SOLDIER ATTACK RANGE:
+Blocking %dMODIFIER_PROPERTY_INCOMING_DAMAGE_PERCENTAGE%%% of each physical attack from the front, half from the sides.
+Active Bulwark
+Slowed, direction locked, and movement is phased. Redirecting enemy projectiles to Mars.
+Bulwark Soldiers
+Soldiers deal full damage +75 and apply procs. Attacks slow enemies by 30%% for 1 second. An enemy can only be attacked by one soldier at a time.
+Movement speed decreased by %dMODIFIER_PROPERTY_MOVESPEED_BONUS_PERCENTAGE%%%.
+HP Regen amplified by nearby enemies.
+Victory Feast
+Gaining %dMODIFIER_PROPERTY_BASEDAMAGEOUTGOING_PERCENTAGE%%% attack damage.
+Arena Of Blood
+After a short formation time, Mars summons an arena lined with the undead warriors of the Ash Legion, who block enemy attacks and movement. Enemies near the <span class='DarkCarnivalChange'>inside or outside</span> edge of the arena will be attacked by spears, dealing damage and knocking them back. <span class='DarkCarnivalChange'>Allies inside the arena gain %health_regen% HP regeneration.</span>
+Lowers cooldown by %bonus_AbilityCooldown%s and increases duration. If an enemy <span class='DarkCarnivalChange'>Captain</span> is killed in the Arena, Mars and all of his allies inside the Arena restore %arena_kill_buff_heal_pct%%%  of their max health and mana and get a %arena_kill_buff_damage_pct%%%  attack damage buff for %arena_kill_buff_duration%s. This effect stacks.
+COOLDOWN:
+The long-dead members of the Ash Legion, assembled from the finest warriors to ever test the might of Mars, still revel in the thrill of combat, gladly beholden to the hand that fell them for as long as he so commands.
+<span class='DarkCarnivalChange'>Targets that are debuff immune or cannot be moved are not pushed back by the spears, but still take damage.</span>
+SPEAR DAMAGE:
+FORMATION TIME:
+%KILL BUFF DAMAGE:
+%KILL HEAL AND MANA:
+<span class='DarkCarnivalChange'>ALLY HP REGEN:</span>
++%dMODIFIER_PROPERTY_HEALTH_REGEN_CONSTANT% Health Regen
+Boomstick
+When Spear of Mars reaches the end of its travel, it explodes, dealing %explosion_damage_pct%%% of Spear of Mars damage and knocking back enemies within %explosion_radius% radius. Enemies are knocked back %knockback_distance% units. Skewered enemies are flung in random directions.
+EXPLOSION RADIUS:
+KNOCKBACK DISTANCE:
+%EXPLOSION DAMAGE (OF SPEAR DAMAGE):
+Total Rebuke
+BONUS KNOCKBACK DISTANCE:
+Mars blinks to the target location of God's Rebuke and strikes with God's Rebuke both in front of him and behind him. Enemies are knocked back %bonus_knockback_distance% units farther.
+Legion Standard
+While Bulwark is active, %soldier_count% invulnerable soldiers move in formation with Mars. Each time Bulwark is activated, the formation cycles between a line at his sides, a square around him, and a V behind him. Each soldier attacks an enemy in front of it with Mars's attack plus %scepter_bonus_damage% damage, knocking it back %knockback_distance% units and slowing it by %scepter_movement_slow_pct%%% for %scepter_movement_slow_duration%s. An enemy can only be attacked by one soldier at a time.
+SOLDIERS:
+SOLDIER BONUS DAMAGE:
+Colosseum
+Arena of Blood raises %ring_count% concentric walls. Each wall has its own spears, and the bonuses from every wall a unit stands inside stack.
+WALLS:
+<h1>Active: Endurance</h1> Gives +%bonus_attack_speed_pct% attack speed and +%bonus_movement_speed_pct%%% movement speed to nearby allies for %duration% seconds.<br><br>Radius: %radius%  \n\n<h1>Passive: Swiftness Aura</h1>Grants %aura_movement_speed% movement speed and %aura_health_regen% health regeneration to allies.  <br><br>Radius: %radius%
+<h1>Active: Replenish</h1>Restores %replenish_amount% mana to all nearby allies.<br><br>Radius: %replenish_radius%\n\n<h1>Passive: Basilius Aura</h1>Grants %aura_mana_regen% mana regeneration to allies.  <br><br>Radius: %aura_radius%\nMovement speed bonuses from multiple pairs of boots do not stack.
+<h1>Passive: Assault Aura</h1> Grants %aura_attack_speed% attack speed and %aura_positive_armor% armor to nearby allied units and structures, and decreases nearby enemy unit and structure armor by %aura_negative_armor%.<br><br>Radius: %aura_radius%
+<h1>Active: Bloodpact</h1> Increases Bloodstone's Spell Lifesteal to %spell_lifesteal_while_active%%%. Lasts %buff_duration% seconds. \n\n<h1>Passive: Spell Weakness Aura</h1> Enemy units take %aura_spell_vulnerability%%% increased damage from spells. <br><br>Radius: %aura_radius%
+<h1>Active: Endurance</h1> Gives +%bonus_attack_speed_pct% attack speed and +%bonus_movement_speed_pct%%% movement speed to nearby allies for %duration% seconds. For the first %bonus_ms_duration% seconds allies are immune to slows.<br><br> Radius: %radius%  \n\n<h1>Passive: Swiftness Aura</h1>Grants %aura_movement_speed% movement speed and %aura_health_regen% health regeneration to allies.  <br><br>Radius: %radius%\nMovement speed bonuses from multiple pairs of boots do not stack.\n\n<span class='DarkCarnivalChange'>Multiple instances of Endurance can stack between Boots of Bearing owned by different heroes.</span>
+<h1>Passive: Buckler Aura</h1> Grants %bonus_aoe_armor% armor to allied player units.<br><br>Radius: %bonus_aoe_radius%
+<h1>Active: Guard</h1> For %duration% seconds, grant nearby allied heroes and buildings a %block_chance_active%%% chance to block damage equal to %block_damage_active% plus %max_hp_pct%%% of the caster's max health value from each incoming attack.<br><br>Radius: %bonus_aoe_radius%\n\n<h1>Passive: Damage Block</h1> Grants a %block_chance%%% chance to block %block_damage_melee% damage from incoming attacks on melee heroes, and %block_damage_ranged% damage on ranged\n\n<h1>Passive: Buckler Aura</h1> Grants %bonus_aoe_armor% armor to allied player units.<br><br>Radius: %aura_radius%
+<h1>Active: Force</h1>Pushes any target unit %push_length% units in the direction it is facing, and applies one instance of Empower Spell to them.\n<h1>Passive: Empower Spell</h1>The next Unit Target spell you cast on an enemy deals a separate %bonus_spell_damage% bonus damage to the target and slows them by %slow%%% for %slow_duration%s.<br><br>The next Unit Target spell you cast on an ally heals them for %bonus_heal% and increases their movement speed by %haste%%% for %haste_duration%s.
+<h1>Active: Rite of Rumusque</h1> You enter ghost form for %duration% seconds, becoming immune to physical damage, but are unable to attack and %extra_spell_damage_percent%%% more vulnerable to magic damage.<br><br>Steal %movespeed_steal_pct%%% movement speed from enemy heroes in %active_radius% range every second. Movement speed steal lasts %stack_duration%s.<br><br>Putrefaction Aura's effect is increased to %active_health_steal%%%. All of the lost Health Restoration is redirected to you every second.\n\n<h1>Passive: Putrefaction Aura</h1>Reduces nearby enemy heroes' Health Restoration by %health_steal%%%.<br><br>Radius: %radius%
+<h1>Passive: Corruption</h1> Your attacks reduce the target's armor by %corruption_armor% for %corruption_duration% seconds.\n\n<h1>Passive: Soul Stealer</h1> Desolator gains +%bonus_damage_per_kill% damage every time an enemy hero dies while affected by Corruption, to a maximum of %max_damage%.
+<h1>Passive: Witch Blade</h1> Causes your next attack to apply a poison for %slow_duration% seconds, slowing by %slow%%% and dealing %int_damage_multiplier%x your intelligence as damage every second. This attack has True Strike and can affect buildings. Deals %building_effectiveness_pct%%% damage to buildings. \n\n<h1>Passive: Magic Corruption</h1> Your attacks reduce the enemy's Magic resistance by %active_mres_reduction%%% for %reduction_duration% seconds.
+<h1>Passive: Echo Strike</h1> Causes melee attacks to attack twice in quick succession. The double attacks apply a %movement_slow%%% movement slow for %slow_duration% seconds on the first strike.
+<h1>Active: Ether Blast</h1>Converts the target unit to ethereal form, rendering them immune to physical damage, but unable to attack and %ethereal_damage_bonus%%% more vulnerable to magic damage.<br><br>  Enemy targets are also slowed by %blast_movement_slow%%%, and take %blast_stat_multiplier%x the sum of all your attributes + %blast_damage_base% as magical damage.<br>Duration: %duration% seconds
+<h1>Active: Mend</h1>Restores %replenish_health% health and %replenish_mana% mana to nearby allies, and removes most negative effects from the caster.<br><br>Radius: %replenish_radius%<br>Dispel Type: <span class=\"GameplayValues GameplayVariable\">Basic Dispel</span>\n\n<h1>Passive: Guardian Aura</h1> Grants %aura_health_regen% health regeneration and %aura_mana_regen% mana regeneration to allied units.<br><br>Radius: %aura_radius% \nMovement speed bonuses from multiple pairs of boots do not stack.\n\n<span class='DarkCarnivalChange'>Mend heals from Guardian Greaves owned by different heroes can stack.</span>
+<h1>Active: Draw Forth</h1> When targeting an enemy, fire a harpoon at them, that pulls you and the target closer together, up to %pull_distance_pct%%% of the distance between you and your target. If the caster is melee, the hero and target are always pulled to within melee distance of each other. Targeting a tree always pulls you all the way to that tree.\n\n<h1>Passive: Echo Strike</h1> Causes melee attacks to attack twice in quick succession. The double attacks apply a %movement_slow%%% movement slow for %slow_duration% seconds on the first strike. Echo Strike cooldown: %passive_cooldown%s
+<h1>Passive: Regeneration Aura</h1>Grants %aura_health_regen% health regeneration to allied player units.<br><br>Radius: %aura_radius%
+<h1>Active: Restore</h1>Restores %heal_amount% health to allied units in a %heal_radius% radius.\n\n<h1>Passive: Mekansm Aura</h1>Grants %aura_health_regen% health regeneration to allied units in a %aura_radius% radius.\n\n<span class='DarkCarnivalChange'>Restore heals from Mekansms owned by different heroes can stack.</span>
+
+<h1>Active: Overwhelming Blink</h1> Teleport to a target point up to %blink_range% units away.<br><br>After teleportation, all enemies in a %radius% AoE take damage equal to %damage_base% + %damage_pct_instant%%% of your strength and an additional %damage_pct_over_time%%% over time, and have %movement_slow%%% movement speed slow and %attack_slow% attack speed slow for %duration% seconds. <br><br>Overwhelming Blink cannot be used for %blink_damage_cooldown% seconds after taking damage from an enemy hero or Roshan.
+<h1>Active: Barrier</h1>Gives a magic damage barrier that absorbs %barrier_block% damage to all nearby allies. Lasts %barrier_duration% seconds.<br><br>Radius: %barrier_radius%\n\n<h1>Passive: Insight Aura</h1> Gives allied units %magic_resistance_aura%%% magic resistance.<br><br>Radius: %aura_radius%
+<h1>Toggle: Burn</h1> When active, scorches enemies for %aura_damage% magical damage per second. Illusions deal %aura_damage_illusions% magical damage per second.<br><br>Radius: %aura_radius%\n\n<span class='DarkCarnivalChange'>Multiple instances of Burn can stack between Radiances owned by different heroes.</span>
+<h1>Passive: Basilius Aura</h1>Grants %aura_mana_regen% mana regeneration to allies.  <br><br>Radius: %aura_radius%
+<h1>Passive: Ristul's Aura</h1>Grants %lifesteal_aura%%% lifesteal, %spell_lifesteal_aura%%% spell lifesteal, %damage_aura%%% bonus damage, %mana_regen_aura% mana regeneration, and %armor_aura% armor to nearby allies.<br><br>Radius: %aura_radius%
+<h1>Active: Arctic Blast</h1> Emits a freezing wave that deals %blast_damage% magical damage to enemies and slows their movement by %blast_movement_speed%%% for %blast_debuff_duration% seconds.<br><br>Radius: %blast_radius%\n\n<h1>Passive: Freezing Aura</h1> Reduces the attack speed of all enemies by %aura_attack_speed%. <br><br>Radius: %aura_radius%
+AoE bonuses from multiple Chasm Stones or its upgrades do not stack.
+<h1>Passive: Cold Attack</h1> Attacks lower enemy movement by %cold_slow_melee%%% if they are melee and %cold_slow_ranged%%% if they are ranged. Attacks also lower enemy attack speed by %cold_attack_slow_melee%%% and Health Restoration by %restoration_reduction%%%. Lasts for %cold_duration% seconds.
+<h1>Passive: Vladmir's Aura</h1>Grants %lifesteal_aura%%% lifesteal, %damage_aura%%% bonus damage, %mana_regen_aura% mana regeneration, and %armor_aura% armor to nearby allies.<br><br>Radius: %aura_radius%
+<h1>Active: Protect</h1> When cast on an ally, grants them a physical damage barrier that absorbs %absorb_amount% damage. Duration: %duration%s.\n\n<span class='DarkCarnivalChange'>Multiple instances of the barrier can stack between Pavises and Solar Crests owned by different heroes.</span>
+<h1>Active: Shine</h1>When cast on an ally, grants them %target_armor% armor, %target_attack_speed% attack speed, %target_movement_speed%%% movement speed and a %absorb_amount% physical damage barrier. <br><br>Bonus armor, movement and attack speed have %self_efficacy%%% effectiveness when cast on self. <br><br>Duration: %duration%\n\n<span class='DarkCarnivalChange'>Multiple instances of Shine can stack between Solar Crests owned by different heroes, and the barrier can also stack with barriers from Pavises.</span>
+<h1>Passive: Witch Blade</h1>Causes your next attack to apply a poison for %slow_duration% seconds, slowing by %slow%%% and dealing %int_damage_multiplier%x your intelligence as damage every second. This attack has True Strike.
+<h1>Aura: Rough Bearskin</h1>Provides %aura_bonus_magic_resist%%  bonus magic resistance to nearby allies.
+<h1>Passive: Ambient Sorcery</h1>Reduces nearby units' magic resistance by %aura_magic_reduction%%.
+<h1>Passive: Conjuration Aura</h1>Allies gain %aura_mana_regen% bonus mana regen and %cooldown_reduction_pct%%% cooldown reduction in a %radius% radius.
+<h1>Passive: Arachnid Aura</h1>Allies gain %bonus_move_speed_pct%%% movement speed and %attack_speed% attack speed in a %radius% radius.
+
+### Game Mode (6 unique)
+Midway of Madness
+A four player co-op roguelike mode.
+Play Now
+Playtest games remaining: {d:experimental_event_games_remaining}
+Matchmaking closes in: {t:r:e:experimental_event_end_time}
+Playtest matchmaking is closed.
+
+### Difficulty Names (19 unique)
+Clown
+Joker
+Jester
+Harlequin
+Puppet King
+Insanity
+Insanity: {d:ascension_level}
+Welcome to the Midway of Madness!
+Cooldowns no longer refresh after stages and Shrines don't heal to full.<br>Enemies are stronger and Eldritch enemies are more common.
+Negative Eldritch augments start appearing.<br>Enemies are even stronger and Eldritch enemies are even more common.
+Cogliacci is even stronger.<br>Enemies are extremely strong and Eldritch enemies are extremely common.
+Eldritch enemies spawn twice as much. Enemies are incomprehensibly strong.
+Every victory raises the difficulty for the next run endlessly. Enemies are impossibly strong.
+Your party difficulty: {d:party_level}
+Insanity difficulty uses the lowest difficulty out of the members of your party.
+Show Tutorial
+Earning +{d:party_bonus}% Bonus Cogs
+Play With Friends
+Earn 5% bonus cogs for each other member in your party.
+
+### Dashboard Blessings (186 unique)
+Shop
+Resources
+Power
+Discounts
+Fortune
+Survival
+Attack
+Spells
+<b>Cogs</b><br>Spend Cogs<img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" /> to unlock new heroes or raise your maximum upgrade points. Earn Cogs by playing The Midway of Madness.
+Spend Cogs<img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" /> to unlock new heroes or raise your maximum hero upgrade points!<br><br><b>Earning Cogs</b><br>+1 per round star earned<br>+16 per victory (higher on harder difficulties)<br>+100 for beating a Difficulty for the first time<br>+5% per additional party member
+Spend Cogs<img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" /> to raise your maximum upgrade points.
+Reset
+Point Cost: {d:instance_cost}
+{d:pts} PTS
+Spend points to unlock upgrades before each match!
+Spend points to unlock upgrades before each match or customize your loadout
+of {d:blessing_level} upgrade points remaining
+Increase maximum upgrade points:
+{d:blessing_level}
+{d:blessing_level_next}
+Increase
+x{d:next_level_cost}
+Max upgrade points reached: {d:blessing_level}
+x{d:fragments_owned} available
+x{d:fragments_owned}
+Cogs available
+Reset upgrade points at anytime to apply different upgrades.
+Difficulty
+Your Highest Unlocked Difficulty
+Defeat Cogliacci in The Midway of Madness on any Difficulty to unlock the next Difficulty.
+Unlock maximum rewards by defeating Cogliacci on Difficulty Level 5.
+Last Match
+Win
+Loss
+No recent Midway of Madness games
+View History
+Heroes
+({d:unlock_cost})
+Achievements
+Complete!
+Unlock {s:hero_name} for <img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" />x{d:unlock_cost}?
+Unlock heroes for <img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" /><b>x{d:unlock_cost}</b>
+Spend <img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" />x{d:unlock_cost} Cogs to unlock {s:hero_name}?
+Progress {d:achievement_progress} / {d:achievement_target}
+Claim
+Hide completed
+Revealed in {s:time_remaining}
+Midway of Madness Completionist Trophy
+Spend Cogs to increase your maximum upgrade points.
+Spend Cogs to unlock new heroes to play.
+Spend points on upgrades.
+Reset points at any time to re-spec into different upgrade nodes.
+Play Midway of Madness
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='1'><b><font color='#FFFFFF'>Clown</font></b> Difficulty
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='2'><b><font color='#FFFFFF'>Joker</font></b> Difficulty
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='3'><b><font color='#FFFFFF'>Jester</font></b> Difficulty
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='4'><b><font color='#FFFFFF'>Harlequin</font></b> Difficulty
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='5'><b><font color='#FFFFFF'>Puppet King</font></b> Difficulty
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='6'><b><font color='#FFFFFF'>Insanity</font></b> Difficulty
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='4'><b><font color='#FFFFFF'>Harlequin</font></b> Difficulty or higher with every hero
+Unlock a hero
+Unlock every hero
+Earn an upgrade point
+Earn 40 upgrade points
+Earn 80 upgrade points
+Build an antique
+Build every antique
+Collect every souvenir
+Defeat Cogliacci on <panel paneltype='DOTADarkCarnivalAscensionBadge' class='InlineAscensionBadge' badgetype='small' tooltiptype='none' level='3'><b><font color='#FFFFFF'>Jester</font></b> Difficulty or higher without buying any lives
+Deal 1,000,000 damage in a run and defeat Cogliacci
+Earn 3 stars in every room of a run and defeat Cogliacci
+Kill 10,000 enemies
+Raise a basic ability or ultimate to level 8
+Heal 1,000,000 health
+Earn 1,000,000 gold
+Win Double or Nothing with Eggmund
+Be the last one standing in Big Top Brawl
+Complete every achievement
+Runs Played
+Cogliacci Defeated
+Cogliacci's Second Form Defeated
+Total Kills
+Most Kills in a Run
+Total Damage Done
+Most Damage in a Run
+Most Damage in a Winning Run
+Highest Ability Level
+Total Healing
+Total Gold Earned
+Failed to Raise Admission Pass Level (Error {d:error_code})
+You don't have enough Cogs
+You are already at the max Admission Pass Level
+Your Admission Pass Level changed. Please try again.
+Failed to Save Upgrades (Error {d:error_code})
+These Upgrades aren't connected or cost more Admission Points than you have
+Upgrades can't be changed right now
+Failed to Unlock Hero (Error {d:error_code})
+You have already unlocked this hero
+This hero doesn't need to be unlocked
+Heroes can't be unlocked right now
+Strange Exchange
+Point Cost
+Starting Gold
+Start each run with {s:instance_amount} additional gold.
+Cheaper Rerolls
+Shop rerolls cost {s:instance_amount}% less.
+Free Reroll
+Gain {s:instance_amount} free shop {instance_amount_count, plural, one{reroll} other{rerolls}} per run.
+Bigger Discounts
+Discounted shop items are an additional {s:instance_amount}% off.
+More Discounts
+{s:instance_amount}% chance for each shop roll to discount an additional item.
+Cheaper Lives
+Lives cost {s:instance_amount}% less.
+Cheaper Augments
+Augments in the shop cost {s:instance_amount}% less gold.
+Extra Augments
+Shop rolls {s:instance_amount} additional {instance_amount_count, plural, one{item component} other{item components}} with an Augment.
+Legendary Augments
+Doubles chance for Augments to be Legendary.
+Lucky Charm
+{instance_cost, plural, =1{More luck.} other{Even more luck.}}
+Extra Limited Offer
+The shop offers one additional Limited Offer.
+Extra Shop Slot
+The shop offers one additional item.
+Vitality
++{s:instance_amount} max health per level.
+Energy
++{s:instance_amount} max mana per level.
+Potent Potions
+Potions are {s:instance_amount}% more effective.
+Armor
++{s:instance_amount} armor.
+Magic Resistance
++{s:instance_amount}% magic resistance.
+Safe Revival
+Stay invulnerable for {s:instance_amount} additional {instance_amount_count, plural, one{second} other{seconds}} after reviving.
+Repelling Revival
+Knock back nearby enemies when you revive.
+Extra Life
+Start each run with {s:instance_amount} additional {instance_amount_count, plural, one{life} other{lives}}.
+Swiftness
++{s:instance_amount} movement speed.
+Greater Swiftness
++{s:instance_amount}% movement speed.
+Max Life
++{s:instance_amount} max {instance_amount_count, plural, one{life} other{lives}}.
+Attributes
++{s:instance_amount} to your primary attribute, or a third as much to all attributes for Universal heroes.
+Growing Attributes
++{s:instance_amount} to your primary attribute per level, or a third as much to all attributes for Universal heroes.
+Attack Speed
++{s:instance_amount} attack speed.
+Greater Attack Speed
++{s:instance_amount}% attack speed.
+Cast Range
++{s:instance_amount} cast range.
+Attack Range
++{s:instance_amount} attack range. Melee heroes gain half.
+Starting Augment
+Start each run with a random common Augment for your hero.
+Starting Augment Upgrade
+Your random starting Augment is upgraded one rarity.
+Spell Amplification
++{s:instance_amount}% spell amplification.
+Lifesteal
++{s:instance_amount}% lifesteal.
+Explosive Revival
+Deal {s:instance_amount} damage to nearby enemies when you revive.
+Area of Effect
++{s:instance_amount} AoE bonus.
+Spell Lifesteal
++{s:instance_amount}% spell lifesteal.
+Cooldown Reduction
++{s:instance_amount}% cooldown reduction.
+Extra Max Life
++{s:instance_amount} max {instance_amount_count, plural, one{life} other{lives}}, and start each run with {s:instance_amount} additional {instance_amount_count, plural, one{life} other{lives}}.
+All Attributes
++{s:instance_amount} to all attributes.
+Fortitude
++{s:instance_amount} armor, plus 2% magic resistance per point of armor.
+Attack Damage
++{s:instance_amount} attack damage.
+Evasion
++{s:instance_amount}% evasion.
+
+### Dark Carnival Post Game (68 unique)
+Victory
+Victory?
+Defeat
+<b>x{d:tickets_earned}</b> Cogs Earned
+Duration
+{t:d:game_duration}
+Ascension
+{d:ascension_level}
+Waiting for post game results...
+Hero Summary
+Stage Summary
+Stage
+Encounter
+Stars
+Gold
+Objective
+{s:objective_goal} {s:objective_event_npc}
+Damage
+Kills
+Creep Kills
+Captain Kills
+Eldritch Kills
+Boss Damage
+Healing
+Damage Taken
+Deaths
+Abilities
+Items
+No items
+Souvenirs
+No souvenirs
+Buffs
+Augments
+Eldritch
+Match ID: {s:match_id}
+Match ID: Pending...
+{t:l:match_date} {t:t:match_date}
+Damage Breakdown
+Attack
+Healing Breakdown
+Boss Damage Breakdown
+Kills Breakdown
+Health Regen
+Most Creep Kills
+Most Captain/Eldritch Kills
+Most Healing
+Most Damage
+Most Boss Damage
+Fewest Deaths
+Most Augments
+Most Sideshow Gold
+Most Objectives
+Most Broken Boxes
+Most Distance Travelled
+Least Distance Travelled
+Most Time Shopping
+Least Time Shopping
+Most Souvenirs
+Most Daring
+Participation Reward
+LOCK IN {s:inspected_hero_name}
+Unlock {s:unlock_hero_name}?
+x{d:unlock_cost}
+<img class=\"DarkCarnivalCogsIcon\" src=\"file://{images}/events/dark_carnival/pve/icons/cogs_icon.png\" /> <b>x{d:unlock_currency}</b> available
+Unlock
+{s:inspected_hero_name} Locked In
+Ready Up
+Ready <img class=\"ReadyCheck\" src=\"file://{images}/control_icons/24px/check_fancy.svg\"/>
+
+### Game Mode HUD (67 unique)
+Optional Objective
+Stagger
+Rage
+Stage Complete!
+Enemies Defeated: {d:enemies_defeated_pct}%
+End Stage XP Reward:{d:xp_reward}
+End Stage Gold Reward:{d:gold_reward}
+XP Reward Pct: {d:xp_reward_round_pct}%
+Gold Reward Pct: {d:gold_reward_round_pct}%
+Souvenirs
+Souvenirs give your hero additional unique powers. There is no limit to how many you can hold.
+Out of lives
+{d:auto_revive_gold} gold was automatically deducted to buy a life when you respawned.
+OK
+{d:stock_count} in stock
+{s:escort_leader_name} is escorting {s:name}
+Right-click {s:name} to escort
+{s:name} is hitting the crystal
+{d:retrieval_delivered}/{d:retrieval_total} crystals delivered
+Bringing crystals to {s:name}
+Right-click a crystal to pick it up
+{d:press_pressed}/{d:press_total} buttons held
+COMPLETE!
+FAILURE!
+Empty
+Augments
+Total:
+-{d:discount_pct}% OFF
+Craft
+Owned
+Craftable from Inventory:
+Augments can be bought separately but has a higher cost.
+Limited Time Offer
+Limited Time Offer items are always discounted and cannot be pinned.
+Lives
+At Max Lives
+Re-roll Shop
+FREE ({d:free_rerolls})
+Choose Your Hero
+Upgrades
+Inventory
+Augments and Tools
+Drag into a socket to slot it in
+Eldritch
+Augment Totals
+Attack Damage
+{s:value}
+Base Attack Damage
+{s:value}%
+Attack Speed
+Movement Speed
+Spell Amplification
+Max Health
+Max Mana
+Strength
+Agility
+Intelligence
+Item Cost
+SOUVENIR
+<b>Pin item</b><br>Pinned items and their augments will appear next stage or when re-rolling the shop.
+Midway of Madness: %s1
+Midway of Madness: %s1 - %s2
+Clown
+Joker
+Jester
+Harlequin
+Puppet King
